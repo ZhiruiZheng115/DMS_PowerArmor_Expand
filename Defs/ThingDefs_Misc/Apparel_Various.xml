@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+    <ThingDef ParentName="ApparelArmorPowerBase">
+        <defName>Apparel_MKP_PowerArmor</defName>
+        <label>MK P. power armor</label>
+        <description>Description of MK P. power armor.</description>
+        <apparel>
+          <tags>
+            <li>SpacerMilitary</li>
+          </tags>
+        </apparel>
+        <recipeMaker>
+          <displayPriority>105</displayPriority>
+        </recipeMaker>
+        <colorable>false</colorable>
+    </ThingDef>
+</Defs>
+
+
+
+  
