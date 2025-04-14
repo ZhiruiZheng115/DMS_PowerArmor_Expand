@@ -13,8 +13,11 @@
         <recipeMaker>
           <displayPriority>105</displayPriority>
         </recipeMaker>
-        <colorable>false</colorable>
+        <!-- <colorable>false</colorable> --> <!-- 尝试禁用改变颜色-->
     </ThingDef>
+    <graphicData>
+        <texPath>Textures/MKP_Power_Armor/MK_PPowerArmor</texPath>
+    </graphicData>
 </Defs>
 
 
