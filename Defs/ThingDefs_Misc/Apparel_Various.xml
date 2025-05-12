@@ -5,22 +5,55 @@
         <defName>Apparel_MKP_PowerArmor</defName>
         <label>MK P. power armor</label>
         <description>Description of MK P. power armor.</description>
-        <apparel>
-          <tags>
-            <li>SpacerMilitary</li>
-          </tags>
-        </apparel>
         <recipeMaker>
           <displayPriority>105</displayPriority>
         </recipeMaker>
         <!-- <colorable>false</colorable> --> <!-- 尝试禁用改变颜色-->
         <graphicData>
-            <texPath>Things/Pawn/Humanlike/Apparel/MKP_Power_Armor/MK_PPowerArmor</texPath>
+            <texPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
+        
+        <apparel>
+            <bodyPartGroups>
+                <li>Neck</li>
+                <li>Torso</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</wornGraphicPath>
+            <useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<tags>
+				<li>PrestigeCombatGear</li>
+				<li>PresSiegebreakerArmorSet</li>
+			</tags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+        </apparel>
     </ThingDef>
+    <tickerType>Normal</tickerType>
+    <comps>
+        <li Class="VFECore.CompProperties_ShieldBubble">
+            <compClass>VFECore.CompShieldBubble</compClass>
+            <blockRangedAttack>true</blockRangedAttack>
+            <blockMeleeAttack>false</blockMeleeAttack>
+            <showWhenDrafted>true</showWhenDrafted>
+            <showOnHostiles>true</showOnHostiles>
+            <showOnNeutralInCombat>true</showOnNeutralInCombat>
+            <shieldTexPath>Other/ShieldBubble</shieldTexPath>
+            <EnergyShieldRechargeRate>10</EnergyShieldRechargeRate>
+            <EnergyShieldEnergyMax>50</EnergyShieldEnergyMax>
+            <minShieldSize>1.4</minShieldSize>
+            <maxShieldSize>1.8</maxShieldSize>
+            <disableRotation>true</disableRotation>
+        </li>
+    </comps>
 
-
+    
 
 </Defs>
 

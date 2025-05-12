@@ -9,7 +9,7 @@
     <li>1.5</li>
   </supportedVersions>
 
-  <packageId>ZIRI.DMSExpand.PowerArmor</packageId> <!--系列-->
+  <packageId>ZIRI.DeadManSwitch.PowerArmorExpanded</packageId> <!--系列-->
   <description>仅仅是测试而已(just test code only)</description> <!--描述-->
   
   <modDependencies>
