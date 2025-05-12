@@ -34,24 +34,61 @@
 			</tags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
         </apparel>
+        <!-- <tickerType>Normal</tickerType>
+        <comps>
+            <li Class="VFECore.CompProperties_ShieldBubble">
+                <compClass>VFECore.CompShieldBubble</compClass>
+                <blockRangedAttack>true</blockRangedAttack>
+                <blockMeleeAttack>false</blockMeleeAttack>
+                <showWhenDrafted>true</showWhenDrafted>
+                <showOnHostiles>true</showOnHostiles>
+                <showOnNeutralInCombat>true</showOnNeutralInCombat>
+                <shieldTexPath>Other/ShieldBubble</shieldTexPath>
+                <EnergyShieldRechargeRate>25</EnergyShieldRechargeRate>
+                <EnergyShieldEnergyMax>50</EnergyShieldEnergyMax>
+                <minShieldSize>1.4</minShieldSize>
+                <maxShieldSize>1.8</maxShieldSize>
+                <disableRotation>false</disableRotation>
+            </li>
+        </comps> -->
     </ThingDef>
-    <tickerType>Normal</tickerType>
-    <comps>
-        <li Class="VFECore.CompProperties_ShieldBubble">
-            <compClass>VFECore.CompShieldBubble</compClass>
-            <blockRangedAttack>true</blockRangedAttack>
-            <blockMeleeAttack>false</blockMeleeAttack>
-            <showWhenDrafted>true</showWhenDrafted>
-            <showOnHostiles>true</showOnHostiles>
-            <showOnNeutralInCombat>true</showOnNeutralInCombat>
-            <shieldTexPath>Other/ShieldBubble</shieldTexPath>
-            <EnergyShieldRechargeRate>10</EnergyShieldRechargeRate>
-            <EnergyShieldEnergyMax>50</EnergyShieldEnergyMax>
-            <minShieldSize>1.4</minShieldSize>
-            <maxShieldSize>1.8</maxShieldSize>
-            <disableRotation>true</disableRotation>
-        </li>
-    </comps>
+
+    <ThingDef ParentName="ApparelArmorPowerBase">
+        <defName>Apparel_MKJ_PowerArmor</defName>
+        <label>MK J. power armor</label>
+        <description>Description of MK J. power armor.</description>
+        <recipeMaker>
+          <displayPriority>105</displayPriority>
+        </recipeMaker>
+
+        <graphicData>
+            <texPath>Things/Apparel/MKJ_Power_Armor/MK_JPowerArmor</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        
+        <apparel>
+            <bodyPartGroups>
+                <li>Neck</li>
+                <li>Torso</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Apparel/MKP_Power_Armor/MK_JPowerArmor</wornGraphicPath>
+            <useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<tags>
+				<li>PrestigeCombatGear</li>
+				<li>PresSiegebreakerArmorSet</li>
+			</tags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+        </apparel>
+
+    </ThingDef>
+    
 
     
 
