@@ -34,6 +34,8 @@
 			</tags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
         </apparel>
+
+        <!--StartingTicksToReset-->
         <!-- <tickerType>Normal</tickerType>
         <comps>
             <li Class="VFECore.CompProperties_ShieldBubble">
@@ -44,11 +46,12 @@
                 <showOnHostiles>true</showOnHostiles>
                 <showOnNeutralInCombat>true</showOnNeutralInCombat>
                 <shieldTexPath>Other/ShieldBubble</shieldTexPath>
-                <EnergyShieldRechargeRate>25</EnergyShieldRechargeRate>
+                <EnergyShieldRechargeRate>18</EnergyShieldRechargeRate>
                 <EnergyShieldEnergyMax>50</EnergyShieldEnergyMax>
                 <minShieldSize>1.4</minShieldSize>
                 <maxShieldSize>1.8</maxShieldSize>
                 <disableRotation>false</disableRotation>
+                
             </li>
         </comps> -->
     </ThingDef>
@@ -74,7 +77,7 @@
                 <li>Arms</li>
                 <li>Legs</li>
             </bodyPartGroups>
-            <wornGraphicPath>Things/Apparel/MKP_Power_Armor/MK_JPowerArmor</wornGraphicPath>
+            <wornGraphicPath>Things/Apparel/MKJ_Power_Armor/MK_JPowerArmor</wornGraphicPath>
             <useWornGraphicMask>true</useWornGraphicMask>
 			<layers>
 				<li>Middle</li>
@@ -86,14 +89,61 @@
 			</tags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
         </apparel>
+        <equippedStatOffsets>
+            <Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.99</Ancot_RangeDodgeChance>
+        </equippedStatOffsets>
 
     </ThingDef>
-    
 
-    
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <ThingDef ParentName="ApparelArmorPowerBase">
+        <defName>Apparel_MKT_PowerArmor</defName>
+        <label>MK T. power armor</label>
+        <description>Description of MK T. power armor.</description>
+        <recipeMaker>
+          <displayPriority>105</displayPriority>
+        </recipeMaker>
+
+        <graphicData>
+            <texPath>Things/Apparel/MKT_Power_Armor/MK_TPowerArmor</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        
+        <apparel>
+            <bodyPartGroups>
+                <li>Neck</li>
+                <li>Torso</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Apparel/MKT_Power_Armor/MK_TPowerArmor</wornGraphicPath>
+            <useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<tags>
+				<li>PrestigeCombatGear</li>
+				<li>PresSiegebreakerArmorSet</li>
+			</tags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+        </apparel>
+    </ThingDef>
 
 </Defs>
-
 
 
   
