@@ -35,25 +35,7 @@
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
         </apparel>
 
-        <!--StartingTicksToReset-->
-        <!-- <tickerType>Normal</tickerType>
-        <comps>
-            <li Class="VFECore.CompProperties_ShieldBubble">
-                <compClass>VFECore.CompShieldBubble</compClass>
-                <blockRangedAttack>true</blockRangedAttack>
-                <blockMeleeAttack>false</blockMeleeAttack>
-                <showWhenDrafted>true</showWhenDrafted>
-                <showOnHostiles>true</showOnHostiles>
-                <showOnNeutralInCombat>true</showOnNeutralInCombat>
-                <shieldTexPath>Other/ShieldBubble</shieldTexPath>
-                <EnergyShieldRechargeRate>18</EnergyShieldRechargeRate>
-                <EnergyShieldEnergyMax>50</EnergyShieldEnergyMax>
-                <minShieldSize>1.4</minShieldSize>
-                <maxShieldSize>1.8</maxShieldSize>
-                <disableRotation>false</disableRotation>
-                
-            </li>
-        </comps> -->
+        
     </ThingDef>
 
     <ThingDef ParentName="ApparelArmorPowerBase">
@@ -96,18 +78,6 @@
     </ThingDef>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
     <ThingDef ParentName="ApparelArmorPowerBase">
         <defName>Apparel_MKT_PowerArmor</defName>
         <label>MK T. power armor</label>
@@ -141,8 +111,27 @@
 			</tags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
         </apparel>
-    </ThingDef>
 
+        <!--StartingTicksToReset-->
+        <tickerType>Normal</tickerType>
+        <comps>
+            <li Class="VEF.Apparels.CompProperties_ShieldBubble">
+                <compClass>VEF.Apparels.CompShieldBubble</compClass>
+                <blockRangedAttack>true</blockRangedAttack>
+                <blockMeleeAttack>false</blockMeleeAttack>
+                <showWhenDrafted>true</showWhenDrafted>
+                <showOnHostiles>true</showOnHostiles>
+                <showOnNeutralInCombat>true</showOnNeutralInCombat>
+                <shieldTexPath>Other/ShieldBubble</shieldTexPath>
+                <EnergyShieldRechargeRate>3</EnergyShieldRechargeRate>
+                <EnergyShieldEnergyMax>125</EnergyShieldEnergyMax>
+                <minShieldSize>1.2</minShieldSize>
+                <maxShieldSize>1.9</maxShieldSize>
+                <disableRotation>false</disableRotation>
+            </li>
+        </comps>
+    </ThingDef>
+    
 </Defs>
 
 
