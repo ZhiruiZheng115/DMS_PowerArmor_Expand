@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<<<<<<< HEAD
+
+    <HediffDef ParentName="HediffBase">
+    <defName>BattlefieldMedSystem</defName>
+    <label>战地急救系统效果</label>
+    <description>动力甲内置的急救系统，提供临时生命支持和性能增强。</description>
+    <hediffClass>HediffWithComps</HediffClass>
+    <isBad>false</isBad>
+    <displayWound>true</displayWound>
+    <stages>
+        <!-- 100%~90% 阶段 -->
+        <li>
+            <minSeverity>0.9</minSeverity>
+            <maxSeverity>1.0</maxSeverity>
+            <capModifiers>
+                <totalBleedFactor>0.05</totalBleedFactor> <!-- 失血量系数*5% -->
+            </capModifiers>
+            <statOffsets>
+                <PainOffset>-0.5</PainOffset> <!-- 疼痛 -50% -->
+                <MoveSpeed>0.6</MoveSpeed> <!-- 移动能力*160% -->
+            </statOffsets>
+        </li>
+        
+        <!-- 89%~80% 阶段 -->
+        <li>
+            <minSeverity>0.8</minSeverity>
+            <maxSeverity>0.89</maxSeverity>
+            <capModifiers>
+                <totalBleedFactor>0.1</totalBleedFactor> <!-- 失血量系数*10% -->
+            </capModifiers>
+            <statOffsets>
+                <PainOffset>-0.35</PainOffset> <!-- 疼痛 -35% -->
+                <MoveSpeed>0.2</MoveSpeed> <!-- 移动能力*120% -->
+                <WorkSpeedGlobal>-0.25</WorkSpeedGlobal> <!-- 操作能力*75% -->
+            </statOffsets>
+        </li>
+        
+        <!-- 79%~70% 阶段 -->
+        <li>
+            <minSeverity>0.7</minSeverity>
+            <maxSeverity>0.79</maxSeverity>
+            <capModifiers>
+                <totalBleedFactor>0.2</totalBleedFactor> <!-- 失血量系数*20% -->
+            </capModifiers>
+            <statOffsets>
+                <PainOffset>-0.05</PainOffset> <!-- 疼痛 -5% -->
+                <WorkSpeedGlobal>-0.25</WorkSpeedGlobal> <!-- 操作能力*75% -->
+            </statOffsets>
+        </li>
+        
+        <!-- 69%~60% 阶段 -->
+        <li>
+            <minSeverity>0.6</minSeverity>
+            <maxSeverity>0.69</maxSeverity>
+            <capModifiers>
+                <totalBleedFactor>0.5</totalBleedFactor> <!-- 失血量系数*50% -->
+            </capModifiers>
+            <statOffsets>
+                <PainOffset>0.05</PainOffset> <!-- 疼痛 +5% -->
+                <WorkSpeedGlobal>-0.25</WorkSpeedGlobal> <!-- 操作能力*75% -->
+                <RestRateMultiplier>-0.5</RestRateMultiplier> <!-- 休息值下降速率+50% -->
+            </statOffsets>
+        </li>
+        
+        <!-- 59%~50% 阶段 -->
+        <li>
+            <minSeverity>0.5</minSeverity>
+            <maxSeverity>0.59</maxSeverity>
+            <capModifiers>
+                <totalBleedFactor>0.5</totalBleedFactor> <!-- 失血量系数*50% -->
+            </capModifiers>
+            <statOffsets>
+                <PainOffset>0.1</PainOffset> <!-- 疼痛 +10% -->
+                <WorkSpeedGlobal>-0.25</WorkSpeedGlobal> <!-- 操作能力*75% -->
+                <RestRateMultiplier>-0.5</RestRateMultiplier> <!-- 休息值下降速率+50% -->
+            </statOffsets>
+        </li>
+        
+        <!-- 49%~0% 阶段 -->
+        <li>
+            <minSeverity>0</minSeverity>
+            <maxSeverity>0.49</maxSeverity>
+            <capModifiers>
+                <totalBleedFactor>0.75</totalBleedFactor> <!-- 失血量系数*75% -->
+            </capModifiers>
+            <statOffsets>
+                <PainOffset>0.1</PainOffset> <!-- 疼痛 +10% -->
+                <WorkSpeedGlobal>-0.25</WorkSpeedGlobal> <!-- 操作能力*75% -->
+                <RestRateMultiplier>-0.5</RestRateMultiplier> <!-- 休息值下降速率+50% -->
+            </statOffsets>
+        </li>
+    </stages>
+    <comps>
+        <!-- 使hediff随时间消退 -->
+        <li Class="HediffCompProperties_SeverityPerDay">
+            <severityPerDay>-0.1</severityPerDay> <!-- 10小时从100%到0% -->
+        </li>
+    </comps>
+  </HediffDef>
+=======
+	<!-- 滴滴打人 -->
+	<AbilityGroupDef>
+		<defName>DMS_AutomatroidCallDrop</defName>
+		<cooldownTicks>3600000</cooldownTicks>
+	</AbilityGroupDef>
+	<AbilityDef ParentName="DMS_AddHediffSelfBase">
+		<defName>DMS_CallDrop</defName>
+		<label>Request Reinforcements</label>
+		<description>Send a reinforcement request to an automated industrial facility in orbit, reinforcements will be dispatched based on the identification code of the transceiver.</description>
+		<iconPath>UI/Ability/CallSupport</iconPath>
+		<aiCanUse>true</aiCanUse>
+		<groupDef>DMS_AutomatroidCallDrop</groupDef>
+		<warmupStartSound>FlickSwitch</warmupStartSound>
+		<comps>
+			<li Class="Fortified.CompProperties_DropMech">
+				<compClass>Fortified.CompAbilityEffect_DropMech</compClass>				
+				<KindDef>DMS_Mech_Soldat</KindDef>
+				<spawnCount>3</spawnCount>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="Fortified.PawnKindExtension">
+				<members>
+					<li>
+						<pawnKind>DMS_Mech_Soldat</pawnKind>
+						<fixedWeapon>DMS_SurvivalRifle</fixedWeapon>
+					</li>
+					<li>
+						<pawnKind>DMS_Mech_Soldat</pawnKind>
+						<fixedWeapon>DMS_AssaultPiercer</fixedWeapon>
+					</li>
+					<li>
+						<pawnKind>DMS_Mech_Soldat</pawnKind>
+						<fixedWeapon>DMS_SurvivalRifle</fixedWeapon>
+					</li>
+				</members>
+			</li>	
+		</modExtensions>
+		<verbProperties>
+			<onlyManualCast>false</onlyManualCast>
+			<range>0</range>
+		</verbProperties>
+	</AbilityDef>
+	<AbilityDef ParentName="DMS_AddHediffSelfBase">
+		<defName>DMS_CallDrop_Falcon</defName>
+		<label>Request Air Support</label>
+		<description>Send a reinforcement request for three Falcons to an automated industrial facility in orbit, reinforcements will be dispatched based on the identification code of the transceiver.</description>
+		<iconPath>UI/Ability/CallSupportFalcon</iconPath>
+		<aiCanUse>true</aiCanUse>
+		<groupDef>DMS_AutomatroidCallDrop</groupDef>
+		<warmupStartSound>FlickSwitch</warmupStartSound>
+		<comps>
+			<li Class="Fortified.CompProperties_DropMech">
+				<compClass>Fortified.CompAbilityEffect_DropMech</compClass>
+				<KindDef>DMS_Mech_Falcon</KindDef>
+				<spawnCount>3</spawnCount>
+			</li>
+		</comps>		
+		<verbProperties>
+			<onlyManualCast>false</onlyManualCast>
+			<range>0</range>
+		</verbProperties>
+	</AbilityDef>
+>>>>>>> 2e06e8de8593fd6592a4b260354acd8942a0b4ad
+</Defs>
