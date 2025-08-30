@@ -368,6 +368,7 @@
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>0.8</drawSize>
 		</graphicData>
+
 		<costList>
 			<ComponentSpacer>1</ComponentSpacer>
 			<ComponentIndustrial>1</ComponentIndustrial>
@@ -412,6 +413,9 @@
 				<li>Soldier</li>
 			</defaultOutfitTags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<drawData>
+				<scale>0.75</scale>
+			</drawData>
 		</apparel>
 		<recipeMaker>
 			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
