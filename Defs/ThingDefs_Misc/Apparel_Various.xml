@@ -106,8 +106,29 @@
         </li>
       </options>
     </colorGenerator>
-	<comps Inherit="false"><!--不继承品质-->
+		<!-- 技能计时需要 -->
+		<tickerType>Normal</tickerType>
+		<comps Inherit="false"><!--不继承品质-->
       <li Class="CompProperties_Forbiddable"/>
+			<!-- 这部分需要改成符合设定的 -->
+			<li Class="CompProperties_ApparelReloadable">
+        <maxCharges>5</maxCharges>
+        <ammoDef>Chemfuel</ammoDef>
+        <ammoCountPerCharge>20</ammoCountPerCharge>
+        <baseReloadTicks>60</baseReloadTicks>
+        <soundReload>Standard_Reload</soundReload>
+        <hotKey>Misc4</hotKey>
+        <chargeNoun>jump</chargeNoun>
+        <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+      </li>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelGiveHediff">
+				<!-- <label>TODO</label> -->
+				<!-- <description>TODO</description> -->
+				<!-- <iconPath>TODO</iconPath> -->
+				<cooldownTicks>180000</cooldownTicks>
+				<hediffDef>DMS_Emergency_hemostasis</hediffDef>
+				<!-- <cooldownGerund>TODO</cooldownGerund> -->
+			</li>
     </comps>
     <thingSetMakerTags>
       <li>RewardStandardHighFreq</li>
