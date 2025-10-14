@@ -1,5 +1,0 @@
-检测移动： Pawn.pather?.Moving
-参考倒地：ImpactSomething
-iL注入： num = 0.5f * Mathf.Clamp(pawn.BodySize, 0.1f, 2f);
-暴力行为： https://chatgpt.com/share/680f61c6-261c-8002-b29e-ae6c8fef1dbe
-

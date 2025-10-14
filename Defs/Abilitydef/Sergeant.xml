@@ -1,66 +1,65 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<!-- 滴滴打人 -->
-	<AbilityGroupDef>
-		<defName>DMS_AutomatroidCallDrop</defName>
-		<cooldownTicks>3600000</cooldownTicks>
-	</AbilityGroupDef>
-	<AbilityDef ParentName="DMS_AddHediffSelfBase">
-		<defName>DMS_CallDrop</defName>
-		<label>Request Reinforcements</label>
-		<description>Send a reinforcement request to an automated industrial facility in orbit, reinforcements will be dispatched based on the identification code of the transceiver.</description>
-		<iconPath>UI/Ability/CallSupport</iconPath>
-		<aiCanUse>true</aiCanUse>
-		<groupDef>DMS_AutomatroidCallDrop</groupDef>
-		<warmupStartSound>FlickSwitch</warmupStartSound>
-		<comps>
-			<li Class="Fortified.CompProperties_DropMech">
-				<compClass>Fortified.CompAbilityEffect_DropMech</compClass>				
-				<KindDef>DMS_Mech_Soldat</KindDef>
-				<spawnCount>3</spawnCount>
-			</li>
-		</comps>
-		<modExtensions>
-			<li Class="Fortified.PawnKindExtension">
-				<members>
-					<li>
-						<pawnKind>DMS_Mech_Soldat</pawnKind>
-						<fixedWeapon>DMS_SurvivalRifle</fixedWeapon>
-					</li>
-					<li>
-						<pawnKind>DMS_Mech_Soldat</pawnKind>
-						<fixedWeapon>DMS_AssaultPiercer</fixedWeapon>
-					</li>
-					<li>
-						<pawnKind>DMS_Mech_Soldat</pawnKind>
-						<fixedWeapon>DMS_SurvivalRifle</fixedWeapon>
-					</li>
-				</members>
-			</li>	
-		</modExtensions>
-		<verbProperties>
-			<onlyManualCast>false</onlyManualCast>
-			<range>0</range>
-		</verbProperties>
-	</AbilityDef>
-	<AbilityDef ParentName="DMS_AddHediffSelfBase">
-		<defName>DMS_CallDrop_Falcon</defName>
-		<label>Request Air Support</label>
-		<description>Send a reinforcement request for three Falcons to an automated industrial facility in orbit, reinforcements will be dispatched based on the identification code of the transceiver.</description>
-		<iconPath>UI/Ability/CallSupportFalcon</iconPath>
-		<aiCanUse>true</aiCanUse>
-		<groupDef>DMS_AutomatroidCallDrop</groupDef>
-		<warmupStartSound>FlickSwitch</warmupStartSound>
-		<comps>
-			<li Class="Fortified.CompProperties_DropMech">
-				<compClass>Fortified.CompAbilityEffect_DropMech</compClass>
-				<KindDef>DMS_Mech_Falcon</KindDef>
-				<spawnCount>3</spawnCount>
-			</li>
-		</comps>		
-		<verbProperties>
-			<onlyManualCast>false</onlyManualCast>
-			<range>0</range>
-		</verbProperties>
-	</AbilityDef>
+  <HediffDef>
+    <defName>DMS_Emergency_hemostasis</defName>
+    <label>应急止血</label>
+    <description>通过紧急医疗措施控制出血。减轻疼痛并暂时提高移动能力，但会加速体力消耗</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-2.5</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>shivering</label>
+        <becomeVisible>false</becomeVisible>
+      </li>
+      <li>
+        <label>应急止血</label>
+        <minSeverity>0.01</minSeverity>
+        <painOffset>0.1</painOffset>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <setMax>0.75</setMax>
+          </li>
+        </capMods>
+        <totalBleedFactor>0.3</totalBleedFactor>
+      </li>
+      <li>
+        <label>应急止血</label>
+        <minSeverity>0.5</minSeverity>
+        <painOffset>-0.25</painOffset>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <setMax>0.75</setMax>
+          </li>
+        </capMods>
+        <totalBleedFactor>0.1</totalBleedFactor>
+      </li>
+      <li>
+        <label>应急止血</label>
+        <minSeverity>0.9</minSeverity>
+        <painOffset>-0.5</painOffset>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.6</offset>
+          </li>
+        </capMods>
+        <statOffsets>
+             <RestFallRateFactor>0.5</RestFallRateFactor>
+        </statOffsets>
+        <totalBleedFactor>0.05</totalBleedFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
 </Defs>
