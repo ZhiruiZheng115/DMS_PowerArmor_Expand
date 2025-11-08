@@ -389,6 +389,7 @@
 		</tradeTags>
 	</ThingDef>
 
+	<!--辅助头盔-->
 	<ThingDef ParentName="ArmorHelmetMakeableBase">
 		<defName>DMS_Apparel_AuxiliaryHelmet</defName>
 		<label>auxiliary helmet</label>
@@ -484,7 +485,11 @@
 	</ThingDef>
 
 	<!--射手头盔-->
+	<!--defname:DMS_Apparel_ShooterHelmet-->
+	<!--label:shooter helmet-->
 
-	<!--硬壳头盔-->
-	
+	<!--重型防护头盔-->
+	<!--defname:DMS_Apparel_HeavyProtectiveHelmet-->
+	<!--label:heavy protective helmet-->
+
 </Defs>
