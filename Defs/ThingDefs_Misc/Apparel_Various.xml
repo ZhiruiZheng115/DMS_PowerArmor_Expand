@@ -35,7 +35,7 @@
       <texPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
-    <generateCommonality>0.25</generateCommonality>
+    <generateCommonality>1</generateCommonality>
 	<tradeability>Sellable</tradeability>
     <statBases>
       <WorkToMake>60000</WorkToMake>
@@ -151,10 +151,6 @@
 				<li>Middle</li>
 				<li>Shell</li>
 			</layers>
-			<tags>
-				<li>PrestigeCombatGear</li>
-				<li>PresSiegebreakerArmorSet</li>
-			</tags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
         </apparel>
         
@@ -214,10 +210,6 @@
 				<li>Middle</li>
 				<li>Shell</li>
 			</layers>
-			<tags>
-				<li>SpacerMilitary</li>
-				<li>SiegebreakerArmorSet</li>
-			</tags>
 			<defaultOutfitTags>
 				<li>Soldier</li>
 			</defaultOutfitTags>
@@ -291,10 +283,7 @@
 				<li>Middle</li>
 				<li>Shell</li>
 			</layers>
-			<tags>
-				<li>SpacerMilitary</li>
-				<li>SiegebreakerArmorSet</li>
-			</tags>
+
 			<defaultOutfitTags>
 				<li>Soldier</li>
 			</defaultOutfitTags>
@@ -341,7 +330,7 @@
 			<li>RewardSpecial</li>
 		</thingSetMakerTags>
 
-		<generateCommonality>0.25</generateCommonality>
+		<generateCommonality>1</generateCommonality>
 
 		<!--不继承品质&染色-->
 		<comps Inherit="false"> 
@@ -402,10 +391,7 @@
 			<layers>
 				<li>Overhead</li>
 			</layers>
-			<tags>
-				<li>SpacerMilitary</li>
-				<li>SiegebreakerArmorSet</li>
-			</tags>
+
 			<defaultOutfitTags>
 				<li>Soldier</li>
 			</defaultOutfitTags>
@@ -454,7 +440,6 @@
 		<equippedStatOffsets>
 			<PainShockThreshold>0.05</PainShockThreshold>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
-		    <WorkSpeedGlobal>0.2</WorkSpeedGlobal>
 		</equippedStatOffsets>
 		
 		<thingCategories Inherit='False'>
@@ -472,10 +457,7 @@
 			<layers>
 				<li>Overhead</li>
 			</layers>
-			<tags>
-				<li>SpacerMilitary</li>
-				<li>SiegebreakerArmorSet</li>
-			</tags>
+
 			<defaultOutfitTags>
 				<li>Soldier</li>
 			</defaultOutfitTags>
@@ -525,7 +507,6 @@
 		<equippedStatOffsets>
 			<PainShockThreshold>0.05</PainShockThreshold>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
-		    <WorkSpeedGlobal>0.2</WorkSpeedGlobal>
 		</equippedStatOffsets>
 		
 		<thingCategories Inherit='False'>
@@ -543,10 +524,7 @@
 			<layers>
 				<li>Overhead</li>
 			</layers>
-			<tags>
-				<li>SpacerMilitary</li>
-				<li>SiegebreakerArmorSet</li>
-			</tags>
+
 			<defaultOutfitTags>
 				<li>Soldier</li>
 			</defaultOutfitTags>
