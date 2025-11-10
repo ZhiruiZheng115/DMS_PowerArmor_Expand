@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 
 <Defs>
-	<!--实验性装具-->
+	<!--实验性兵装-->
 	<ResearchProjectDef ParentName="DMS_BaseTech">
 		<defName>DMS_ExperimentalGear</defName>
 		<label>experimental gear</label>
@@ -86,15 +86,14 @@
       <soundWear>Wear_PowerArmor</soundWear>
       <soundRemove>Remove_PowerArmor</soundRemove>
     </apparel>
-	
-	<colorGenerator Class="ColorGenerator_Options" Inherit="False"/>
-
 	<!-- 技能计时需要 -->
 	<tickerType>Normal</tickerType>
 
-	<comps Inherit="false"> <!--不继承品质&染色-->
-      	<li Class="CompProperties_Forbiddable"/>
 
+
+	<!--不继承品质&染色-->
+	<comps Inherit="false">
+      	<li Class="CompProperties_Forbiddable"/>
 		<!-- 这部分需要改成符合设定的 -->
 		<li Class="CompProperties_ApparelReloadable">
 			<maxCharges>5</maxCharges>
@@ -329,6 +328,7 @@
 	</ThingDef>
 
 	<ThingDef Name="DMS_ApparelArmorHelmetBase" ParentName="ArmorHelmetMakeableBase" Abstract="True">
+
 		<techLevel>Spacer</techLevel>
 		<recipeMaker>
 			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
@@ -343,8 +343,6 @@
 		<tradeability>Sellable</tradeability>
 
 		<!--不继承品质&染色-->
-		
-		<colorGenerator Class="ColorGenerator_Options" Inherit="False"/>
 		<comps Inherit="false"> 
 			<li Class="CompProperties_Forbiddable"/>
 		</comps>
@@ -393,7 +391,7 @@
 		</thingSetMakerTags>
 		<apparel>
 			<bodyPartGroups>
-				<li>FullHead</li>
+				<li>UpperHead</li>
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
 			<drawData>
