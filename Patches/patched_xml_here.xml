@@ -4,36 +4,36 @@
     <Operation Class="PatchOperationAdd">
         <xpath>Defs/Fortified.HeavyEquippableDef[defName="AverageHumanCanUse"]/EquippableWithApparel</xpath>
         <value>
-            <li>DMS_Apparel_MKP_PowerArmor</li>
-            <li>DMS_Apparel_MKT_PowerArmor</li>
-            <li>DMS_Apparel_MKJ_PowerArmor</li>
+            <li>DMS_Apparel_MKPPowerArmor</li>
+            <li>DMS_Apparel_MKTPowerArmor</li>
+            <li>DMS_Apparel_MKJPowerArmor</li>
 		</value>
     </Operation>
 
     <Operation Class="PatchOperationAdd">
         <xpath>Defs/Fortified.HeavyEquippableDef[defName="LightAutomatroid"]/EquippableWithApparel</xpath>
         <value>
-            <li>DMS_Apparel_MKP_PowerArmor</li>
-            <li>DMS_Apparel_MKT_PowerArmor</li>
-            <li>DMS_Apparel_MKJ_PowerArmor</li>
+            <li>DMS_Apparel_MKPPowerArmor</li>
+            <li>DMS_Apparel_MKTPowerArmor</li>
+            <li>DMS_Apparel_MKJPowerArmor</li>
         </value>
     </Operation>
 
 	<Operation Class="PatchOperationAdd">
         <xpath>Defs/Fortified.HeavyEquippableDef[defName="StandardAutomatroid"]/EquippableWithApparel</xpath>
         <value>
-            <li>DMS_Apparel_MKP_PowerArmor</li>
-            <li>DMS_Apparel_MKT_PowerArmor</li>
-            <li>DMS_Apparel_MKJ_PowerArmor</li>
+            <li>DMS_Apparel_MKPPowerArmor</li>
+            <li>DMS_Apparel_MKTPowerArmor</li>
+            <li>DMS_Apparel_MKJPowerArmor</li>
         </value>
     </Operation>
 
 	<Operation Class="PatchOperationAdd">
         <xpath>Defs/Fortified.HeavyEquippableDef[defName="BulkyAutomatroid"]/EquippableWithApparel</xpath>
         <value>
-            <li>DMS_Apparel_MKP_PowerArmor</li>
-            <li>DMS_Apparel_MKT_PowerArmor</li>
-            <li>DMS_Apparel_MKJ_PowerArmor</li>
+            <li>DMS_Apparel_MKPPowerArmor</li>
+            <li>DMS_Apparel_MKTPowerArmor</li>
+            <li>DMS_Apparel_MKJPowerArmor</li>
         </value>
     </Operation>
 </Patch>

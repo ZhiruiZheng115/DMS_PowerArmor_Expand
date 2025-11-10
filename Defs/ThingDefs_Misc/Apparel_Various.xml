@@ -25,7 +25,7 @@
       <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
       <researchPrerequisite>DMS_ExperimentalGear</researchPrerequisite>
       <skillRequirements>
-        <Crafting>7</Crafting>
+        <Crafting>12</Crafting>
       </skillRequirements>
       <recipeUsers Inherit="False">
         <li>FabricationBench</li>
@@ -35,7 +35,8 @@
       <texPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
-    <generateCommonality>2</generateCommonality>
+    <generateCommonality>0.25</generateCommonality>
+	<tradeability>Sellable</tradeability>
     <statBases>
       <WorkToMake>60000</WorkToMake>
       <MaxHitPoints>340</MaxHitPoints>
@@ -86,6 +87,11 @@
       <soundWear>Wear_PowerArmor</soundWear>
       <soundRemove>Remove_PowerArmor</soundRemove>
     </apparel>
+
+	<thingSetMakerTags>
+		<li>RewardSpecial</li>
+	</thingSetMakerTags>
+
 	<!-- 技能计时需要 -->
 	<tickerType>Normal</tickerType>
 
@@ -111,7 +117,7 @@
 			<!-- <description>TODO</description> -->
 			<!-- <iconPath>TODO</iconPath> -->
 			<cooldownTicks>180000</cooldownTicks>
-			<hediffDef>DMS_Emergency_hemostasis</hediffDef>
+			<hediffDef>DMS_Emergency_hemostasis</hediffDef> <!--修改为hediffdef: DMS_Hediff_EmergencyHemostasis-->
 			<!-- <cooldownGerund>TODO</cooldownGerund> -->
 		</li>
     </comps>
@@ -120,7 +126,7 @@
 
 
   <ThingDef ParentName="DMS_ApparelArmorPowerBase">
-        <defName>DMS_Apparel_MKP_PowerArmor</defName>
+        <defName>DMS_Apparel_MKPPowerArmor</defName>
         <label>MK P. power armor</label>
         <description>TODO</description>
         <recipeMaker>
@@ -155,7 +161,7 @@
   </ThingDef>
 
   <ThingDef ParentName="DMS_ApparelArmorPowerBase">
-        <defName>DMS_Apparel_MKJ_PowerArmor</defName>
+        <defName>DMS_Apparel_MKJPowerArmor</defName>
         <label>MK J. power armor</label>
         <description>TODO</description>
 		<graphicData>
@@ -163,14 +169,14 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<uiIconScale>1</uiIconScale>
-		<tradeability>Sellable</tradeability>
-		<generateCommonality>0.1</generateCommonality>
+		
 		<costList>
 			<ComponentSpacer>6</ComponentSpacer>
 			<ComponentIndustrial>2</ComponentIndustrial>
 			<Plasteel>160</Plasteel>
 			<Uranium>40</Uranium>
 		</costList>
+
 		<statBases>
 			<WorkToMake>77000</WorkToMake>
 			<MaxHitPoints>380</MaxHitPoints>
@@ -185,16 +191,16 @@
 			<EnergyShieldRechargeRate>0.02</EnergyShieldRechargeRate>
 			<EnergyShieldEnergyMax>1</EnergyShieldEnergyMax>
 		</statBases>
+
 		<equippedStatOffsets>
            <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
            <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
 		</equippedStatOffsets>
+
 		<thingCategories Inherit='False'>
 			<li>ApparelArmor</li>
 		</thingCategories>
-		<thingSetMakerTags>
-			<li>RewardSpecial</li>
-		</thingSetMakerTags>
+
 		<apparel>
 			<bodyPartGroups>
 				<li>Neck</li>
@@ -217,16 +223,11 @@
 			</defaultOutfitTags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
 		</apparel>
+
 		<recipeMaker>
-			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
-			<researchPrerequisite>DMS_ExperimentalGear</researchPrerequisite>
-			<skillRequirements>
-				<Crafting>9</Crafting>
-			</skillRequirements>
-			<recipeUsers Inherit="False">
-				<li>FabricationBench</li>
-			</recipeUsers>
-		</recipeMaker>
+          <displayPriority>106</displayPriority>
+        </recipeMaker>
+
 		<tradeTags>
 			<li>HiTechArmor</li>
 			<li>Armor</li>
@@ -234,7 +235,7 @@
 	</ThingDef>
 
   <ThingDef ParentName="DMS_ApparelArmorPowerBase">
-		<defName>DMS_Apparel_MKT_PowerArmor</defName>
+		<defName>DMS_Apparel_MKTPowerArmor</defName>
 		<label>MK T. power armor</label>
 		<description>TODO</description>
 		<graphicData>
@@ -242,8 +243,11 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<uiIconScale>1</uiIconScale>
-		<tradeability>Sellable</tradeability>
-		<generateCommonality>0.1</generateCommonality>
+
+		<recipeMaker>
+          <displayPriority>107</displayPriority>
+        </recipeMaker>
+
 		<costList>
 			<ComponentSpacer>6</ComponentSpacer>
 			<ComponentIndustrial>2</ComponentIndustrial>
@@ -264,16 +268,16 @@
 			<EnergyShieldRechargeRate>0.02</EnergyShieldRechargeRate>
 			<EnergyShieldEnergyMax>1</EnergyShieldEnergyMax>
 		</statBases>
+
 		<equippedStatOffsets>
            <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
            <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
 		</equippedStatOffsets>
+
 		<thingCategories Inherit='False'>
 			<li>ApparelArmor</li>
 		</thingCategories>
-		<thingSetMakerTags>
-			<li>RewardSpecial</li>
-		</thingSetMakerTags>
+
 		<apparel>
 			<bodyPartGroups>
 				<li>Neck</li>
@@ -296,31 +300,23 @@
 			</defaultOutfitTags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
 		</apparel>
-		<recipeMaker>
-			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
-			<researchPrerequisite>DMS_ExperimentalGear</researchPrerequisite>
-			<skillRequirements>
-				<Crafting>9</Crafting>
-			</skillRequirements>
-			<recipeUsers Inherit="False">
-				<li>FabricationBench</li>
-			</recipeUsers>
-		</recipeMaker>
+
 		<comps>
-      <li Class="VEF.Apparels.CompProperties_ShieldBubble">
-			  <compClass>VEF.Apparels.CompShieldBubble</compClass>
-		   	<blockRangedAttack>true</blockRangedAttack>
-			  <showWhenDrafted>true</showWhenDrafted>
-			  <showOnHostiles>true</showOnHostiles>
-			  <showOnNeutralInCombat>true</showOnNeutralInCombat>
-			  <shieldTexPath>Other/ShieldBubble</shieldTexPath>
-			  <EnergyShieldRechargeRate>30</EnergyShieldRechargeRate>
-			  <EnergyShieldEnergyMax>30</EnergyShieldEnergyMax>
-			  <minShieldSize>1.4</minShieldSize>
-			  <maxShieldSize>1.8</maxShieldSize>
-			  <disableRotation>true</disableRotation>
-	    </li>
+			<li Class="VEF.Apparels.CompProperties_ShieldBubble">
+				<compClass>VEF.Apparels.CompShieldBubble</compClass>
+				<blockRangedAttack>true</blockRangedAttack>
+				<showWhenDrafted>true</showWhenDrafted>
+				<showOnHostiles>true</showOnHostiles>
+				<showOnNeutralInCombat>true</showOnNeutralInCombat>
+				<shieldTexPath>Other/ShieldBubble</shieldTexPath>
+				<EnergyShieldRechargeRate>30</EnergyShieldRechargeRate>
+				<EnergyShieldEnergyMax>30</EnergyShieldEnergyMax>
+				<minShieldSize>1.4</minShieldSize>
+				<maxShieldSize>1.8</maxShieldSize>
+				<disableRotation>true</disableRotation>
+			</li>
 		</comps>
+
 		<tradeTags>
 			<li>HiTechArmor</li>
 			<li>Armor</li>
@@ -328,19 +324,24 @@
 	</ThingDef>
 
 	<ThingDef Name="DMS_ApparelArmorHelmetBase" ParentName="ArmorHelmetMakeableBase" Abstract="True">
-
 		<techLevel>Spacer</techLevel>
+
 		<recipeMaker>
 			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
 			<researchPrerequisite>DMS_ExperimentalGear</researchPrerequisite>
 			<skillRequirements>
-				<Crafting>9</Crafting>
+				<Crafting>12</Crafting>
 			</skillRequirements>
 			<recipeUsers Inherit="False">
 				<li>FabricationBench</li>
 			</recipeUsers>
 		</recipeMaker>
-		<tradeability>Sellable</tradeability>
+
+		<thingSetMakerTags>
+			<li>RewardSpecial</li>
+		</thingSetMakerTags>
+
+		<generateCommonality>0.25</generateCommonality>
 
 		<!--不继承品质&染色-->
 		<comps Inherit="false"> 
@@ -354,18 +355,19 @@
 		<defName>DMS_Apparel_AuxiliaryHelmet</defName>
 		<label>auxiliary helmet</label>
 		<description>TODO</description>
-		<tradeability>Sellable</tradeability>
-		<generateCommonality>0.25</generateCommonality>
+		
 		<graphicData>
 			<texPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
+
 		<costList>
 			<ComponentSpacer>1</ComponentSpacer>
 			<ComponentIndustrial>1</ComponentIndustrial>
 			<Plasteel>45</Plasteel>
 		</costList>
+
 		<statBases>
 			<WorkToMake>28250</WorkToMake>
 			<MaxHitPoints>170</MaxHitPoints>
@@ -378,17 +380,17 @@
 			<Insulation_Heat>2</Insulation_Heat>
 			<EquipDelay>6</EquipDelay>
 		</statBases>
+
 		<equippedStatOffsets>
 			<PainShockThreshold>0.05</PainShockThreshold>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
 		    <WorkSpeedGlobal>0.2</WorkSpeedGlobal>
 		</equippedStatOffsets>
+
 		<thingCategories Inherit='False'>
 			<li>ArmorHeadgear</li>
 		</thingCategories>
-		<thingSetMakerTags>
-			<li>RewardSpecial</li>
-		</thingSetMakerTags>
+
 		<apparel>
 			<bodyPartGroups>
 				<li>UpperHead</li>
@@ -409,16 +411,6 @@
 			</defaultOutfitTags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
 		</apparel>
-		<recipeMaker>
-			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
-			<researchPrerequisite>DMS_ExperimentalGear</researchPrerequisite>
-			<skillRequirements>
-				<Crafting>9</Crafting>
-			</skillRequirements>
-			<recipeUsers Inherit="False">
-				<li>FabricationBench</li>
-			</recipeUsers>
-		</recipeMaker>
 
 		<tradeTags>
 			<li>HiTechArmor</li>
@@ -429,9 +421,143 @@
 	<!--射手头盔-->
 	<!--defname:DMS_Apparel_ShooterHelmet-->
 	<!--label:shooter helmet-->
+	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
+		<defName>DMS_Apparel_ShooterHelmet</defName>
+		<label>shooter helmet</label>
+		<description>TODO</description>
+
+		<graphicData>
+			<texPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet_south</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1</drawSize>
+		</graphicData>
+
+		<costList>
+			<ComponentSpacer>1</ComponentSpacer>
+			<ComponentIndustrial>1</ComponentIndustrial>
+			<Plasteel>45</Plasteel>
+		</costList>
+
+		<statBases>
+			<WorkToMake>28250</WorkToMake>
+			<MaxHitPoints>170</MaxHitPoints>
+			<Mass>2.5</Mass>
+			<Flammability>0.4</Flammability>
+			<ArmorRating_Sharp>1.18</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.47</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.48</ArmorRating_Heat>
+			<Insulation_Cold>4</Insulation_Cold>
+			<Insulation_Heat>2</Insulation_Heat>
+			<EquipDelay>6</EquipDelay>
+		</statBases>
+
+		<equippedStatOffsets>
+			<PainShockThreshold>0.05</PainShockThreshold>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
+		    <WorkSpeedGlobal>0.2</WorkSpeedGlobal>
+		</equippedStatOffsets>
+		
+		<thingCategories Inherit='False'>
+			<li>ArmorHeadgear</li>
+		</thingCategories>
+
+		<apparel>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
+			<drawData>
+				<scale>0.75</scale>
+			</drawData>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<tags>
+				<li>SpacerMilitary</li>
+				<li>SiegebreakerArmorSet</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+		</apparel>
+
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+		</tradeTags>
+
+	</ThingDef>
 
 	<!--重型防护头盔-->
 	<!--defname:DMS_Apparel_HeavyProtectiveHelmet-->
 	<!--label:heavy protective helmet-->
+	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
+		<defName>DMS_Apparel_HeavyProtectiveHelmet</defName>
+		<label>heavy protective helmet</label>
+		<description>TODO</description>
+
+		<graphicData>
+			<texPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet_south</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1</drawSize>
+		</graphicData>
+
+		<costList>
+			<ComponentSpacer>1</ComponentSpacer>
+			<ComponentIndustrial>1</ComponentIndustrial>
+			<Plasteel>45</Plasteel>
+		</costList>
+
+		<statBases>
+			<WorkToMake>28250</WorkToMake>
+			<MaxHitPoints>170</MaxHitPoints>
+			<Mass>2.5</Mass>
+			<Flammability>0.4</Flammability>
+			<ArmorRating_Sharp>1.18</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.47</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.48</ArmorRating_Heat>
+			<Insulation_Cold>4</Insulation_Cold>
+			<Insulation_Heat>2</Insulation_Heat>
+			<EquipDelay>6</EquipDelay>
+		</statBases>
+
+		<equippedStatOffsets>
+			<PainShockThreshold>0.05</PainShockThreshold>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
+		    <WorkSpeedGlobal>0.2</WorkSpeedGlobal>
+		</equippedStatOffsets>
+		
+		<thingCategories Inherit='False'>
+			<li>ArmorHeadgear</li>
+		</thingCategories>
+
+		<apparel>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
+			<drawData>
+				<scale>0.75</scale>
+			</drawData>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<tags>
+				<li>SpacerMilitary</li>
+				<li>SiegebreakerArmorSet</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+		</apparel>
+
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+		</tradeTags>
+	</ThingDef>
+		
 
 </Defs>
