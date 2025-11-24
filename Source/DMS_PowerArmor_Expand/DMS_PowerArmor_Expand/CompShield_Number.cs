@@ -158,10 +158,10 @@ namespace DMS_PowerArmor_Expand
     {
         public CompShield? shield;
 
-        private static readonly Texture2D FullShieldBarTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.2f, 0.2f, 0.24f));
+        private static readonly Texture2D FullShieldBarTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.875f, 0.875f, 0.875f));
 
         private static readonly Texture2D EmptyShieldBarTex = SolidColorMaterials.NewSolidColorTexture(Color.clear);
-
+        private static FieldInfo ticksToReset_Fi = AccessTools.Field(typeof(CompShield), "ticksToReset");
         public Gizmo_EnergyShieldStatus_Number()
         {
             Order = -100f;
@@ -188,7 +188,15 @@ namespace DMS_PowerArmor_Expand
             Widgets.FillableBar(rect4, fillPercent, FullShieldBarTex, EmptyShieldBarTex, doBorder: false);
             Text.Font = GameFont.Small;
             Text.Anchor = TextAnchor.MiddleCenter;
-            Widgets.Label(rect4, (shield.parent.GetStatValue(StatDefOf.EnergyShieldEnergyMax) - shield.Energy).ToString("F0") + " / " + (shield.parent.GetStatValue(StatDefOf.EnergyShieldEnergyMax)).ToString("F0"));
+            //if (shield.ShieldState == ShieldState.Active)
+            //{
+            //    Widgets.Label(rect4, (shield.parent.GetStatValue(StatDefOf.EnergyShieldEnergyMax) - shield.Energy).ToString("F0") + " / " + (shield.parent.GetStatValue(StatDefOf.EnergyShieldEnergyMax)).ToString("F0"));
+            //}
+            //else
+            if (shield.ShieldState == ShieldState.Resetting)
+            {
+                Widgets.Label(rect4, "PeriodSeconds".Translate(((int)ticksToReset_Fi.GetValue(shield) / GenTicks.TicksPerRealSecond).ToString("F0")).ToString().Colorize(new Color(0.257f, 0.257f, 0.257f)));
+            }
             Text.Anchor = TextAnchor.UpperLeft;
             TooltipHandler.TipRegion(rect2, "DMS_PowerArmor_Expand_ShieldPersonalTip".Translate());
             return new GizmoResult(GizmoState.Clear);
