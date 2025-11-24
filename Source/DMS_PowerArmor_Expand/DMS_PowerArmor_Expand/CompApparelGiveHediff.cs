@@ -15,6 +15,7 @@ namespace DMS_PowerArmor_Expand
         [MustTranslate]
         public string cooldownGerund = "on cooldown";
         public NamedArgument CooldownVerbArgument => cooldownGerund.CapitalizeFirst().Named("COOLDOWNGERUND");
+        public TargetingParameters? targetingParameters;
         public CompProperties_ApparelGiveHediff()
         {
             compClass = typeof(CompApparelGiveHediff);
@@ -45,7 +46,7 @@ namespace DMS_PowerArmor_Expand
         public override void Initialize(CompProperties props)
         {
             base.Initialize(props);
-            gizmoTex = ContentFinder<Texture2D>.Get(Props.iconPath) ?? BaseContent.BadTex;
+            gizmoTex = Props.iconPath != null ? ContentFinder<Texture2D>.Get(Props.iconPath) : BaseContent.BadTex;
         }
         public override IEnumerable<Gizmo> CompGetWornGizmosExtra()
         {
@@ -81,6 +82,10 @@ namespace DMS_PowerArmor_Expand
                         cooldownInTicks = -1;
                     }
                 };
+                if (Props.targetingParameters != null && !Props.targetingParameters.CanTarget(Wearer))
+                {
+                    command_Action.Disable();
+                }
             }
         }
         public override void PostExposeData()

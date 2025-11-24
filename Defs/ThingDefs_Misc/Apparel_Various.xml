@@ -14,158 +14,164 @@
 		<researchViewX>5</researchViewX>
 		<researchViewY>0.5</researchViewY>
 		<techprintCount>1</techprintCount>
-        <techprintCommonality>0.25</techprintCommonality>
-        <techprintMarketValue>1000</techprintMarketValue>
-        <heldByFactionCategoryTags><li>DMS</li></heldByFactionCategoryTags>
+		<techprintCommonality>0.25</techprintCommonality>
+		<techprintMarketValue>1000</techprintMarketValue>
+		<heldByFactionCategoryTags>
+			<li>DMS</li>
+		</heldByFactionCategoryTags>
 	</ResearchProjectDef>
 
-  <ThingDef Name="DMS_ApparelArmorPowerBase" ParentName="ArmorMachineableBase" Abstract="True">
-    <techLevel>Spacer</techLevel>
-    <recipeMaker>
-      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
-      <researchPrerequisite>DMS_ExperimentalGear</researchPrerequisite>
-      <skillRequirements>
-        <Crafting>12</Crafting>
-      </skillRequirements>
-      <recipeUsers Inherit="False">
-        <li>FabricationBench</li>
-      </recipeUsers>
-    </recipeMaker>
-    <graphicData>
-      <texPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
-    </graphicData>
-    <generateCommonality>1</generateCommonality>
-	<tradeability>Sellable</tradeability>
-    <statBases>
-      <WorkToMake>60000</WorkToMake>
-      <MaxHitPoints>340</MaxHitPoints>
-      <Mass>12</Mass>
-      <Flammability>0.4</Flammability>
-      <ArmorRating_Sharp>1.06</ArmorRating_Sharp>
-      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
-      <ArmorRating_Heat>0.54</ArmorRating_Heat>
-      <Insulation_Cold>68</Insulation_Cold>
-      <Insulation_Heat>10</Insulation_Heat>
-      <EquipDelay>14</EquipDelay>
-    </statBases>
-    <equippedStatOffsets>
-      <MoveSpeed>-0.25</MoveSpeed>
-      <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
-      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
-    </equippedStatOffsets>
-    <thingCategories>
-      <li>ApparelArmor</li>
-    </thingCategories>
-    <tradeTags>
-      <li>HiTechArmor</li>
-      <li>Armor</li>
-    </tradeTags>
-    <costList>
-      <ComponentSpacer>4</ComponentSpacer>
-      <Plasteel>100</Plasteel>
-      <Uranium>20</Uranium>
-    </costList>
-    <apparel>
-      <bodyPartGroups>
-        <li>Torso</li>
-        <li>Neck</li>
-        <li>Shoulders</li>
-        <li>Arms</li>
-        <li>Legs</li>
-      </bodyPartGroups>
-      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</wornGraphicPath>
-      <layers>
-        <li>Middle</li>
-        <li>Shell</li>
-      </layers>
-      <defaultOutfitTags>
-        <li>Soldier</li>
-        <li>Spacefarer</li>
-      </defaultOutfitTags>
-      <useDeflectMetalEffect>true</useDeflectMetalEffect>
-      <soundWear>Wear_PowerArmor</soundWear>
-      <soundRemove>Remove_PowerArmor</soundRemove>
-    </apparel>
+	<ThingDef Name="DMS_ApparelArmorPowerBase" ParentName="ArmorMachineableBase" Abstract="True">
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<researchPrerequisite>DMS_ExperimentalGear</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>12</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<generateCommonality>1</generateCommonality>
+		<tradeability>Sellable</tradeability>
+		<statBases>
+			<WorkToMake>60000</WorkToMake>
+			<MaxHitPoints>340</MaxHitPoints>
+			<Mass>12</Mass>
+			<Flammability>0.4</Flammability>
+			<ArmorRating_Sharp>1.06</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.54</ArmorRating_Heat>
+			<Insulation_Cold>68</Insulation_Cold>
+			<Insulation_Heat>10</Insulation_Heat>
+			<EquipDelay>14</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.25</MoveSpeed>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+		</equippedStatOffsets>
+		<thingCategories>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+		</tradeTags>
+		<costList>
+			<ComponentSpacer>4</ComponentSpacer>
+			<Plasteel>100</Plasteel>
+			<Uranium>20</Uranium>
+		</costList>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</wornGraphicPath>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+				<li>Spacefarer</li>
+			</defaultOutfitTags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<soundWear>Wear_PowerArmor</soundWear>
+			<soundRemove>Remove_PowerArmor</soundRemove>
+		</apparel>
 
-	<thingSetMakerTags>
-		<li>RewardSpecial</li>
-	</thingSetMakerTags>
+		<thingSetMakerTags>
+			<li>RewardSpecial</li>
+		</thingSetMakerTags>
 
-	<!-- 技能计时需要 -->
-	<tickerType>Normal</tickerType>
-
-
-
-	<!--不继承品质&染色-->
-	<comps Inherit="false">
-      	<li Class="CompProperties_Forbiddable"/>
-		<!-- 这部分需要改成符合设定的 -->
-		<li Class="CompProperties_ApparelReloadable">
-			<maxCharges>5</maxCharges>
-			<ammoDef>Chemfuel</ammoDef>
-			<ammoCountPerCharge>20</ammoCountPerCharge>
-			<baseReloadTicks>60</baseReloadTicks>
-			<soundReload>Standard_Reload</soundReload>
-			<hotKey>Misc4</hotKey>
-			<chargeNoun>jump</chargeNoun>
-			<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
-		</li>
-
-		<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelGiveHediff">
-			<!-- <label>TODO</label> -->
-			<!-- <description>TODO</description> -->
-			<!-- <iconPath>TODO</iconPath> -->
-			<cooldownTicks>180000</cooldownTicks>
-			<hediffDef>DMS_Emergency_hemostasis</hediffDef> <!--修改为hediffdef: DMS_Hediff_EmergencyHemostasis-->
-			<!-- <cooldownGerund>TODO</cooldownGerund> -->
-		</li>
-    </comps>
-  </ThingDef>
+		<!-- 技能计时需要 -->
+		<tickerType>Normal</tickerType>
 
 
 
-  <ThingDef ParentName="DMS_ApparelArmorPowerBase">
-        <defName>DMS_Apparel_MKPPowerArmor</defName>
-        <label>MK P. power armor</label>
-        <description>TODO</description>
-        <recipeMaker>
-          <displayPriority>105</displayPriority>
-        </recipeMaker>
-        <graphicData>
-            <texPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</texPath>
-            <graphicClass>Graphic_Single</graphicClass>
-        </graphicData>
-        
-        <apparel>
-            <bodyPartGroups>
-                <li>Neck</li>
-                <li>Torso</li>
-                <li>Shoulders</li>
-                <li>Arms</li>
-                <li>Legs</li>
-            </bodyPartGroups>
-            <wornGraphicPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</wornGraphicPath>
-            <useWornGraphicMask>true</useWornGraphicMask>
+		<!--不继承品质&染色-->
+		<comps Inherit="false">
+			<li Class="CompProperties_Forbiddable"/>
+			<!-- 这部分需要改成符合设定的 -->
+			<li Class="CompProperties_ApparelReloadable">
+				<maxCharges>5</maxCharges>
+				<ammoDef>Chemfuel</ammoDef>
+				<ammoCountPerCharge>20</ammoCountPerCharge>
+				<baseReloadTicks>60</baseReloadTicks>
+				<soundReload>Standard_Reload</soundReload>
+				<hotKey>Misc4</hotKey>
+				<chargeNoun>jump</chargeNoun>
+				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+			</li>
+
+			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelGiveHediff">
+				<!-- <label>TODO</label> -->
+				<!-- <description>TODO</description> -->
+				<!-- <iconPath>TODO</iconPath> -->
+				<cooldownTicks>180000</cooldownTicks>
+				<hediffDef>DMS_Emergency_hemostasis</hediffDef>				<!--修改为hediffdef: DMS_Hediff_EmergencyHemostasis-->
+				<!-- <cooldownGerund>TODO</cooldownGerund> -->
+				<targetingParameters>
+					<canTargetSelf>true</canTargetSelf>
+					<canTargetMechs>false</canTargetMechs>
+				</targetingParameters>
+			</li>
+		</comps>
+	</ThingDef>
+
+
+
+	<ThingDef ParentName="DMS_ApparelArmorPowerBase">
+		<defName>DMS_Apparel_MKPPowerArmor</defName>
+		<label>MK P. power armor</label>
+		<description>TODO</description>
+		<recipeMaker>
+			<displayPriority>105</displayPriority>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+
+		<apparel>
+			<bodyPartGroups>
+				<li>Neck</li>
+				<li>Torso</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
 			<layers>
 				<li>Middle</li>
 				<li>Shell</li>
 			</layers>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
-        </apparel>
-        
-  </ThingDef>
+		</apparel>
 
-  <ThingDef ParentName="DMS_ApparelArmorPowerBase">
-        <defName>DMS_Apparel_MKJPowerArmor</defName>
-        <label>MK J. power armor</label>
-        <description>TODO</description>
+	</ThingDef>
+
+	<ThingDef ParentName="DMS_ApparelArmorPowerBase">
+		<defName>DMS_Apparel_MKJPowerArmor</defName>
+		<label>MK J. power armor</label>
+		<description>TODO</description>
 		<graphicData>
 			<texPath>Things/Apparel/MKJ_Power_Armor/MK_JPowerArmor</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<uiIconScale>1</uiIconScale>
-		
+
 		<costList>
 			<ComponentSpacer>6</ComponentSpacer>
 			<ComponentIndustrial>2</ComponentIndustrial>
@@ -189,8 +195,8 @@
 		</statBases>
 
 		<equippedStatOffsets>
-           <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
-           <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
 		</equippedStatOffsets>
 
 		<thingCategories Inherit='False'>
@@ -217,16 +223,16 @@
 		</apparel>
 
 		<recipeMaker>
-          <displayPriority>106</displayPriority>
-        </recipeMaker>
+			<displayPriority>106</displayPriority>
+		</recipeMaker>
 
 		<tradeTags>
 			<li>HiTechArmor</li>
 			<li>Armor</li>
-		 </tradeTags>
+		</tradeTags>
 	</ThingDef>
 
-  <ThingDef ParentName="DMS_ApparelArmorPowerBase">
+	<ThingDef ParentName="DMS_ApparelArmorPowerBase">
 		<defName>DMS_Apparel_MKTPowerArmor</defName>
 		<label>MK T. power armor</label>
 		<description>TODO</description>
@@ -237,8 +243,8 @@
 		<uiIconScale>1</uiIconScale>
 
 		<recipeMaker>
-          <displayPriority>107</displayPriority>
-        </recipeMaker>
+			<displayPriority>107</displayPriority>
+		</recipeMaker>
 
 		<costList>
 			<ComponentSpacer>6</ComponentSpacer>
@@ -257,13 +263,13 @@
 			<Insulation_Cold>70</Insulation_Cold>
 			<Insulation_Heat>12</Insulation_Heat>
 			<EquipDelay>20</EquipDelay>
-			<EnergyShieldRechargeRate>0.02</EnergyShieldRechargeRate>
-			<EnergyShieldEnergyMax>1</EnergyShieldEnergyMax>
+			<EnergyShieldRechargeRate>20</EnergyShieldRechargeRate>
+			<EnergyShieldEnergyMax>200</EnergyShieldEnergyMax>
 		</statBases>
 
 		<equippedStatOffsets>
-           <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
-           <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
 		</equippedStatOffsets>
 
 		<thingCategories Inherit='False'>
@@ -290,8 +296,18 @@
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
 		</apparel>
 
+		<modExtensions>
+			<!--移动速度上限，目前算法可能有性能问题，待测试-->
+			<li Class="DMS_PowerArmor_Expand.StatLimit_Apparel">
+				<equippedStatModifier>
+					<MoveSpeed>4</MoveSpeed>
+				</equippedStatModifier>
+			</li>
+		</modExtensions>
+
+		<!--删除VEF相关内容-->
 		<comps>
-			<li Class="VEF.Apparels.CompProperties_ShieldBubble">
+			<!-- <li Class="VEF.Apparels.CompProperties_ShieldBubble">
 				<compClass>VEF.Apparels.CompShieldBubble</compClass>
 				<blockRangedAttack>true</blockRangedAttack>
 				<showWhenDrafted>true</showWhenDrafted>
@@ -303,6 +319,12 @@
 				<minShieldSize>1.4</minShieldSize>
 				<maxShieldSize>1.8</maxShieldSize>
 				<disableRotation>true</disableRotation>
+			</li> -->
+			<li Class="DMS_PowerArmor_Expand.CompProperties_ShieldNumber"><!--继承自原版CompProperties_Shield，配置逻辑一致-->
+        <energyLossPerDamage>10</energyLossPerDamage><!--每次受击损失能量-->
+        <blocksRangedWeapons>false</blocksRangedWeapons>
+				<energyOnReset>200</energyOnReset>
+				<maxDamageCanAbsorb>30</maxDamageCanAbsorb><!--护盾点数-->
 			</li>
 		</comps>
 
@@ -333,7 +355,7 @@
 		<generateCommonality>1</generateCommonality>
 
 		<!--不继承品质&染色-->
-		<comps Inherit="false"> 
+		<comps Inherit="false">
 			<li Class="CompProperties_Forbiddable"/>
 		</comps>
 
@@ -344,7 +366,7 @@
 		<defName>DMS_Apparel_AuxiliaryHelmet</defName>
 		<label>auxiliary helmet</label>
 		<description>TODO</description>
-		
+
 		<graphicData>
 			<texPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -373,7 +395,7 @@
 		<equippedStatOffsets>
 			<PainShockThreshold>0.05</PainShockThreshold>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
-		    <WorkSpeedGlobal>0.2</WorkSpeedGlobal>
+			<WorkSpeedGlobal>0.2</WorkSpeedGlobal>
 		</equippedStatOffsets>
 
 		<thingCategories Inherit='False'>
@@ -441,7 +463,7 @@
 			<PainShockThreshold>0.05</PainShockThreshold>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
 		</equippedStatOffsets>
-		
+
 		<thingCategories Inherit='False'>
 			<li>ArmorHeadgear</li>
 		</thingCategories>
@@ -508,7 +530,7 @@
 			<PainShockThreshold>0.05</PainShockThreshold>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.5</VacuumResistance>
 		</equippedStatOffsets>
-		
+
 		<thingCategories Inherit='False'>
 			<li>ArmorHeadgear</li>
 		</thingCategories>
@@ -536,6 +558,6 @@
 			<li>Armor</li>
 		</tradeTags>
 	</ThingDef>
-		
+
 
 </Defs>
