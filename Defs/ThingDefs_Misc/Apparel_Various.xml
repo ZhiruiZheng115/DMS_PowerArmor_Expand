@@ -117,7 +117,7 @@
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelGiveHediff">
 				<!-- <label>TODO</label> -->
 				<!-- <description>TODO</description> -->
-				<!-- <iconPath>TODO</iconPath> -->
+				<iconPath>UI\Abilities\Ability_Emergency_Hemostasis</iconPath>
 				<cooldownTicks>180000</cooldownTicks>
 				<hediffDef>DMS_Emergency_hemostasis</hediffDef>				<!--修改为hediffdef: DMS_Hediff_EmergencyHemostasis-->
 				<!-- <cooldownGerund>TODO</cooldownGerund> -->
@@ -128,8 +128,6 @@
 			</li>
 		</comps>
 	</ThingDef>
-
-
 
 	<ThingDef ParentName="DMS_ApparelArmorPowerBase">
 		<defName>DMS_Apparel_MKPPowerArmor</defName>
@@ -368,7 +366,7 @@
 		<description>TODO</description>
 
 		<graphicData>
-			<texPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet_south</texPath>
+			<texPath>Things/Apparel/Auxiliary_Helmet/DMS_AuxiliaryHelmet_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -406,9 +404,23 @@
 			<bodyPartGroups>
 				<li>UpperHead</li>
 			</bodyPartGroups>
-			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
+			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_AuxiliaryHelmet</wornGraphicPath>
 			<drawData>
 				<scale>0.75</scale>
+				<!-- 调整头盔位置： 辅助头盔 -->
+				<dataSouth>
+					<offset>(0, 0, -0.03)</offset> 
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.03)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0.03, 1, -0.03)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.03, 1, -0.03)</offset>
+					<flip>true</flip>
+				</dataWest>
 			</drawData>
 			<layers>
 				<li>Overhead</li>
@@ -433,7 +445,7 @@
 		<description>TODO</description>
 
 		<graphicData>
-			<texPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet_south</texPath>
+			<texPath>Things/Apparel/Shooter_Helmet/DMS_ShooterHelmet_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -470,9 +482,23 @@
 			<bodyPartGroups>
 				<li>UpperHead</li>
 			</bodyPartGroups>
-			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
+			<wornGraphicPath>Things/Apparel/Shooter_Helmet/DMS_ShooterHelmet</wornGraphicPath>
 			<drawData>
 				<scale>0.75</scale>
+				<!-- 调整头盔位置： 射手头盔 -->
+				<dataSouth>
+					<offset>(0, 0, -0.03)</offset> 
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.03)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0.03, 0, 0.02)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.03, 0, -0.05)</offset>
+					<flip>true</flip>
+				</dataWest>
 			</drawData>
 			<layers>
 				<li>Overhead</li>
@@ -498,7 +524,7 @@
 		<description>TODO</description>
 
 		<graphicData>
-			<texPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet_south</texPath>
+			<texPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -535,9 +561,22 @@
 			<bodyPartGroups>
 				<li>UpperHead</li>
 			</bodyPartGroups>
-			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
+			<wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</wornGraphicPath>
 			<drawData>
 				<scale>0.75</scale>
+				<!-- 调整头盔位置： 重型防护头盔 -->
+				<dataSouth>
+					<offset>(0, 0, -0.03)</offset> 
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.03)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0.03, 0, -0.03)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.03, 0, -0.03)</offset>
+				</dataWest>
 			</drawData>
 			<layers>
 				<li>Overhead</li>
