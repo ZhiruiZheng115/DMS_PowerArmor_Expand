@@ -2,10 +2,11 @@
 <Defs>
   <HediffDef>
     <defName>DMS_Emergency_hemostasis</defName>
-    <label>应急止血</label>
-    <description>通过紧急医疗措施控制出血。减轻疼痛并暂时提高移动能力，但会加速体力消耗</description>
+    <label>emergency hemostasis</label>
+    <description>TODO</description>
     <hediffClass>HediffWithComps</hediffClass>
-    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <defaultLabelColor>(1,1,1)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
     <scenarioCanAdd>true</scenarioCanAdd>
     <maxSeverity>1.0</maxSeverity>
     <isBad>false</isBad>
@@ -25,7 +26,7 @@
         <becomeVisible>false</becomeVisible>
       </li>
       <li>
-        <label>应急止血</label>
+        <label></label>
         <minSeverity>0.01</minSeverity>
         <painOffset>0.1</painOffset>
         <capMods>
@@ -37,7 +38,7 @@
         <totalBleedFactor>0.3</totalBleedFactor>
       </li>
       <li>
-        <label>应急止血</label>
+        <label></label>
         <minSeverity>0.5</minSeverity>
         <painOffset>-0.25</painOffset>
         <capMods>
@@ -49,7 +50,7 @@
         <totalBleedFactor>0.1</totalBleedFactor>
       </li>
       <li>
-        <label>应急止血</label>
+        <label></label>
         <minSeverity>0.9</minSeverity>
         <painOffset>-0.5</painOffset>
         <capMods>

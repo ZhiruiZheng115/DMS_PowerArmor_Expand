@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 
 <Defs>
-	<!--实验性兵装-->
+	<!--科技：实验性兵装-->
 	<ResearchProjectDef ParentName="DMS_BaseTech">
 		<defName>DMS_ExperimentalGear</defName>
 		<label>experimental gear</label>
@@ -427,8 +427,6 @@
 	</ThingDef>
 
 	<!--射手头盔-->
-	<!--defname:DMS_Apparel_ShooterHelmet-->
-	<!--label:shooter helmet-->
 	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
 		<defName>DMS_Apparel_ShooterHelmet</defName>
 		<label>shooter helmet</label>
@@ -494,8 +492,6 @@
 	</ThingDef>
 
 	<!--重型防护头盔-->
-	<!--defname:DMS_Apparel_HeavyProtectiveHelmet-->
-	<!--label:heavy protective helmet-->
 	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
 		<defName>DMS_Apparel_HeavyProtectiveHelmet</defName>
 		<label>heavy protective helmet</label>
