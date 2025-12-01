@@ -368,7 +368,7 @@
 		<description>TODO</description>
 
 		<graphicData>
-			<texPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet_south</texPath>
+			<texPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -406,7 +406,7 @@
 			<bodyPartGroups>
 				<li>UpperHead</li>
 			</bodyPartGroups>
-			<wornGraphicPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
+			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
 			<drawData>
 				<scale>0.75</scale>
 			</drawData>
@@ -433,7 +433,7 @@
 		<description>TODO</description>
 
 		<graphicData>
-			<texPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet_south</texPath>
+			<texPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -470,7 +470,7 @@
 			<bodyPartGroups>
 				<li>UpperHead</li>
 			</bodyPartGroups>
-			<wornGraphicPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
+			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
 			<drawData>
 				<scale>0.75</scale>
 			</drawData>
@@ -498,7 +498,7 @@
 		<description>TODO</description>
 
 		<graphicData>
-			<texPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet_south</texPath>
+			<texPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -535,7 +535,7 @@
 			<bodyPartGroups>
 				<li>UpperHead</li>
 			</bodyPartGroups>
-			<wornGraphicPath>Things/Apparel/Auxiliary_helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
+			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_Auxiliaryhelmet</wornGraphicPath>
 			<drawData>
 				<scale>0.75</scale>
 			</drawData>
