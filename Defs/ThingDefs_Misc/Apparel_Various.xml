@@ -406,7 +406,7 @@
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_AuxiliaryHelmet</wornGraphicPath>
 			<drawData>
-				<scale>0.75</scale>
+				<scale>0.725</scale>
 				<!-- 调整头盔位置： 辅助头盔 -->
 				<dataSouth>
 					<offset>(0, 0, -0.03)</offset> 
@@ -415,16 +415,20 @@
 					<offset>(0, 0, -0.03)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0.03, 1, -0.03)</offset>
+					<offset>(0, 1, -0.03)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.03, 1, -0.03)</offset>
+					<offset>(0, 1, -0.03)</offset>
 					<flip>true</flip>
 				</dataWest>
 			</drawData>
 			<layers>
 				<li>Overhead</li>
 			</layers>
+
+			<!-- <renderSkipFlags>
+				<li>Head</li>
+			</renderSkipFlags> -->
 
 			<defaultOutfitTags>
 				<li>Soldier</li>
@@ -484,7 +488,7 @@
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Shooter_Helmet/DMS_ShooterHelmet</wornGraphicPath>
 			<drawData>
-				<scale>0.75</scale>
+				<scale>0.725</scale>
 				<!-- 调整头盔位置： 射手头盔 -->
 				<dataSouth>
 					<offset>(0, 0, -0.03)</offset> 
@@ -493,10 +497,10 @@
 					<offset>(0, 0, -0.03)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0.03, 0, 0.02)</offset>
+					<offset>(0.05, 0, 0.02)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.03, 0, -0.05)</offset>
+					<offset>(-0.05, 0, -0.05)</offset>
 					<flip>true</flip>
 				</dataWest>
 			</drawData>
@@ -563,7 +567,7 @@
 			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</wornGraphicPath>
 			<drawData>
-				<scale>0.75</scale>
+				<scale>0.725</scale>
 				<!-- 调整头盔位置： 重型防护头盔 -->
 				<dataSouth>
 					<offset>(0, 0, -0.03)</offset> 
@@ -572,10 +576,10 @@
 					<offset>(0, 0, -0.03)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0.03, 0, -0.03)</offset>
+					<offset>(0.05, 0, -0.03)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.03, 0, -0.03)</offset>
+					<offset>(-0.05, 0, -0.03)</offset>
 				</dataWest>
 			</drawData>
 			<layers>
