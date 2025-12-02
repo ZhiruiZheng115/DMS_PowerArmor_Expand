@@ -16,6 +16,7 @@ namespace DMS_PowerArmor_Expand
         public string cooldownGerund = "on cooldown";
         public NamedArgument CooldownVerbArgument => cooldownGerund.CapitalizeFirst().Named("COOLDOWNGERUND");
         public TargetingParameters? targetingParameters;
+        public Texture2D? gizmoTex;
         public CompProperties_ApparelGiveHediff()
         {
             compClass = typeof(CompApparelGiveHediff);
@@ -25,6 +26,17 @@ namespace DMS_PowerArmor_Expand
     {
         private int cooldownInTicks;
         private Texture2D? gizmoTex;
+        public Texture2D? GizmoTex
+        {
+            get 
+            {
+                if (gizmoTex == null)
+                {
+                    gizmoTex = Props.iconPath != null ? ContentFinder<Texture2D>.Get(Props.iconPath) : BaseContent.BadTex;
+                }
+                return gizmoTex;
+            }
+        }
         private CompApparelReloadable? compApparelReloadable;
         public CompApparelReloadable CompApparelReloadable
         {
@@ -43,18 +55,13 @@ namespace DMS_PowerArmor_Expand
                 cooldownInTicks--;
             }
         }
-        public override void Initialize(CompProperties props)
-        {
-            base.Initialize(props);
-            gizmoTex = Props.iconPath != null ? ContentFinder<Texture2D>.Get(Props.iconPath) : BaseContent.BadTex;
-        }
         public override IEnumerable<Gizmo> CompGetWornGizmosExtra()
         {
             Command_Action command_Action = new Command_Action
             {
                 defaultLabel = Props.label,
                 defaultDesc = Props.description,
-                icon = gizmoTex,
+                icon = GizmoTex,
                 activateSound = SoundDefOf.Tick_High,
                 action = delegate
                 {
