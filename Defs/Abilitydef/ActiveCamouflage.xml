@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--主动伪装-->
+  <!--defName: DMS_Hediff_ActiveCamouflage-->
+  <!--label: active camouflage -->
+  <AbilityDef>
+  </AbilityDef>
+
+</Defs>

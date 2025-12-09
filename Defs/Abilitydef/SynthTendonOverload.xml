@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
+  <!--肌群超载-->
+  <!--defName: DMS_Hediff_SynthTendonOverload-->
+  <!--label: synthTendon overload-->
   <AbilityDef>
-    <defName>DMS_XXX_SynthTendonRush</defName>
-    <label>TODO</label>
+    <defName>DMS_Hediff_SynthTendonOverload</defName>
+    <label>synthTendon overload</label>
     <description>TODO</description>
     <iconPath>UI/Abilities/GhoulFrenzy</iconPath>
     <hostile>false</hostile>

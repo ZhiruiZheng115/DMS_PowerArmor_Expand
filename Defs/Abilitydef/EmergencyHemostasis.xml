@@ -66,13 +66,4 @@
       </li>
     </stages>
   </HediffDef>
-
-  <!--肌群超载-->
-  <!--defname: DMS_Hediff_MuscleOverload-->
-  <!--label: muscle overload-->
-
-  <!--主动伪装-->
-  <!--defname: DMS_Hediff_ActiveCamouflage-->
-  <!--label: active camouflage -->
-
 </Defs>
