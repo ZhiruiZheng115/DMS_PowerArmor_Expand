@@ -69,6 +69,24 @@
 			<Uranium>20</Uranium>
 		</costList>
 		<apparel>
+
+			<drawData>
+				<scale>1.125</scale>
+				<dataSouth>
+					<offset>(0, 0, -0.03)</offset> 
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.03)</offset>
+					<layer>80</layer>
+				</dataNorth>
+				<dataEast>
+					<offset>(0, 0, -0.03)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0, 0, -0.03)</offset>
+				</dataWest>
+			</drawData>
+
 			<bodyPartGroups>
 				<li>Torso</li>
 				<li>Neck</li>
@@ -347,6 +365,22 @@
 				<li>FabricationBench</li>
 			</recipeUsers>
 		</recipeMaker>
+		
+		<apparel>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<drawData>
+				<scale>0.725</scale>
+			</drawData>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+		</apparel>
 
 		<thingSetMakerTags>
 			<li>RewardSpecial</li>
@@ -403,12 +437,8 @@
 		</thingCategories>
 
 		<apparel>
-			<bodyPartGroups>
-				<li>UpperHead</li>
-			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_AuxiliaryHelmet</wornGraphicPath>
 			<drawData>
-				<scale>0.75</scale>
 				<!-- 调整头盔位置： 辅助头盔 -->
 				<dataSouth>
 					<offset>(0, 0, -0.03)</offset> 
@@ -417,21 +447,13 @@
 					<offset>(0, 0, -0.03)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0.03, 1, -0.03)</offset>
+					<offset>(0, 0, -0.03)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.03, 1, -0.03)</offset>
+					<offset>(0, 0, -0.03)</offset>
 					<flip>true</flip>
 				</dataWest>
 			</drawData>
-			<layers>
-				<li>Overhead</li>
-			</layers>
-
-			<defaultOutfitTags>
-				<li>Soldier</li>
-			</defaultOutfitTags>
-			<useDeflectMetalEffect>true</useDeflectMetalEffect>
 		</apparel>
 
 		<tradeTags>
@@ -481,12 +503,8 @@
 		</thingCategories>
 
 		<apparel>
-			<bodyPartGroups>
-				<li>UpperHead</li>
-			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Shooter_Helmet/DMS_ShooterHelmet</wornGraphicPath>
 			<drawData>
-				<scale>0.75</scale>
 				<!-- 调整头盔位置： 射手头盔 -->
 				<dataSouth>
 					<offset>(0, 0, -0.03)</offset> 
@@ -495,21 +513,13 @@
 					<offset>(0, 0, -0.03)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0.03, 0, 0.02)</offset>
+					<offset>(0.05, 0, 0.02)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.03, 0, -0.05)</offset>
+					<offset>(-0.05, 0, -0.05)</offset>
 					<flip>true</flip>
 				</dataWest>
 			</drawData>
-			<layers>
-				<li>Overhead</li>
-			</layers>
-
-			<defaultOutfitTags>
-				<li>Soldier</li>
-			</defaultOutfitTags>
-			<useDeflectMetalEffect>true</useDeflectMetalEffect>
 		</apparel>
 
 		<tradeTags>
@@ -560,12 +570,8 @@
 		</thingCategories>
 
 		<apparel>
-			<bodyPartGroups>
-				<li>UpperHead</li>
-			</bodyPartGroups>
 			<wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</wornGraphicPath>
 			<drawData>
-				<scale>0.75</scale>
 				<!-- 调整头盔位置： 重型防护头盔 -->
 				<dataSouth>
 					<offset>(0, 0, -0.03)</offset> 
@@ -574,20 +580,12 @@
 					<offset>(0, 0, -0.03)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0.03, 0, -0.03)</offset>
+					<offset>(0.05, 0, -0.03)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.03, 0, -0.03)</offset>
+					<offset>(-0.05, 0, -0.03)</offset>
 				</dataWest>
 			</drawData>
-			<layers>
-				<li>Overhead</li>
-			</layers>
-
-			<defaultOutfitTags>
-				<li>Soldier</li>
-			</defaultOutfitTags>
-			<useDeflectMetalEffect>true</useDeflectMetalEffect>
 		</apparel>
 
 		<tradeTags>
