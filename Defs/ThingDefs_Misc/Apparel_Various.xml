@@ -120,18 +120,6 @@
 		<!--不继承品质&染色-->
 		<comps Inherit="false">
 			<li Class="CompProperties_Forbiddable"/>
-			<!-- 这部分需要改成符合设定的 -->
-			<li Class="CompProperties_ApparelReloadable">
-				<maxCharges>5</maxCharges>
-				<ammoDef>Chemfuel</ammoDef>
-				<ammoCountPerCharge>20</ammoCountPerCharge>
-				<baseReloadTicks>60</baseReloadTicks>
-				<soundReload>Standard_Reload</soundReload>
-				<hotKey>Misc4</hotKey>
-				<chargeNoun>jump</chargeNoun>
-				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
-			</li>
-
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelGiveHediff">
 				<!-- <label>TODO</label> -->
 				<!-- <description>TODO</description> -->
@@ -174,8 +162,22 @@
 				<li>Shell</li>
 			</layers>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<abilities>
+				<li>DMS_XXX_SynthTendonRush</li>
+			</abilities>
 		</apparel>
 
+		<comps>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelAbilityReloadable">
+				<maxCharges>5</maxCharges>
+				<ammoDef>Chemfuel</ammoDef>
+				<ammoCountPerCharge>20</ammoCountPerCharge>
+				<baseReloadTicks>60</baseReloadTicks>
+				<soundReload>Standard_Reload</soundReload>
+				<hotKey>Misc4</hotKey>
+				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+			</li>
+		</comps>
 	</ThingDef>
 
 	<ThingDef ParentName="DMS_ApparelArmorPowerBase">

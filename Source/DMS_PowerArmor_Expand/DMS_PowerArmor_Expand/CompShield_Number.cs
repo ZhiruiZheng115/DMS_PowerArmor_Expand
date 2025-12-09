@@ -20,6 +20,7 @@ namespace DMS_PowerArmor_Expand
             compClass = typeof(CompShield_Number);
         }
     }
+    [StaticConstructorOnStartup]
     public class CompShield_Number : CompShield
     {
         private static readonly MaterialPropertyBlock MatPropertyBlock = new MaterialPropertyBlock();
