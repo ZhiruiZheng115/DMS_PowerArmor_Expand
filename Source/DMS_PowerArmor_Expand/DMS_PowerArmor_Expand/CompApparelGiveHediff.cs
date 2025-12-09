@@ -1,4 +1,5 @@
 ﻿using RimWorld;
+using RimWorld.Planet;
 using UnityEngine;
 using Verse;
 namespace DMS_PowerArmor_Expand
@@ -63,12 +64,7 @@ namespace DMS_PowerArmor_Expand
                 defaultDesc = Props.description,
                 icon = GizmoTex,
                 activateSound = SoundDefOf.Tick_High,
-                action = delegate
-                {
-                    Wearer.health.AddHediff(Props.hediffDef);
-                    CompApparelReloadable?.UsedOnce();
-                    cooldownInTicks = Props.cooldownTicks;
-                }
+                action = Notify_Used
             };
             if (!(CompApparelReloadable?.CanBeUsed(out var reason) ?? true))
             {
@@ -94,6 +90,12 @@ namespace DMS_PowerArmor_Expand
                     command_Action.Disable();
                 }
             }
+        }
+        public virtual void Notify_Used()
+        {
+            Wearer.health.AddHediff(Props.hediffDef);
+            //CompApparelReloadable?.UsedOnce();
+            cooldownInTicks = Props.cooldownTicks;
         }
         public override void PostExposeData()
         {
