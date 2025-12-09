@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <HediffDef>
-    <defName>DMS_Emergency_hemostasis</defName>
+    <defName>DMS_Hediff_EmergencyHemostasis</defName>
     <label>emergency hemostasis</label>
     <description>TODO</description>
     <hediffClass>HediffWithComps</hediffClass>
@@ -66,5 +66,13 @@
       </li>
     </stages>
   </HediffDef>
+
+  <!--肌群超载-->
+  <!--defname: DMS_Hediff_MuscleOverload-->
+  <!--label: muscle overload-->
+
+  <!--主动伪装-->
+  <!--defname: DMS_Hediff_ActiveCamouflage-->
+  <!--label: active camouflage -->
 
 </Defs>

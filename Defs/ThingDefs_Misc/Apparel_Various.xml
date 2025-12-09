@@ -137,7 +137,7 @@
 				<!-- <description>TODO</description> -->
 				<iconPath>UI/Abilities/Ability_Emergency_Hemostasis</iconPath>
 				<cooldownTicks>180000</cooldownTicks>
-				<hediffDef>DMS_Emergency_hemostasis</hediffDef>				<!--修改为hediffdef: DMS_Hediff_EmergencyHemostasis-->
+				<hediffDef>DMS_Hediff_EmergencyHemostasis</hediffDef>				<!--修改为hediffdef: DMS_Hediff_EmergencyHemostasis-->
 				<!-- <cooldownGerund>TODO</cooldownGerund> -->
 				<targetingParameters>
 					<canTargetSelf>true</canTargetSelf>
