@@ -11,11 +11,11 @@ using Verse;
 namespace DMS_PowerArmor_Expand
 {
     [HarmonyPatch(typeof(ReloadableUtility))]
-    public class Patch_ReloadableUtility
+    internal class Patch_ReloadableUtility
     {
         [HarmonyPatch(nameof(ReloadableUtility.FindSomeReloadableComponent))]
         [HarmonyPostfix]
-        public static void Postfix_FindSomeReloadableComponent(Pawn pawn, bool allowForcedReload, ref IReloadableComp? __result)
+        private static void Postfix_FindSomeReloadableComponent(Pawn pawn, bool allowForcedReload, ref IReloadableComp? __result)
         {
             if (__result == null)
             {

@@ -163,7 +163,7 @@
 			</layers>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
 			<abilities>
-				<li>DMS_XXX_SynthTendonRush</li>
+				<li>DMS_Ability_SynthTendonOverload</li>
 			</abilities>
 		</apparel>
 
@@ -238,6 +238,9 @@
 				<li>Soldier</li>
 			</defaultOutfitTags>
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<abilities>
+				<li>DMS_Ability_ActiveCamouflage</li>
+			</abilities>
 		</apparel>
 
 		<recipeMaker>
@@ -248,6 +251,17 @@
 			<li>HiTechArmor</li>
 			<li>Armor</li>
 		</tradeTags>
+		<comps>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelAbilityReloadable">
+				<maxCharges>5</maxCharges>
+				<ammoDef>Chemfuel</ammoDef>
+				<ammoCountPerCharge>20</ammoCountPerCharge>
+				<baseReloadTicks>60</baseReloadTicks>
+				<soundReload>Standard_Reload</soundReload>
+				<hotKey>Misc4</hotKey>
+				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+			</li>
+		</comps>
 	</ThingDef>
 
 	<ThingDef ParentName="DMS_ApparelArmorPowerBase">

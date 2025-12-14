@@ -4,8 +4,35 @@
   <!--肌群超载-->
   <!--defName: DMS_Hediff_SynthTendonOverload-->
   <!--label: synthTendon overload-->
-  <AbilityDef>
+  <HediffDef>
     <defName>DMS_Hediff_SynthTendonOverload</defName>
+    <label>TODO</label>
+    <description>TODO</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(1,1,1)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>True</showRemainingTime>
+      </li>
+      <li Class="HediffCompProperties_DisappearsOnDeath"/>
+      <li Class="DMS_PowerArmor_Expand.HediffCompProperties_TailingMote">
+        <mote>DMS_Mote_SynthTendonOverload</mote>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <DMS_Stat_ExplosionDodge>0.5</DMS_Stat_ExplosionDodge>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <AbilityDef>
+    <defName>DMS_Ability_SynthTendonOverload</defName>
     <label>synthTendon overload</label>
     <description>TODO</description>
     <iconPath>UI/Abilities/GhoulFrenzy</iconPath>
@@ -27,10 +54,13 @@
         <canTargetSelf>true</canTargetSelf>
       </targetParams>
     </verbProperties>
+    <statBases>
+      <Ability_Duration>1200</Ability_Duration>
+    </statBases>
     <comps>
       <li Class="CompProperties_AbilityGiveHediff">
         <compClass>CompAbilityEffect_GiveHediff</compClass>
-        <hediffDef>DMS_Emergency_hemostasis</hediffDef>
+        <hediffDef>DMS_Hediff_SynthTendonOverload</hediffDef>
         <onlyApplyToSelf>True</onlyApplyToSelf>
         <replaceExisting>true</replaceExisting>
       </li>
