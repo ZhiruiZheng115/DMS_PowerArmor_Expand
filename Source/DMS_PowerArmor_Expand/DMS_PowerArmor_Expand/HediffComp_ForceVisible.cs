@@ -52,7 +52,7 @@ namespace DMS_PowerArmor_Expand
             { 
                 Invisibility.BecomeVisible(); 
             }
-            if (Find.TickManager.TicksGame - Pawn.mindState.lastBecameVisibleTick > Props.reinvisibleTicks)
+            else if (Find.TickManager.TicksGame - Pawn.mindState.lastBecameVisibleTick > Props.reinvisibleTicks)
             {
                 Invisibility.BecomeInvisible();
             }
@@ -60,6 +60,11 @@ namespace DMS_PowerArmor_Expand
         public override void Notify_PawnUsedVerb(Verb verb, LocalTargetInfo target)
         {
             Invisibility.BecomeVisible();
+            Pawn.mindState.lastBecameVisibleTick = int.MaxValue;
+            verb.castCompleteCallback = () => 
+            {
+                Pawn.mindState.lastBecameVisibleTick = Find.TickManager.TicksGame;
+            };
         }
     }
 }

@@ -3,7 +3,7 @@
   <ThingDef ParentName="MoteBase">
     <defName>DMS_Mote_SynthTendonOverload</defName>
     <thingClass>MoteDualAttached</thingClass>
-    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <altitudeLayer>MoteLow</altitudeLayer>
     <mote>
       <fadeInTime>0</fadeInTime>
       <fadeOutTime>1</fadeOutTime><!--这一条决定每一段消失速度-->
