@@ -19,7 +19,11 @@ namespace DMS_PowerArmor_Expand
         {
             if (t is Pawn p && __instance.def == DamageDefOf.Bullet)
             {
-                if (Rand.Chance(p.GetStatValue(DMS_DefOf.DMS_Stat_ExplosionDodge))) return false;
+                if (Rand.Chance(p.GetStatValue(DMS_DefOf.DMS_Stat_ExplosionDodge))) 
+                {
+                    MoteMaker.ThrowText(p.DrawPos, p.Map, "DMS_ExplosionDodge".ToString());
+                    return false; 
+                }
             }
             return true;
         }
