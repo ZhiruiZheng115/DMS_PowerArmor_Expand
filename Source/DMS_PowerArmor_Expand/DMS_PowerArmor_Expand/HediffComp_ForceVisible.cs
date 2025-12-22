@@ -48,23 +48,22 @@ namespace DMS_PowerArmor_Expand
         }
         public override void CompPostTick(ref float severityAdjustment)
         {
-            if (GetCandidate.Any(p => p.Map == Pawn.Map && p.Position.DistanceToSquared(Pawn.Position) < Props.EnemyCheckRangeSqr)) 
-            { 
-                Invisibility.BecomeVisible(); 
-            }
-            else if (Find.TickManager.TicksGame - Pawn.mindState.lastBecameVisibleTick > Props.reinvisibleTicks)
+            if (Find.TickManager.TicksGame - Pawn.mindState.lastBecameVisibleTick > Props.reinvisibleTicks)
             {
                 Invisibility.BecomeInvisible();
             }
         }
         public override void Notify_PawnUsedVerb(Verb verb, LocalTargetInfo target)
         {
-            Invisibility.BecomeVisible();
-            Pawn.mindState.lastBecameVisibleTick = int.MaxValue;
-            verb.castCompleteCallback = () => 
+            if (GetCandidate.Any(p => p.Map == Pawn.Map && p.Position.DistanceToSquared(Pawn.Position) < Props.EnemyCheckRangeSqr))
             {
-                Pawn.mindState.lastBecameVisibleTick = Find.TickManager.TicksGame;
-            };
+                Invisibility.BecomeVisible();
+                Pawn.mindState.lastBecameVisibleTick = int.MaxValue;
+                verb.castCompleteCallback = () =>
+                {
+                    Pawn.mindState.lastBecameVisibleTick = Find.TickManager.TicksGame;
+                };
+            }
         }
     }
 }
