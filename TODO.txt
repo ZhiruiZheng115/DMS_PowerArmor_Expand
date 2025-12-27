@@ -1,0 +1,4 @@
+DPE_HasSameHediff
+DMS_PowerArmor_Expand_ShieldPersonalTip
+DMS_PowerArmor_Expand_StatLimit_Apparel
+DMS_ExplosionDodge
