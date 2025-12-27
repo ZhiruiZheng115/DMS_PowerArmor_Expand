@@ -59,7 +59,7 @@
     </statBases>
     <comps>
       <li Class="CompProperties_AbilityGiveHediff">
-        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <compClass>DMS_PowerArmor_Expand.CompAbilityEffect_GiveHediffSpecial</compClass>
         <hediffDef>DMS_Hediff_SynthTendonOverload</hediffDef>
         <onlyApplyToSelf>True</onlyApplyToSelf>
         <replaceExisting>true</replaceExisting>
