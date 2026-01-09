@@ -56,8 +56,8 @@
 		<comps Inherit="false">
 			<li Class="CompProperties_Forbiddable"/>
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelGiveHediff">
-				<!-- <label>TODO</label> -->
-				<!-- <description>TODO</description> -->
+				<label>TODO</label>
+				<description>TODO</description>
 				<iconPath>UI/Abilities/Ability_Emergency_Hemostasis</iconPath>
 				<cooldownTicks>180000</cooldownTicks>
 				<hediffDef>DMS_Hediff_EmergencyHemostasis</hediffDef>
@@ -80,11 +80,6 @@
 			<Insulation_Heat>12</Insulation_Heat>
 			<EquipDelay>18</EquipDelay>
 		</statBases>
-		<equippedStatOffsets>
-			<MoveSpeed>-0.3</MoveSpeed>
-			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
-			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
-		</equippedStatOffsets>
 		<costList>
 			<!-- <Tungsteel>1</Tungsteel> -->
 			<!-- <Artifuscle>1</Artifuscle> -->
@@ -100,15 +95,20 @@
 			<!-- <Plasteel>100</Plasteel> -->
 			<!-- <Uranium>20</Uranium> -->
 
-			<Tungsteel>30</Tungsteel>
-			<Plasteel>250</Plasteel>
+			<Tungsteel>280</Tungsteel>
+			<!-- <Plasteel>250</Plasteel> -->
 			<Uranium>75</Uranium>
-			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
-			<ComponentSpacer>2</ComponentSpacer>
-			<ComponentStamped>4</ComponentStamped>
+			<DMS_ProstheticSpine>4</DMS_ProstheticSpine>
+			<!-- <ComponentSpacer>2</ComponentSpacer>
+			<ComponentStamped>4</ComponentStamped> -->
 
 			<DMS_SyntheticTendon>2</DMS_SyntheticTendon>
 		</costList>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.3</MoveSpeed>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+		</equippedStatOffsets>
 		<apparel>
 			<drawData>
 				<scale>1.125</scale>
@@ -170,10 +170,10 @@
 
 		<comps>
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelAbilityReloadable">
-				<maxCharges>5</maxCharges>
-				<ammoDef>Chemfuel</ammoDef>
-				<ammoCountPerCharge>20</ammoCountPerCharge>
-				<baseReloadTicks>60</baseReloadTicks>
+				<maxCharges>3</maxCharges>
+				<ammoDef>Artifuscle</ammoDef>
+				<ammoCountPerCharge>5</ammoCountPerCharge>
+				<baseReloadTicks>720</baseReloadTicks>
 				<soundReload>Standard_Reload</soundReload>
 				<hotKey>Misc4</hotKey>
 				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
@@ -191,16 +191,16 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<costList Inherit="False">
-			<Tungsteel>30</Tungsteel>
-			<Plasteel>200</Plasteel>
-			<Uranium>40</Uranium>
-			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
-			<ComponentSpacer>4</ComponentSpacer>
-			<ComponentStamped>4</ComponentStamped>
+			<Tungsteel>225</Tungsteel>
+			<!-- <Plasteel>200</Plasteel> -->
+			<Uranium>60</Uranium>
+			<DMS_ProstheticSpine>4</DMS_ProstheticSpine>
+			<!-- <ComponentSpacer>2</ComponentSpacer> -->
+			<!-- <ComponentStamped>4</ComponentStamped> -->
 
 			<Artifuscle>50</Artifuscle>
 			<Plasfiber>80</Plasfiber>
-			<Gold>15</Gold>
+			<Gold>20</Gold>
 		</costList>
 		<statBases>
 			<MaxHitPoints>500</MaxHitPoints>
@@ -228,10 +228,10 @@
 		</recipeMaker>
 		<comps>
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelAbilityReloadable">
-				<maxCharges>5</maxCharges>
-				<ammoDef>Chemfuel</ammoDef>
-				<ammoCountPerCharge>20</ammoCountPerCharge>
-				<baseReloadTicks>60</baseReloadTicks>
+				<maxCharges>2</maxCharges>
+				<ammoDef>ComponentSpacer</ammoDef>
+				<ammoCountPerCharge>1</ammoCountPerCharge>
+				<baseReloadTicks>720</baseReloadTicks>
 				<soundReload>Standard_Reload</soundReload>
 				<hotKey>Misc4</hotKey>
 				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
@@ -253,15 +253,15 @@
 		</recipeMaker>
 
 		<costList Inherit="False">
-			<Tungsteel>30</Tungsteel>
-			<Plasteel>180</Plasteel>
-			<ComponentSpacer>2</ComponentSpacer>
+			<Tungsteel>250</Tungsteel>
+			<!-- <Plasteel>200</Plasteel> -->
 			<Uranium>60</Uranium>
-			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
-			<ComponentStamped>4</ComponentStamped>
+			<DMS_ProstheticSpine>4</DMS_ProstheticSpine>
+			<!-- <ComponentStamped>4</ComponentStamped> -->
+			<!-- <ComponentSpacer>2</ComponentSpacer> -->
 
 			<Plasfiber>120</Plasfiber>
-			<Artifuscle>50</Artifuscle>
+			<Artifuscle>60</Artifuscle>
 			<DMS_ReinforcedFrame>2</DMS_ReinforcedFrame>
 			<BroadshieldCore MayRequire="Ludeon.RimWorld.Royalty">1</BroadshieldCore>
 		</costList>
@@ -282,7 +282,7 @@
 
 		<equippedStatOffsets>
 			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
-			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.25</VacuumResistance>
 			<MoveSpeed>-0.8</MoveSpeed>
 			<Flammability>-0.5</Flammability>
 		</equippedStatOffsets>
@@ -331,7 +331,7 @@
 				<li>UpperHead</li>
 			</bodyPartGroups>
 			<drawData>
-				<scale>0.725</scale>
+				<scale>0.75</scale>
 			</drawData>
 			<layers>
 				<li>Overhead</li>
@@ -398,16 +398,17 @@
 			<drawData>
 				<!-- 调整头盔位置： 辅助头盔 -->
 				<dataSouth>
-					<offset>(0, 0, -0.03)</offset> 
+					<offset>(0, 0, -0.07)</offset> 
 				</dataSouth>
 				<dataNorth>
-					<offset>(0, 0, -0.03)</offset>
+					<offset>(0, 0, -0.07)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0, 0, -0.03)</offset>
+					<!-- <offset>(0, 0, -0.04)</offset> -->
+					<offset>(0, 0, -0.08)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(0, 0, -0.03)</offset>
+					<offset>(0, 0, -0.08)</offset>
 					<flip>true</flip>
 				</dataWest>
 			</drawData>
@@ -464,16 +465,16 @@
 			<drawData>
 				<!-- 调整头盔位置： 射手头盔 -->
 				<dataSouth>
-					<offset>(0, 0, -0.03)</offset> 
+					<offset>(0, 0, -0.07)</offset> 
 				</dataSouth>
 				<dataNorth>
-					<offset>(0, 0, -0.03)</offset>
+					<offset>(0, 0, -0.07)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0.05, 0, 0.02)</offset>
+					<offset>(0.05, 0, -0.02)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.05, 0, -0.05)</offset>
+					<offset>(-0.05, 0, -0.09)</offset>
 					<flip>true</flip>
 				</dataWest>
 			</drawData>
@@ -531,16 +532,16 @@
 			<drawData>
 				<!-- 调整头盔位置： 重型防护头盔 -->
 				<dataSouth>
-					<offset>(0, 0, -0.03)</offset> 
+					<offset>(0, 0, -0.07)</offset> 
 				</dataSouth>
 				<dataNorth>
-					<offset>(0, 0, -0.03)</offset>
+					<offset>(0, 0, -0.07)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0.05, 0, -0.03)</offset>
+					<offset>(0.05, 0, -0.07)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.05, 0, -0.03)</offset>
+					<offset>(-0.05, 0, -0.07)</offset>
 				</dataWest>
 			</drawData>
 		</apparel>

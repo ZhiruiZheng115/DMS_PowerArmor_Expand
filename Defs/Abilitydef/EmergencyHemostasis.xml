@@ -35,32 +35,38 @@
             <setMax>0.75</setMax>
           </li>
         </capMods>
+        <statOffsets>
+          <RestFallRateFactor>5</RestFallRateFactor>
+        </statOffsets>
         <totalBleedFactor>0.3</totalBleedFactor>
       </li>
       <li>
         <label></label>
         <minSeverity>0.5</minSeverity>
         <painOffset>-0.25</painOffset>
-        <capMods>
+        <!-- <capMods>
           <li>
             <capacity>Manipulation</capacity>
             <setMax>0.75</setMax>
           </li>
-        </capMods>
+        </capMods> -->
+        <statOffsets>
+          <RestFallRateFactor>2</RestFallRateFactor>
+        </statOffsets>
         <totalBleedFactor>0.1</totalBleedFactor>
       </li>
       <li>
         <label></label>
         <minSeverity>0.9</minSeverity>
         <painOffset>-0.5</painOffset>
-        <capMods>
+        <!-- <capMods>
           <li>
             <capacity>Moving</capacity>
             <offset>0.6</offset>
           </li>
-        </capMods>
+        </capMods> -->
         <statOffsets>
-             <RestFallRateFactor>0.5</RestFallRateFactor>
+          <RestFallRateFactor>1</RestFallRateFactor>
         </statOffsets>
         <totalBleedFactor>0.05</totalBleedFactor>
       </li>

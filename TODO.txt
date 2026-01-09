@@ -1,4 +1,15 @@
+翻译键：
 DPE_HasSameHediff
 DMS_PowerArmor_Expand_ShieldPersonalTip
 DMS_PowerArmor_Expand_StatLimit_Apparel
 DMS_ExplosionDodge
+
+平衡：
+头盔的数值、材料
+[已完成] 动力甲的技能数值、材料 （冲刺，隐蔽，护盾，止血）
+
+完善：
+冲刺技能的特效
+
+Patch：
+蓝图需要添加到DMS据点售卖

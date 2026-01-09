@@ -26,11 +26,14 @@
     <stages>
       <li>
         <statOffsets>
+          <MoveSpeed>0.8</MoveSpeed>
           <DMS_Stat_ExplosionDodge>0.5</DMS_Stat_ExplosionDodge>
+          <Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.75</Ancot_RangeDodgeChance>
         </statOffsets>
       </li>
     </stages>
   </HediffDef>
+
   <AbilityDef>
     <defName>DMS_Ability_SynthTendonOverload</defName>
     <label>synthTendon overload</label>
@@ -55,7 +58,7 @@
       </targetParams>
     </verbProperties>
     <statBases>
-      <Ability_Duration>1200</Ability_Duration>
+      <Ability_Duration>18</Ability_Duration>
     </statBases>
     <comps>
       <li Class="CompProperties_AbilityGiveHediff">
