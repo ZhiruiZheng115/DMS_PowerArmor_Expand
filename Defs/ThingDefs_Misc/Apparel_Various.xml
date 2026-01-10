@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 
 <Defs>
+
 	<!--科技：实验性兵装-->
 	<ResearchProjectDef ParentName="DMS_BaseTech">
 		<defName>DMS_ExperimentalGear</defName>
@@ -61,7 +62,7 @@
 				<iconPath>UI/Abilities/Ability_Emergency_Hemostasis</iconPath>
 				<cooldownTicks>180000</cooldownTicks>
 				<hediffDef>DMS_Hediff_EmergencyHemostasis</hediffDef>
-				<!-- <cooldownGerund>TODO</cooldownGerund> -->
+				<cooldownGerund>TODO</cooldownGerund> <!--翻译键-->
 				<targetingParameters>
 					<canTargetSelf>true</canTargetSelf>
 					<canTargetMechs>false</canTargetMechs>
@@ -214,6 +215,7 @@
 		</statBases>
 		<equippedStatOffsets>
 			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+			<Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.25</Ancot_RangeDodgeChance>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.33</VacuumResistance>
 			<MoveSpeed>-0.05</MoveSpeed>
 		</equippedStatOffsets>
@@ -253,7 +255,7 @@
 		</recipeMaker>
 
 		<costList Inherit="False">
-			<Tungsteel>250</Tungsteel>
+			<Tungsteel>200</Tungsteel>
 			<!-- <Plasteel>200</Plasteel> -->
 			<Uranium>60</Uranium>
 			<DMS_ProstheticSpine>4</DMS_ProstheticSpine>
@@ -310,6 +312,7 @@
 				<blocksRangedWeapons>false</blocksRangedWeapons>
 				<energyOnReset>200</energyOnReset>
 				<maxDamageCanAbsorb>30</maxDamageCanAbsorb><!--护盾点数-->
+				<startingTicksToReset>3600</startingTicksToReset><!--护盾重置时间-->
 			</li>
 		</comps>
 	</ThingDef>
@@ -331,7 +334,7 @@
 				<li>UpperHead</li>
 			</bodyPartGroups>
 			<drawData>
-				<scale>0.75</scale>
+				<scale>0.725</scale>
 			</drawData>
 			<layers>
 				<li>Overhead</li>

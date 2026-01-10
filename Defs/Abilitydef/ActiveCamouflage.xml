@@ -32,7 +32,7 @@
     <defName>DMS_Ability_ActiveCamouflage</defName>
     <label>active camouflage</label>
     <description>TODO</description>
-    <iconPath>UI/Abilities/GhoulFrenzy</iconPath>
+    <iconPath>UI/Ability/Camouflage</iconPath>
     <hostile>false</hostile>
     <groupAbility>true</groupAbility>
     <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>

@@ -26,7 +26,7 @@
     <stages>
       <li>
         <statOffsets>
-          <MoveSpeed>0.8</MoveSpeed>
+          <MoveSpeed>1.2</MoveSpeed>
           <DMS_Stat_ExplosionDodge>0.5</DMS_Stat_ExplosionDodge>
           <Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.75</Ancot_RangeDodgeChance>
         </statOffsets>
@@ -38,7 +38,7 @@
     <defName>DMS_Ability_SynthTendonOverload</defName>
     <label>synthTendon overload</label>
     <description>TODO</description>
-    <iconPath>UI/Abilities/GhoulFrenzy</iconPath>
+    <iconPath>UI/Ability/Burst</iconPath>
     <hostile>false</hostile>
     <groupAbility>true</groupAbility>
     <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
