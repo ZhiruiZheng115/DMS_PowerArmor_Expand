@@ -318,7 +318,7 @@
 				<blocksRangedWeapons>false</blocksRangedWeapons>
 				<energyOnReset>200</energyOnReset>
 				<maxDamageCanAbsorb>30</maxDamageCanAbsorb><!--护盾点数-->
-				<startingTicksToReset>3600</startingTicksToReset><!--护盾重置时间-->
+				<startingTicksToReset>2500</startingTicksToReset><!--护盾重置时间-->
 			</li>
 		</comps>
 	</ThingDef>
@@ -429,13 +429,13 @@
 		</tradeTags>
 
 		<comps>
-      <li Class="Fortified.CompProperties_CommandRelay">
+			<li Class="Fortified.CompProperties_CommandRelay">
 				<compClass>DMS_PowerArmor_Expand.CompCommandRelayApparel</compClass>
-        <maxWorldMapRadius>6</maxWorldMapRadius>
-        <maxRelayRadius>14</maxRelayRadius>
-        <minRelayRadius>3</minRelayRadius>
-      </li>
-    </comps>
+				<maxWorldMapRadius>0</maxWorldMapRadius>
+				<maxRelayRadius>14</maxRelayRadius>
+				<minRelayRadius>14</minRelayRadius>
+			</li>
+		</comps>
 	</ThingDef>
 
 	<!--射手头盔-->
@@ -512,11 +512,11 @@
 	<!--重型防护头盔-->
 	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
 		<defName>DMS_Apparel_HeavyProtectiveHelmet</defName>
-		<label>heavy protective helmet</label>
+		<label>protective helmet</label>
 		<description>TODO</description>
 
 		<graphicData>
-			<texPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet_south</texPath>
+			<texPath>Things/Apparel/Heavy_Protective_Helmet_Base/DMS_HeavyProtectiveHelmetB</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
@@ -550,7 +550,7 @@
 		</thingCategories>
 
 		<apparel>
-			<wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</wornGraphicPath>
+			<wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet_Base/DMS_HeavyProtectiveHelmetB</wornGraphicPath>
 			<drawData>
 				<!-- 调整头盔位置： 重型防护头盔 -->
 				<dataSouth>
@@ -578,10 +578,10 @@
 			<li Class="DMS_PowerArmor_Expand.CompProperties_AbsorbDamage">
 				<maxCharges>3</maxCharges>
 				<ammoDef>Artifuscle</ammoDef>
-				<ammoCountPerCharge>5</ammoCountPerCharge>
+				<ammoCountPerCharge>1</ammoCountPerCharge>
 				<baseReloadTicks>720</baseReloadTicks>
 				<soundReload>Standard_Reload</soundReload>
-				<styleDef>Hindu_SimpleHelmet</styleDef>
+				<styleDef>DMS_Style_HeavyHelmet</styleDef> <!--MyStyleDef replace here-->
 			</li>
 		</comps>
 	</ThingDef>
