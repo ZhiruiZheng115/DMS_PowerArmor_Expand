@@ -3,6 +3,11 @@ DPE_HasSameHediff
 DMS_PowerArmor_Expand_ShieldPersonalTip
 DMS_PowerArmor_Expand_StatLimit_Apparel
 DMS_ExplosionDodge
+DMS_PowerArmor_Expand_CommandRelayApparel
+DMS_PowerArmor_Expand_CommandRelayApparelDesc
+
+Gizmo路径
+UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel
 
 平衡：
 头盔的数值、材料
