@@ -179,6 +179,9 @@
 				<hotKey>Misc4</hotKey>
 				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
 			</li>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_RemoveHediffUnequipped">
+				<hediffDef>DMS_Hediff_SynthTendonOverload</hediffDef>
+			</li>
 		</comps>
 	</ThingDef>
 
@@ -237,6 +240,9 @@
 				<soundReload>Standard_Reload</soundReload>
 				<hotKey>Misc4</hotKey>
 				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+			</li>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_RemoveHediffUnequipped">
+				<hediffDef>DMS_Hediff_ActiveCamouflage</hediffDef>
 			</li>
 		</comps>
 	</ThingDef>
@@ -421,6 +427,15 @@
 			<li>HiTechArmor</li>
 			<li>Armor</li>
 		</tradeTags>
+
+		<comps>
+      <li Class="Fortified.CompProperties_CommandRelay">
+				<compClass>DMS_PowerArmor_Expand.CompCommandRelayApparel</compClass>
+        <maxWorldMapRadius>6</maxWorldMapRadius>
+        <maxRelayRadius>14</maxRelayRadius>
+        <minRelayRadius>3</minRelayRadius>
+      </li>
+    </comps>
 	</ThingDef>
 
 	<!--射手头盔-->
@@ -428,6 +443,10 @@
 		<defName>DMS_Apparel_ShooterHelmet</defName>
 		<label>shooter helmet</label>
 		<description>TODO</description>
+
+		<modExtensions>
+			<li Class="DMS_PowerArmor_Expand.IgnoreAccuracyMaluses"/>
+		</modExtensions>
 
 		<graphicData>
 			<texPath>Things/Apparel/Shooter_Helmet/DMS_ShooterHelmet_south</texPath>
@@ -553,6 +572,18 @@
 			<li>HiTechArmor</li>
 			<li>Armor</li>
 		</tradeTags>
+
+		<comps>
+			<li Class="CompProperties_Styleable"/>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_AbsorbDamage">
+				<maxCharges>3</maxCharges>
+				<ammoDef>Artifuscle</ammoDef>
+				<ammoCountPerCharge>5</ammoCountPerCharge>
+				<baseReloadTicks>720</baseReloadTicks>
+				<soundReload>Standard_Reload</soundReload>
+				<styleDef>Hindu_SimpleHelmet</styleDef>
+			</li>
+		</comps>
 	</ThingDef>
 
 

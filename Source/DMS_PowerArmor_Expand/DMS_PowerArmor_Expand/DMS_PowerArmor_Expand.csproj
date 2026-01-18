@@ -13,4 +13,11 @@
     <PackageReference Include="Lib.Harmony.Ref" Version="2.4.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Reference Include="Fortified">
+      <HintPath>..\..\..\..\..\..\..\workshop\content\294100\3498575851\1.6\Assemblies\Fortified.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
 </Project>
