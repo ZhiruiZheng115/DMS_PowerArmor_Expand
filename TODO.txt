@@ -10,6 +10,7 @@ DMS_ExplosionDodge
 
 完善：
 [已完成] 冲刺技能的特效
+脱下盔甲 取消 hediff 持续效果
 
 Patch：
 蓝图需要添加到DMS据点售卖

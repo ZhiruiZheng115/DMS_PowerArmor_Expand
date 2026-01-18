@@ -6,12 +6,12 @@
     <altitudeLayer>MoteLow</altitudeLayer>
     <mote>
       <fadeInTime>0</fadeInTime>
-      <fadeOutTime>1</fadeOutTime><!--这一条决定拖尾的存在时间-->
-      <solidTime>0.0001</solidTime><!--这一条决定单段长度-->
+      <fadeOutTime>0.5</fadeOutTime><!--这一条决定拖尾的存在时间-->
+      <solidTime>0.001</solidTime><!--这一条决定单段长度-->
       <needsMaintenance>false</needsMaintenance>
       <rotateTowardsTarget>false</rotateTowardsTarget>
       <scaleToConnectTargets>false</scaleToConnectTargets>
-      <growthRate>-0.5</growthRate><!--此参数影响拖尾的缩放，输入 `-0.5` 意味着1秒前的拖尾 尺寸将缩小到50%-->
+      <growthRate>-1</growthRate><!--此参数影响拖尾的缩放，输入 `-0.5` 意味着1秒前的拖尾 尺寸将缩小到50%-->
     </mote>
     <drawOffscreen>true</drawOffscreen>
     <graphicData>
