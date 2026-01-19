@@ -11,8 +11,8 @@ UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel
 
 平衡：
 头盔的数值、材料
-辅助头盔 的 gizmo 小人跟踪问题
-重型防护头盔的 贴图调整问题
+[已完成] 辅助头盔 的 gizmo 小人跟踪问题
+[已完成] 重型防护头盔的 贴图调整问题
 [已完成] 动力甲的技能数值、材料 （冲刺，隐蔽，护盾，止血）
 
 完善：
