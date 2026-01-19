@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingStyleDef>
+    <defName>DMS_Style_HeavyHelmet</defName>
+    <label>protective helmet</label>
+    <!-- Tests using vanilla Morbid Marine Helmet textures -->
+    <wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</wornGraphicPath>
+    <graphicData>
+      <texPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+  </ThingStyleDef>
+
+</Defs>
