@@ -56,7 +56,7 @@ namespace DMS_PowerArmor_Expand
             command_Action.onHover = (Action)Delegate.Combine(command_Action.onHover, (Action)delegate
             {
                 Pawn pawn = Wearer.GetOverseer();
-                if (pawn != null)
+                if (pawn != null && pawn.MapHeld == Wearer.MapHeld)
                 {
                     GenDraw.DrawLineBetween(Wearer.DrawPos, pawn.DrawPos);
                 }
@@ -77,7 +77,7 @@ namespace DMS_PowerArmor_Expand
                 List<FloatMenuOption> list = new List<FloatMenuOption>();
                 foreach (Pawn pawn in Wearer.Map.mapPawns.AllPawnsSpawned)
                 {
-                    if (MechanitorUtility.IsMechanitor(pawn))
+                    if (MechanitorUtility.IsMechanitor(pawn) && pawn != Wearer)
                     {
                         string text = pawn.Name.ToStringFull;
                         list.Add(new FloatMenuOption(text, delegate
