@@ -2,7 +2,7 @@
 <Defs>
 
   <ThingStyleDef>
-    <defName>DMS_Style_HeavyHelmet</defName>
+    <defName>DMS_Style_HeavyProtectiveHelmet</defName>
     <label>protective helmet</label>
     <!-- Tests using vanilla Morbid Marine Helmet textures -->
     <wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</wornGraphicPath>
