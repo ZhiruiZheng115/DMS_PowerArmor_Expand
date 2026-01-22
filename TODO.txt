@@ -6,7 +6,7 @@ DMS_ExplosionDodge
 DMS_PowerArmor_Expand_CommandRelayApparel
 DMS_PowerArmor_Expand_CommandRelayApparelDesc
 
-Gizmo路径
+Gizmo路径：
 UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel
 
 平衡：

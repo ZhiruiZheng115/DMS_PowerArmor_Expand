@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <DPE_HasSameHediff>TODO</DPE_HasSameHediff>
+  <DMS_PowerArmor_Expand_ShieldPersonalTip>TODO</DMS_PowerArmor_Expand_ShieldPersonalTip>
+  <!-- {0} is the limit value -->
+  <DMS_PowerArmor_Expand_StatLimit_Apparel>TODO {Limit}</DMS_PowerArmor_Expand_StatLimit_Apparel>
+  <DMS_ExplosionDodge>TODO</DMS_ExplosionDodge>
+  <DMS_PowerArmor_Expand_CommandRelayApparel>TODO</DMS_PowerArmor_Expand_CommandRelayApparel>
+  <DMS_PowerArmor_Expand_CommandRelayApparelDesc>TODO</DMS_PowerArmor_Expand_CommandRelayApparelDesc>
+
+</LanguageData>
