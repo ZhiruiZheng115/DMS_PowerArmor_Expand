@@ -33,7 +33,7 @@ namespace DMS_PowerArmor_Expand
                 float? limit = GetLimit(req.Thing);
                 if (limit.HasValue)
                 {
-                    return "DMS_PowerArmor_Expand_StatLimit_Apparel".Translate(limit.Named("Limit"));
+                    return "DMS_PowerArmor_Expand_StatLimit_Apparel".Translate(limit.Value.ToString("F2").Named("Limit"));
                 }
             }
             return null;
