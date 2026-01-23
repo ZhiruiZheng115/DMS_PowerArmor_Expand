@@ -429,6 +429,7 @@
 		<comps>
 			<li Class="Fortified.CompProperties_CommandRelay">
 				<compClass>DMS_PowerArmor_Expand.CompCommandRelayApparel</compClass>
+				
 				<maxWorldMapRadius>0</maxWorldMapRadius>
 				<maxRelayRadius>14</maxRelayRadius>
 				<minRelayRadius>14</minRelayRadius>

@@ -11,13 +11,18 @@
   </supportedVersions>
 
   <packageId>ZIRI.DeadManSwitch.PowerArmorExpanded</packageId> <!--系列-->
-  <description>仅仅是测试而已(just test code only)</description> <!--描述-->
+  <description>Adds 3 sets of power armor to The Dead Man's Switch series.</description> <!--CN： 在 The Dead Man's Switch 系列中 加入了3套动力甲。-->
   
   <modDependencies>
     <li>
       <packageId>Aoba.DeadManSwitch.Core</packageId>
       <displayName>The Dead Man's Switch</displayName>
       <downloadUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3121742525</downloadUrl>
+    </li>
+    <li>
+      <packageId>Ancot.AncotLibrary</packageId>
+      <displayName>Ancot Library</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
     </li>
   </modDependencies>
 
@@ -27,6 +32,7 @@
     <li>Ludeon.RimWorld.Ideology</li>
     <li>Ludeon.RimWorld.Biotech</li>
     <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ancot.AncotLibrary</li>
     <li>Aoba.DeadManSwitch.Core</li>
   </loadAfter>
 </ModMetaData>

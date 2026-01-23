@@ -1,13 +1,13 @@
 翻译键：
-DPE_HasSameHediff
-DMS_PowerArmor_Expand_ShieldPersonalTip
-DMS_PowerArmor_Expand_StatLimit_Apparel
-DMS_ExplosionDodge
-DMS_PowerArmor_Expand_CommandRelayApparel
-DMS_PowerArmor_Expand_CommandRelayApparelDesc
+[已完成] DPE_HasSameHediff
+[已完成] DMS_PowerArmor_Expand_ShieldPersonalTip
+[已完成] DMS_PowerArmor_Expand_StatLimit_Apparel
+[已完成] DMS_ExplosionDodge
+[已完成] DMS_PowerArmor_Expand_CommandRelayApparel
+[已完成] DMS_PowerArmor_Expand_CommandRelayApparelDesc
 
 Gizmo路径：
-UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel
+UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel -> UI/Gizmos/SwitchMechanitor
 
 平衡：
 [已完成] 头盔的数值、材料
