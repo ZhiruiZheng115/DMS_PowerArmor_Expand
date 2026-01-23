@@ -169,9 +169,9 @@
 
 		<comps>
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelAbilityReloadable">
-				<maxCharges>3</maxCharges>
+				<maxCharges>5</maxCharges>
 				<ammoDef>Artifuscle</ammoDef>
-				<ammoCountPerCharge>5</ammoCountPerCharge>
+				<ammoCountPerCharge>8</ammoCountPerCharge>
 				<baseReloadTicks>720</baseReloadTicks>
 				<soundReload>Standard_Reload</soundReload>
 				<hotKey>Misc4</hotKey>
@@ -230,7 +230,7 @@
 		</recipeMaker>
 		<comps>
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelAbilityReloadable">
-				<maxCharges>2</maxCharges>
+				<maxCharges>3</maxCharges>
 				<ammoDef>ComponentSpacer</ammoDef>
 				<ammoCountPerCharge>1</ammoCountPerCharge>
 				<baseReloadTicks>720</baseReloadTicks>
