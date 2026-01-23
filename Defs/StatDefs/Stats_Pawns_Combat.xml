@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <StatDef>
+  <!-- <StatDef>
     <defName>DMS_Stat_ExplosionDodge</defName>
     <label>dodgeShrapnel</label>
     <description>Ability to dodge shrapnel.</description>
@@ -11,5 +11,5 @@
     <toStringStyle>PercentZero</toStringStyle>
     <showOnDefaultValue>false</showOnDefaultValue>
     <displayPriorityInCategory>5201</displayPriorityInCategory>
-  </StatDef>
+  </StatDef> -->
 </Defs>          

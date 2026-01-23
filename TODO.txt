@@ -7,7 +7,7 @@
 [已完成] DMS_PowerArmor_Expand_CommandRelayApparelDesc
 
 Gizmo路径：
-UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel -> UI/Gizmos/SwitchMechanitor
+UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel 贴图配置
 
 平衡：
 [已完成] 头盔的数值、材料
@@ -21,3 +21,6 @@ UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel -> UI/Gizmos/SwitchMechanito
 
 Patch：
 [已完成] 蓝图需要添加到DMS据点售卖
+
+重复功能问题：
+闪避子弹伤害类型的爆炸功能重复，需要移除

@@ -25,7 +25,7 @@
       <li>
         <statOffsets>
           <MoveSpeed>1.2</MoveSpeed>
-          <DMS_Stat_ExplosionDodge>0.5</DMS_Stat_ExplosionDodge>
+          <!-- <DMS_Stat_ExplosionDodge>0.5</DMS_Stat_ExplosionDodge> -->
           <Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.75</Ancot_RangeDodgeChance>
         </statOffsets>
         <statFactors>
