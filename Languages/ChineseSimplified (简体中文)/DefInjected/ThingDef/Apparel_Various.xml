@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: XH-C5 helmet -->
+  <DMS_Apparel_AuxiliaryHelmet.label>XH-C5 指挥型</DMS_Apparel_AuxiliaryHelmet.label>
+  <!-- EN: A functional protective helmet issued to Colonial Fleet Tech-Sergeants. It features a built-in AI agent that enhances general work efficiency and integrates a short-range RF module. This module relays commands for mechanoids belonging to battalion-level mechanitors, providing a stable, medium-range control zone. -->
+  <DMS_Apparel_AuxiliaryHelmet.description>一种由殖民舰队技术军士所配备的功能性防护头盔，内置AI智能体提高多项工作效率，同时集成短距射频模块，可中继营级机械师所属的机械体指令，提供稳定的中等范围控制区。</DMS_Apparel_AuxiliaryHelmet.description>
+  
+  <!-- EN: XH-P6 helmet -->
+  <DMS_Apparel_HeavyProtectiveHelmet.label>XH-P6 防护型</DMS_Apparel_HeavyProtectiveHelmet.label>
+  <!-- EN: A versatile combat helmet issued to Colonial Fleet special forces. Equipped with a basic peripheral vision system and reinforced with additional armor plating, it offers superior protection. -->
+  <DMS_Apparel_HeavyProtectiveHelmet.description>一种由殖民舰队特种部队所配备的通用战斗头盔，内置基础侧向视觉系统且覆盖附加装甲板后，拥有卓绝的防护性能。</DMS_Apparel_HeavyProtectiveHelmet.description>
+  <!-- EN: charge -->
+  <DMS_Apparel_HeavyProtectiveHelmet.comps.CompAbsorbDamage.chargeNoun>装定</DMS_Apparel_HeavyProtectiveHelmet.comps.CompAbsorbDamage.chargeNoun>
+  <!-- EN: on cooldown -->
+  <DMS_Apparel_HeavyProtectiveHelmet.comps.CompAbsorbDamage.cooldownGerund>冷却中</DMS_Apparel_HeavyProtectiveHelmet.comps.CompAbsorbDamage.cooldownGerund>
+  
+  <!-- EN: XPA-I4 power armor -->
+  <DMS_Apparel_MKJPowerArmor.label>XPA-I4 匿踪型</DMS_Apparel_MKJPowerArmor.label>
+  <!-- EN: A power armor equipped with stealth capabilities. Its optical camouflage reduces the probability of being hit, and when active camouflage is engaged, only close-quarters attacks will draw enemy attention. Activating the camouflage consumes advanced components that must be replenished. This experimental equipment still bears the engraving of the 255 Design Bureau. Such gear was once issued in limited numbers to infiltration units; its lightweight, compact design is suitable for extended wear. -->
+  <DMS_Apparel_MKJPowerArmor.description>一件带有隐身能力的动力装甲，搭载的光学迷彩可以降低被命中的概率，激活主动伪装后只有抵近攻击才会引起敌人的注意。 并且每次开启主动伪装都会消耗高级零件，需要及时补充。 这款实验性装备在制作工艺上，仍然保留了255装备设计局的刻印标志。像这样的装备曾经仅少量分配给渗透部队使用，整体设计轻便紧凑，适于长期穿戴。</DMS_Apparel_MKJPowerArmor.description>
+  <!-- EN: Emergency Hemostasis -->
+  <DMS_Apparel_MKJPowerArmor.comps.CompApparelGiveHediff.label>应急止血</DMS_Apparel_MKJPowerArmor.comps.CompApparelGiveHediff.label>
+  <!-- EN: Activate emergency medical protocols. Reduces pain and bleeding while temporarily boosting mobility, but accelerates physical exhaustion. -->
+  <DMS_Apparel_MKJPowerArmor.comps.CompApparelGiveHediff.description>动力甲的紧急医疗措施被激活。减轻疼痛和出血，并暂时提高移动能力，但会加速体力消耗。</DMS_Apparel_MKJPowerArmor.comps.CompApparelGiveHediff.description>
+  <!-- EN: Cooling down -->
+  <DMS_Apparel_MKJPowerArmor.comps.CompApparelGiveHediff.cooldownGerund>冷却中</DMS_Apparel_MKJPowerArmor.comps.CompApparelGiveHediff.cooldownGerund>
+  <!-- EN: charge -->
+  <DMS_Apparel_MKJPowerArmor.comps.CompApparelAbilityReloadable.chargeNoun>装定</DMS_Apparel_MKJPowerArmor.comps.CompApparelAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <DMS_Apparel_MKJPowerArmor.comps.CompApparelAbilityReloadable.cooldownGerund>冷却中</DMS_Apparel_MKJPowerArmor.comps.CompApparelAbilityReloadable.cooldownGerund>
+  
+  <!-- EN: XPA-M6 power armor -->
+  <DMS_Apparel_MKPPowerArmor.label>XPA-M6 机动型</DMS_Apparel_MKPPowerArmor.label>
+  <!-- EN: A standard power armor featuring burst mobility. Activating this ability allows the user to move fast enough to evade incoming fire, though each use degrades the artificial tendons, requiring maintenance. This experimental equipment still bears the engraving of Nara Heavy Industries. A neuromemetic auxiliary unit in the torso, paired with shoulder-mounted projectile detection radar, stimulates the wearer to subconsciously dodge incoming fire. Gear like this was once used by Tech-Sergeants for rapid assault missions.. -->
+  <DMS_Apparel_MKPPowerArmor.description>一件带有爆发机动的标准动力装甲，激活能力后能够让使用者快到足以躲避袭来的子弹，并且每次使用技能都会损耗少量人工肌腱，需要及时维护。 这款实验性装备在制作工艺上，仍然保留了奈良重工的刻印标志。位于装甲中段的神经模因辅助装置配合肩部的投射物侦测雷达，可以刺激穿戴者下意识地闪避袭来的子弹。像这样的装备曾经由执行快速突击任务的技术军士使用。</DMS_Apparel_MKPPowerArmor.description>
+  <!-- EN: Emergency Hemostasis -->
+  <DMS_Apparel_MKPPowerArmor.comps.CompApparelGiveHediff.label>应急止血</DMS_Apparel_MKPPowerArmor.comps.CompApparelGiveHediff.label>
+  <!-- EN: Activate emergency medical protocols. Reduces pain and bleeding while temporarily boosting mobility, but accelerates physical exhaustion. -->
+  <DMS_Apparel_MKPPowerArmor.comps.CompApparelGiveHediff.description>动力甲的紧急医疗措施被激活。减轻疼痛和出血，并暂时提高移动能力，但会加速体力消耗。</DMS_Apparel_MKPPowerArmor.comps.CompApparelGiveHediff.description>
+  <!-- EN: Cooling down -->
+  <DMS_Apparel_MKPPowerArmor.comps.CompApparelGiveHediff.cooldownGerund>冷却中</DMS_Apparel_MKPPowerArmor.comps.CompApparelGiveHediff.cooldownGerund>
+  <!-- EN: charge -->
+  <DMS_Apparel_MKPPowerArmor.comps.CompApparelAbilityReloadable.chargeNoun>装定</DMS_Apparel_MKPPowerArmor.comps.CompApparelAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <DMS_Apparel_MKPPowerArmor.comps.CompApparelAbilityReloadable.cooldownGerund>冷却中</DMS_Apparel_MKPPowerArmor.comps.CompApparelAbilityReloadable.cooldownGerund>
+  
+  <!-- EN: XPA-S11 power armor -->
+  <DMS_Apparel_MKTPowerArmor.label>XPA-S11 护盾型</DMS_Apparel_MKTPowerArmor.label>
+  <!-- EN: A power armor equipped with a miniature wave shield generator. Similar to a shield belt, it intercepts incoming projectiles and shrapnel but offers no protection against melee attacks, extreme heat, flame, or direct hits from high-caliber weaponry. This experimental equipment still bears the engraving of the Berlin Automaton Works. Due to the weight of the dual shield generators, armor plating was sacrificed to maintain mobility. This gear is issued exclusively to select frontline commanders. -->
+  <DMS_Apparel_MKTPowerArmor.description>一件带有小型波动盾发生器的动力装甲，可以像护盾腰带一样拦截袭来的投射物或弹片，但无法阻挡近战攻击、高温以及火焰，以及大口径火力直射。这款实验性装备在制作工艺上，仍然保留了柏林机兵制造局的刻印标志。 由于挂载两块厚重的护盾发生器，不得不削减装甲厚度以保证基础的移动能力，这款装备仅会少量分配给前线指挥官穿戴。</DMS_Apparel_MKTPowerArmor.description>
+  <!-- EN: Emergency Hemostasis -->
+  <DMS_Apparel_MKTPowerArmor.comps.CompApparelGiveHediff.label>应急止血</DMS_Apparel_MKTPowerArmor.comps.CompApparelGiveHediff.label>
+  <!-- EN: Activate emergency medical protocols. Reduces pain and bleeding while temporarily boosting mobility, but accelerates physical exhaustion. -->
+  <DMS_Apparel_MKTPowerArmor.comps.CompApparelGiveHediff.description>动力甲的紧急医疗措施被激活。减轻疼痛和出血，并暂时提高移动能力，但会加速体力消耗。</DMS_Apparel_MKTPowerArmor.comps.CompApparelGiveHediff.description>
+  <!-- EN: Cooling down -->
+  <DMS_Apparel_MKTPowerArmor.comps.CompApparelGiveHediff.cooldownGerund>冷却中</DMS_Apparel_MKTPowerArmor.comps.CompApparelGiveHediff.cooldownGerund>
+  
+  <!-- EN: XH-S2 helmet -->
+  <DMS_Apparel_ShooterHelmet.label>XH-S2 射手型</DMS_Apparel_ShooterHelmet.label>
+  <!-- EN: An advanced full-face helmet issued to Colonial Fleet snipers. Featuring a composite armor shell and an integrated detection and targeting system, it ensures a clear line of sight even in complex combat environments. -->
+  <DMS_Apparel_ShooterHelmet.description>一种由殖民舰队狙击手所配备的先进全罩式头盔，采用复合装甲外壳且内置集成探测与射击指示系统，可在复杂作战环境下保障清晰射击视野。</DMS_Apparel_ShooterHelmet.description>
+  
+</LanguageData>

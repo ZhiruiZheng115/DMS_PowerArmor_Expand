@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
 
-  <DPE_HasSameHediff>TODO</DPE_HasSameHediff>
-  <DMS_PowerArmor_Expand_ShieldPersonalTip>TODO</DMS_PowerArmor_Expand_ShieldPersonalTip>
+  <DPE_HasSameHediff>EN: Skill effect ongoing</DPE_HasSameHediff><!--CN: 技能效果持续中-->
+  <DMS_PowerArmor_Expand_ShieldPersonalTip>An interception shield system mounted on power armor. Sustained fire, or massive single-hit damage will cause the system to overheat, requiring a cooldown period before it can reactivate.</DMS_PowerArmor_Expand_ShieldPersonalTip><!--CN: 动力甲挂载的拦截盾系统，持续受到攻击或大口径或单次受到大量伤害会进入过热状态，需要一段时间冷却才能再次启动。-->
   <!-- {0} is the limit value -->
-  <DMS_PowerArmor_Expand_StatLimit_Apparel>TODO {Limit}</DMS_PowerArmor_Expand_StatLimit_Apparel>
-  <DMS_ExplosionDodge>TODO</DMS_ExplosionDodge>
-  <DMS_PowerArmor_Expand_CommandRelayApparel>TODO</DMS_PowerArmor_Expand_CommandRelayApparel>
-  <DMS_PowerArmor_Expand_CommandRelayApparelDesc>TODO</DMS_PowerArmor_Expand_CommandRelayApparelDesc>
+  <DMS_PowerArmor_Expand_StatLimit_Apparel>Power armor speed limit {Limit}</DMS_PowerArmor_Expand_StatLimit_Apparel><!--CN: 动力甲速度限制 {Limit}-->
+  <DMS_ExplosionDodge>Dodge explosion fragments!</DMS_ExplosionDodge><!--CN: 闪避破片！-->
+  <DMS_PowerArmor_Expand_CommandRelayApparel>Command Relay</DMS_PowerArmor_Expand_CommandRelayApparel><!--CN: 指令中继-->
+  <DMS_PowerArmor_Expand_CommandRelayApparelDesc>Relays command signals from the overseeing mechanitor; requires the mechanitor to be present on the same map.</DMS_PowerArmor_Expand_CommandRelayApparelDesc><!--CN: 中继上级机械师的指令信号，需要与机械师同一地图。-->
 
 </LanguageData>

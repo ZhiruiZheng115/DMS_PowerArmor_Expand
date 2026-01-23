@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: synthTendon overload -->
+  <DMS_Ability_SynthTendonOverload.label>肌群超载</DMS_Ability_SynthTendonOverload.label>
+  <!-- EN: Activate the power armor's auxiliary power unit and detection radar. This unit will be fast enough to effectively evade shrapnel and projectiles. -->
+  <DMS_Ability_SynthTendonOverload.description>激活动力甲的额外动力单元与感应雷达，这个单位将会在一定程度上快到无法被弹片和投射物命中。</DMS_Ability_SynthTendonOverload.description>
+  
+</LanguageData>

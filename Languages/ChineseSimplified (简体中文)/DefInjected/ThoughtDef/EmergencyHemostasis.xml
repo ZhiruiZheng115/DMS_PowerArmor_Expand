@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: drug side effect -->
+  <DMS_EmergencyHemostasisSideEffect.stages.drug_side_effect.label>药物副作用</DMS_EmergencyHemostasisSideEffect.stages.drug_side_effect.label>
+  <!-- EN: The emergency hemostasis drugs have worn off, leaves me feeling nauseous and drained. -->
+  <DMS_EmergencyHemostasisSideEffect.stages.drug_side_effect.description>应急止血药物失效了，严重的生理反噬让我感到恶心和筋疲力尽。</DMS_EmergencyHemostasisSideEffect.stages.drug_side_effect.description>
+  
+</LanguageData>

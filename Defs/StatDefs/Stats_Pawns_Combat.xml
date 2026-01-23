@@ -3,8 +3,8 @@
 
   <StatDef>
     <defName>DMS_Stat_ExplosionDodge</defName>
-    <label>TODO</label>
-    <description>TODO</description>
+    <label>dodgeShrapnel</label>
+    <description>Ability to dodge shrapnel.</description>
     <category>PawnCombat</category>
     <defaultBaseValue>0</defaultBaseValue>
     <minValue>0</minValue>

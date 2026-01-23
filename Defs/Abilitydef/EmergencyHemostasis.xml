@@ -2,8 +2,8 @@
 <Defs>
   <HediffDef>
     <defName>DMS_Hediff_EmergencyHemostasis</defName>
-    <label>emergency hemostasis</label>
-    <description>TODO</description>
+    <label>emergency hemostasis</label><!--CN: 应急止血-->
+    <description>Power armor emergency medical protocols activated. Reduces pain and bleeding while temporarily boosting mobility, but accelerates exhaustion.</description><!--CN: 动力甲的紧急医疗措施被激活。减轻疼痛和出血，并暂时提高移动能力，但会加速体力消耗。-->
     <hediffClass>HediffWithComps</hediffClass>
     <defaultLabelColor>(1,1,1)</defaultLabelColor>
     <initialSeverity>1</initialSeverity>
@@ -15,14 +15,13 @@
         <severityPerDay>-2.5</severityPerDay>
         <showHoursToRecover>true</showHoursToRecover>
       </li>
-      <!--需要改成对应的心情-->
       <li Class="DMS_PowerArmor_Expand.HediffCompProperties_GiveThoughtWhenDisappear">
-        <thoughtDef>ColonistLost</thoughtDef>
+        <thoughtDef>DMS_EmergencyHemostasisSideEffect</thoughtDef>
       </li>
     </comps>
     <stages>
       <li>
-        <label>shivering</label>
+        <label></label>
         <becomeVisible>false</becomeVisible>
       </li>
       <li>
@@ -38,7 +37,7 @@
         <statOffsets>
           <RestFallRateFactor>5</RestFallRateFactor>
         </statOffsets>
-        <totalBleedFactor>0.3</totalBleedFactor>
+        <totalBleedFactor>0.2</totalBleedFactor>
       </li>
       <li>
         <label></label>
@@ -51,7 +50,7 @@
           </li>
         </capMods> -->
         <statOffsets>
-          <RestFallRateFactor>2</RestFallRateFactor>
+          <RestFallRateFactor>3</RestFallRateFactor>
         </statOffsets>
         <totalBleedFactor>0.1</totalBleedFactor>
       </li>
@@ -72,4 +71,17 @@
       </li>
     </stages>
   </HediffDef>
+
+  <ThoughtDef>
+    <defName>DMS_EmergencyHemostasisSideEffect</defName>
+    <durationDays>0.5</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>drug side effect</label><!--CN: 药物副作用-->
+        <description>The emergency hemostasis drugs have worn off, leaves me feeling nauseous and drained.</description><!--CN: 应急止血药物效果消失，使我感到恶心和虚弱。-->
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
 </Defs>

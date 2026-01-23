@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: emergency hemostasis -->
+  <DMS_Hediff_EmergencyHemostasis.label>应急止血</DMS_Hediff_EmergencyHemostasis.label>
+  <!-- EN: Power armor emergency medical protocols activated. Reduces pain and bleeding while temporarily boosting mobility, but accelerates exhaustion. -->
+  <DMS_Hediff_EmergencyHemostasis.description>动力甲的紧急医疗措施被激活。减轻疼痛和出血，并暂时提高移动能力，但会加速体力消耗。</DMS_Hediff_EmergencyHemostasis.description>
+  
+</LanguageData>

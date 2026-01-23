@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: experimental gear -->
+  <DMS_ExperimentalGear.label>实验性兵装</DMS_ExperimentalGear.label>
+  <!-- EN: Prototype wargear originating from ancient Earth; nowadays, only select branches of the Colonial Fleet possess the schematics. -->
+  <DMS_ExperimentalGear.description>起源于古代地球的原型兵装，如今只有部分殖民舰队分支拥有图纸。</DMS_ExperimentalGear.description>
+  
+  <!-- <DMS_ExperimentalGear.generalRules.rulesStrings>TODO</DMS_ExperimentalGear.generalRules.rulesStrings> -->
+  
+</LanguageData>

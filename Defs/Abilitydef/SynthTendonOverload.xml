@@ -2,12 +2,10 @@
 <Defs>
 
   <!--肌群超载-->
-  <!--defName: DMS_Hediff_SynthTendonOverload-->
-  <!--label: synthTendon overload-->
   <HediffDef>
     <defName>DMS_Hediff_SynthTendonOverload</defName>
-    <label>TODO</label>
-    <description>TODO</description>
+    <label>synthTendon overload</label> <!--CN: 肌群超载-->
+    <description>The power armor's auxiliary power unit and shrapnel detection radar are activated. This unit is fast enough to effectively evade shrapnel and projectiles.</description> <!--CN: 动力甲的额外动力单元与破片感应雷达被激活，这个单位在一定程度上快到无法被弹片和投射物命中。-->
     <hediffClass>HediffWithComps</hediffClass>
     <defaultLabelColor>(1,1,1)</defaultLabelColor>
     <initialSeverity>1</initialSeverity>
@@ -39,8 +37,8 @@
 
   <AbilityDef>
     <defName>DMS_Ability_SynthTendonOverload</defName>
-    <label>synthTendon overload</label>
-    <description>TODO</description>
+    <label>synthTendon overload</label> <!--CN: 肌群超载-->
+    <description>Activate the power armor's auxiliary power unit and detection radar. This unit will be fast enough to effectively evade shrapnel and projectiles.</description> <!--CN: 激活动力甲的额外动力单元与感应雷达，这个单位将会在一定程度上快到无法被弹片和投射物命中。-->
     <iconPath>UI/Ability/Burst</iconPath>
     <hostile>false</hostile>
     <groupAbility>true</groupAbility>

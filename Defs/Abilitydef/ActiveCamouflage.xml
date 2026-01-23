@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <!--主动伪装-->
-  <!--defName: DMS_Hediff_ActiveCamouflage-->
-  <!--label: active camouflage -->
   <HediffDef>
     <defName>DMS_Hediff_ActiveCamouflage</defName>
-    <label>active camouflage</label>
-    <description>TODO</description>
+    <label>active camouflage</label> <!--CN: 主动隐形-->
+    <description>The power armor's camouflage capability is activated. This unit will be effectively invisible.</description> <!--CN: 动力甲的隐形能力被激活，这个单位将会在一定程度上完全不可见。-->
     <hediffClass>HediffWithComps</hediffClass>
     <defaultLabelColor>(1,1,1)</defaultLabelColor>
     <initialSeverity>1</initialSeverity>
@@ -30,8 +28,8 @@
 
   <AbilityDef>
     <defName>DMS_Ability_ActiveCamouflage</defName>
-    <label>active camouflage</label>
-    <description>TODO</description>
+    <label>active camouflage</label> <!--CN: 主动隐形-->
+    <description>Activate the power armor's camouflage capability. This unit will be effectively invisible.</description> <!--CN: 激活动力甲的隐形能力，这个单位将会在一定程度上完全不可见。-->
     <iconPath>UI/Ability/Camouflage</iconPath>
     <hostile>false</hostile>
     <groupAbility>true</groupAbility>
