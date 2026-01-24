@@ -161,7 +161,7 @@ namespace DMS_PowerArmor_Expand
 
         private static readonly Texture2D FullShieldBarTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.875f, 0.875f, 0.875f));
 
-        private static readonly Texture2D EmptyShieldBarTex = SolidColorMaterials.NewSolidColorTexture(Color.clear);
+        private static readonly Texture2D EmptyShieldBarTex = SolidColorMaterials.NewSolidColorTexture(new Color(0.2f, 0.2f, 0.2f));
         private static FieldInfo ticksToReset_Fi = AccessTools.Field(typeof(CompShield), "ticksToReset");
         public Gizmo_EnergyShieldStatus_Number()
         {
@@ -186,7 +186,9 @@ namespace DMS_PowerArmor_Expand
             Rect rect4 = rect2;
             rect4.yMin = rect2.y + rect2.height / 2f;
             float fillPercent = 1 - shield.Energy / Mathf.Max(1f, shield.parent.GetStatValue(StatDefOf.EnergyShieldEnergyMax));
-            Widgets.FillableBar(rect4, fillPercent, FullShieldBarTex, EmptyShieldBarTex, doBorder: false);
+            GUI.DrawTexture(rect4, EmptyShieldBarTex);
+            Widgets.FillableBar(rect4.ContractedBy(3f), fillPercent, FullShieldBarTex, BaseContent.ClearTex, doBorder: false);
+            
             Text.Font = GameFont.Small;
             Text.Anchor = TextAnchor.MiddleCenter;
             //if (shield.ShieldState == ShieldState.Active)
