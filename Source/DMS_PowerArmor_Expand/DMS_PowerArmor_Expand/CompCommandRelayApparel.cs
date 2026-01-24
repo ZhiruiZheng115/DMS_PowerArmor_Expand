@@ -16,7 +16,7 @@ namespace DMS_PowerArmor_Expand
     [StaticConstructorOnStartup]
     public class CompCommandRelayApparel : ThingComp
     {
-        public static Texture2D icon = ContentFinder<Texture2D>.Get("UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel");
+        public static Texture2D icon = ContentFinder<Texture2D>.Get("UI/Ability/RangeFinder");
         private ThingComp? thingComp;
         public Pawn Wearer => ((Apparel)parent).Wearer;
         public override void Notify_Equipped(Pawn pawn)
