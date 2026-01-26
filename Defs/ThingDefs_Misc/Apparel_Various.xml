@@ -248,7 +248,7 @@
 	<ThingDef ParentName="DMS_ApparelArmorPowerBase">
 		<defName>DMS_Apparel_MKTPowerArmor</defName>
 		<label>XPA-S11 power armor</label> <!--CN: XPA-S11 护盾型-->
-		<description>A power armor equipped with a miniature wave shield generator. Similar to a shield belt, it intercepts incoming projectiles and shrapnel but offers no protection against melee attacks, extreme heat, flame, or direct hits from high-caliber weaponry. This experimental equipment still bears the engraving of the Berlin Automaton Works. Due to the weight of the dual shield generators, armor plating was sacrificed to maintain mobility. This gear is issued exclusively to select frontline commanders.</description> <!--CN: 一件带有小型波动盾发生器的动力装甲，可以像护盾腰带一样拦截袭来的投射物或弹片，但无法阻挡近战攻击、高温以及火焰，以及大口径火力直射。这款实验性装备在制作工艺上，仍然保留了柏林机兵制造局的刻印标志。 由于挂载两块厚重的护盾发生器，不得不削减装甲厚度以保证基础的移动能力，这款装备仅会少量分配给前线指挥官穿戴。-->
+		<description>A power armor equipped with a miniature pulse shield generator. Similar to a shield belt, it intercepts incoming projectiles and shrapnel but offers no protection against melee attacks, extreme heat, flame, or direct hits from high-caliber weaponry. This experimental equipment still bears the engraving of the Berlin Automaton Works. Due to the weight of the dual shield generators, armor plating was sacrificed to maintain mobility. This gear is issued exclusively to select frontline commanders.</description> <!--CN: 一件带有小型波动盾发生器的动力装甲，可以像护盾腰带一样拦截袭来的投射物或弹片，但无法阻挡近战攻击、高温以及火焰，以及大口径火力直射。这款实验性装备在制作工艺上，仍然保留了柏林机兵制造局的刻印标志。 由于挂载两块厚重的护盾发生器，不得不削减装甲厚度以保证基础的移动能力，这款装备仅会少量分配给前线指挥官穿戴。-->
 		<graphicData>
 			<texPath>Things/Apparel/MKT_Power_Armor/MK_TPowerArmor</texPath>
 			<graphicClass>Graphic_Single</graphicClass>

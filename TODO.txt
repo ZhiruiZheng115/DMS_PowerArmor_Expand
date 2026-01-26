@@ -7,7 +7,7 @@
 [已完成] DMS_PowerArmor_Expand_CommandRelayApparelDesc
 
 Gizmo路径：
-UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel 贴图配置
+[已完成] UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel 贴图配置
 
 平衡：
 [已完成] 头盔的数值、材料
