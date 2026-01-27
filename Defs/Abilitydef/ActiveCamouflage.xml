@@ -4,7 +4,7 @@
   <HediffDef>
     <defName>DMS_Hediff_ActiveCamouflage</defName>
     <label>active camouflage</label> <!--CN: 主动隐形-->
-    <description>The power armor's camouflage capability is activated. This unit will be effectively invisible.</description> <!--CN: 动力甲的隐形能力被激活，这个单位将会在一定程度上完全不可见。-->
+    <description>The power armor's camouflage capability is activated. This unit will be effectively invisible. If enemies get too close and engage in violent actions, the unit will enter a few seconds of broken invisibility state.</description> <!--CN: 动力甲的隐形能力被激活，这个单位将会在一定程度上完全不可见。当敌人距离过近并且进行暴力行为，则会进入几秒的破隐身状态。-->
     <hediffClass>HediffWithComps</hediffClass>
     <defaultLabelColor>(1,1,1)</defaultLabelColor>
     <initialSeverity>1</initialSeverity>
