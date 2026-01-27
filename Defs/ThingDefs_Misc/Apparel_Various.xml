@@ -152,6 +152,9 @@
 		<defName>DMS_Apparel_MKPPowerArmor</defName>
 		<label>XPA-M6 power armor</label> <!--CN: XPA-M6 机动型-->
 		<description>A standard power armor featuring burst mobility. Activating this ability allows the user to move fast enough to evade incoming fire, though each use degrades the artificial tendons, requiring maintenance. This experimental equipment still bears the engraving of Nara Heavy Industries. A neuromemetic auxiliary unit in the torso, paired with shoulder-mounted projectile detection radar, stimulates the wearer to subconsciously dodge incoming fire. Gear like this was once used by Tech-Sergeants for rapid assault missions..</description> <!--CN: 一件带有爆发机动的标准动力装甲，激活能力后能够让使用者快到足以躲避袭来的子弹，并且每次使用技能都会损耗少量人工肌腱，需要及时维护。 这款实验性装备在制作工艺上，仍然保留了奈良重工的刻印标志。位于装甲中段的神经模因辅助装置配合肩部的投射物侦测雷达，可以刺激穿戴者下意识地闪避袭来的子弹。像这样的装备曾经由执行快速突击任务的技术军士使用。-->
+		<descriptionHyperlinks>
+			<HediffDef>DMS_Hediff_SynthTendonOverload</HediffDef>
+		</descriptionHyperlinks>
 		<recipeMaker>
 			<displayPriority>105</displayPriority>
 		</recipeMaker>
@@ -188,6 +191,10 @@
 		<defName>DMS_Apparel_MKJPowerArmor</defName>
 		<label>XPA-I4 power armor</label> <!--CN: XPA-I4 匿踪型-->
 		<description>A power armor equipped with stealth capabilities. Its optical camouflage reduces the probability of being hit, and when active camouflage is engaged, only close-quarters attacks will draw enemy attention. Activating the camouflage consumes advanced components that must be replenished. This experimental equipment still bears the engraving of the 255 Design Bureau. Such gear was once issued in limited numbers to infiltration units; its lightweight, compact design is suitable for extended wear.</description><!--CN: 一件带有隐身能力的动力装甲，搭载的光学迷彩可以降低被命中的概率，激活主动伪装后只有抵近攻击才会引起敌人的注意。 并且每次开启主动伪装都会消耗高级零件，需要及时补充。 这款实验性装备在制作工艺上，仍然保留了255装备设计局的刻印标志。像这样的装备曾经仅少量分配给渗透部队使用，整体设计轻便紧凑，适于长期穿戴。-->
+		<descriptionHyperlinks>
+			<HediffDef>DMS_Hediff_ActiveCamouflage</HediffDef>
+		</descriptionHyperlinks>
+		
 		<graphicData>
 			<texPath>Things/Apparel/MKJ_Power_Armor/MK_JPowerArmor</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -519,7 +526,9 @@
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1</drawSize>
 		</graphicData>
-
+		<descriptionHyperlinks>
+			<ThingDef>DMS_CeramicsPlating</ThingDef>
+    	</descriptionHyperlinks>
 		<costList>
 			<ComponentSpacer>2</ComponentSpacer>
 			<Tungsteel>110</Tungsteel>
