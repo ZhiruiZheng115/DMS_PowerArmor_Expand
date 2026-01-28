@@ -12,5 +12,8 @@
   <DMS_PowerArmor_Expand_CommandRelayApparel>指令中继</DMS_PowerArmor_Expand_CommandRelayApparel><!--CN: 指令中继-->
   <!-- EN: Relays command signals from the overseeing mechanitor; requires the mechanitor to be present on the same map. -->
   <DMS_PowerArmor_Expand_CommandRelayApparelDesc>中继上级机械师的指令信号，需要与机械师在同一地图。</DMS_PowerArmor_Expand_CommandRelayApparelDesc><!--CN: 中继上级机械师的指令信号，需要与机械师同一地图。-->
+  
+  <DMS_ShieldThreshold>护盾拦截阈值</DMS_ShieldThreshold>
+  <DMS_ShieldThresholdDesc>护盾单次可承受的最大伤害，高于此数值的伤害将直接击穿护盾并直接进入过热状态。</DMS_ShieldThresholdDesc>
 
 </LanguageData>

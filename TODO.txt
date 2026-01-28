@@ -5,6 +5,8 @@
 [已完成] DMS_ExplosionDodge
 [已完成] DMS_PowerArmor_Expand_CommandRelayApparel
 [已完成] DMS_PowerArmor_Expand_CommandRelayApparelDesc
+[已完成] DMS_ShieldThreshold
+[已完成] DMS_ShieldThresholdDesc
 
 Gizmo路径：
 [已完成] UI/Gizmos/DMS_PowerArmor_Expand_CommandRelayApparel 贴图配置

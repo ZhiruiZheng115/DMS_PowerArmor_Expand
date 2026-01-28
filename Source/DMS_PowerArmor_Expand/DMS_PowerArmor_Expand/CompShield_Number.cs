@@ -19,6 +19,25 @@ namespace DMS_PowerArmor_Expand
         { 
             compClass = typeof(CompShield_Number);
         }
+
+        public override IEnumerable<StatDrawEntry> SpecialDisplayStats(StatRequest req)
+        {
+            IEnumerable<StatDrawEntry> baseStats = base.SpecialDisplayStats(req);
+            if (baseStats != null)
+            {
+                foreach (StatDrawEntry item in baseStats)
+                {
+                    yield return item;
+                }
+            }
+            yield return new StatDrawEntry(
+                StatCategoryDefOf.Apparel,
+                "DMS_ShieldThreshold".Translate(),
+                maxDamageCanAbsorb.ToString(),
+                "DMS_ShieldThresholdDesc".Translate(),
+                1000
+            );
+        }
     }
     [StaticConstructorOnStartup]
     public class CompShield_Number : CompShield
