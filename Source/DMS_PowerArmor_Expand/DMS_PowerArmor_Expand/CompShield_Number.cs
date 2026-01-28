@@ -35,7 +35,7 @@ namespace DMS_PowerArmor_Expand
                 "DMS_ShieldThreshold".Translate(),
                 maxDamageCanAbsorb.ToString(),
                 "DMS_ShieldThresholdDesc".Translate(),
-                1000
+                1
             );
         }
     }

@@ -30,6 +30,15 @@ namespace DMS_PowerArmor_Expand
                 return invisibility;
             }
         }
+        
+        public override string CompTipStringExtra
+        {
+            get
+            {
+                return "DMS_CamouflageDetectionRange".Translate() + ": " + Props.enemyCheckRange.ToString("F1");
+            }
+        }
+        
         public static int lastUpdateTick;
         private static List<Pawn> pawns = new List<Pawn>();
         private static List<Pawn> GetCandidate

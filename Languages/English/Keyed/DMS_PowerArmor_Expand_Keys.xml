@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
 
-  <DPE_HasSameHediff>EN: Skill effect ongoing</DPE_HasSameHediff><!--CN: 技能效果持续中-->
+  <DPE_HasSameHediff>Skill effect remains</DPE_HasSameHediff><!--CN: 技能效果持续中-->
   <DMS_PowerArmor_Expand_ShieldPersonalTip>An interception shield system mounted on power armor. Sustained fire, or massive single-hit damage will cause the system to overheat, requiring a cooldown period before it can reactivate.</DMS_PowerArmor_Expand_ShieldPersonalTip><!--CN: 动力甲挂载的拦截盾系统，持续受到攻击或大口径或单次受到大量伤害会进入过热状态，需要一段时间冷却才能再次启动。-->
   <!-- {0} is the limit value -->
   <DMS_PowerArmor_Expand_StatLimit_Apparel>Power armor speed limit {Limit}</DMS_PowerArmor_Expand_StatLimit_Apparel><!--CN: 动力甲速度限制 {Limit}-->
   <DMS_PowerArmor_Expand_CommandRelayApparel>Command Relay</DMS_PowerArmor_Expand_CommandRelayApparel><!--CN: 指令中继-->
   <DMS_PowerArmor_Expand_CommandRelayApparelDesc>Relays command signals from the overseeing mechanitor; requires the mechanitor to be present on the same map.</DMS_PowerArmor_Expand_CommandRelayApparelDesc><!--CN: 中继上级机械师的指令信号，需要与机械师同一地图。-->
-  <DMS_ShieldThreshold>Shield Interception Threshold</DMS_ShieldThreshold> <!--CN: 护盾拦截阈值-->
-  <DMS_ShieldThresholdDesc>Maximum damage the shield can absorb from a single hit. Damage exceeding this value will directly penetrate the shield and cause it to overheat.</DMS_ShieldThresholdDesc> <!--CN: 护盾单次可承受的最大伤害，高于此数值的伤害将直接击穿护盾并直接进入过热状态。-->
+  <DMS_ShieldThreshold>Shield Breach Threshold</DMS_ShieldThreshold> <!--CN: 护盾承伤阈值-->
+  <DMS_ShieldThresholdDesc>When damage exceeding this value is received, the shield will be directly breached and forced into an overheated state.</DMS_ShieldThresholdDesc> <!--CN: 当受到高于此数值的攻击时，护盾将被直接击穿，并强制进入过热状态。-->
+  <DMS_CamouflageDetectionRange>Camouflage Failure Range</DMS_CamouflageDetectionRange> <!--CN: 破隐距离-->
+  <DMS_CamouflageDetectionRangeDesc>Attacking enemies within this range will temporarily disable camouflage.</DMS_CamouflageDetectionRangeDesc> <!--CN: 攻击此距离内的敌人时，隐身将暂时失效。-->
 
 </LanguageData>

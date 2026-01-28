@@ -3,6 +3,6 @@
   
   <!-- EN: active camouflage -->
   <DMS_Hediff_ActiveCamouflage.label>主动隐形</DMS_Hediff_ActiveCamouflage.label>
-  <DMS_Hediff_ActiveCamouflage.description>动力甲的隐形能力被激活，这个单位将会在一定程度上完全不可见。当敌人距离过近并且进行暴力行为，则会进入几秒的破隐状态。</DMS_Hediff_ActiveCamouflage.description>
+  <DMS_Hediff_ActiveCamouflage.description>动力甲的隐形能力被激活，这个单位将会在一定程度上完全不可见。如果隐身期间攻击距离过近的敌人，则会进入几秒的破隐状态。</DMS_Hediff_ActiveCamouflage.description>
   
 </LanguageData>

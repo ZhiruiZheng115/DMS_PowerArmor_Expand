@@ -3,7 +3,7 @@
   
   <!-- EN: active camouflage -->
   <DMS_Ability_ActiveCamouflage.label>主动隐形</DMS_Ability_ActiveCamouflage.label>
-  <!-- EN: Activate the power armor's camouflage capability. This unit will be effectively invisible. -->
-  <DMS_Ability_ActiveCamouflage.description>激活动力甲的隐形能力，这个单位将会在一定程度上完全不可见。</DMS_Ability_ActiveCamouflage.description>
+  <!-- EN: The power armor's camouflage capability is activated. This unit will be effectively invisible. If attacking enemies within a certain range, the unit will enter a few seconds of broken invisibility state.-->
+  <DMS_Ability_ActiveCamouflage.description>激活动力甲的隐形能力，这个单位将会在一定程度上完全不可见。如果隐身期间攻击距离过近的敌人，则会进入几秒的破隐状态。</DMS_Ability_ActiveCamouflage.description>
   
 </LanguageData>
