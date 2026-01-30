@@ -13,9 +13,9 @@
 		</prerequisites>
 		<researchViewX>5</researchViewX>
 		<researchViewY>0.5</researchViewY>
-		<techprintCount>3</techprintCount>
-		<techprintCommonality>0.15</techprintCommonality>
-		<techprintMarketValue>3000</techprintMarketValue>
+		<techprintCount>1</techprintCount>
+		<techprintCommonality>0.2</techprintCommonality>
+		<techprintMarketValue>8000</techprintMarketValue>
 		<heldByFactionCategoryTags>
 			<li>DMS</li>
 		</heldByFactionCategoryTags>
@@ -69,7 +69,7 @@
 			</li>
 		</comps>
 		<statBases>
-			<WorkToMake>180000</WorkToMake>
+			<WorkToMake>120000</WorkToMake>
 			<MaxHitPoints>580</MaxHitPoints>
 			<Mass>16</Mass>
 			<Flammability>0.4</Flammability>
@@ -340,7 +340,7 @@
 		</recipeMaker>
 		<apparel>
 			<bodyPartGroups>
-				<li>UpperHead</li>
+				<li>FullHead</li>
 			</bodyPartGroups>
 			<drawData>
 				<scale>0.725</scale>
