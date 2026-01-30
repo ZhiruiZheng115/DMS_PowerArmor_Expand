@@ -61,16 +61,26 @@ namespace DMS_PowerArmor_Expand
                     GenDraw.DrawLineBetween(Wearer.DrawPos, pawn.DrawPos);
                 }
             });
-            bool flag = false;
-            foreach (Pawn item in Wearer.Map.mapPawns.AllPawnsSpawned)
+            // 如果穿戴者本身是机械师，禁用按钮（机械师不需要中继）
+            if (MechanitorUtility.IsMechanitor(Wearer))
             {
-                if (MechanitorUtility.IsMechanitor(item))
-                {
-                    flag = true;
-                    break;
-                }
+                command_Action.Disabled = true;
+                command_Action.disabledReason = "DMS_PowerArmor_Expand_WearerIsMechanitor".Translate();
             }
-            command_Action.Disabled = !flag;
+            else
+            {
+                // 检查地图上是否有其他机械师可供中继
+                bool flag = false;
+                foreach (Pawn item in Wearer.Map.mapPawns.AllPawnsSpawned)
+                {
+                    if (MechanitorUtility.IsMechanitor(item))
+                    {
+                        flag = true;
+                        break;
+                    }
+                }
+                command_Action.Disabled = !flag;
+            }
             command_Action.icon = icon;
             command_Action.action = (Action)Delegate.Combine(command_Action.action, (Action)delegate
             {

@@ -7,6 +7,7 @@
   <DMS_PowerArmor_Expand_StatLimit_Apparel>Power armor speed limit {Limit}</DMS_PowerArmor_Expand_StatLimit_Apparel><!--CN: 动力甲速度限制 {Limit}-->
   <DMS_PowerArmor_Expand_CommandRelayApparel>Command Relay</DMS_PowerArmor_Expand_CommandRelayApparel><!--CN: 指令中继-->
   <DMS_PowerArmor_Expand_CommandRelayApparelDesc>Relays command signals from the overseeing mechanitor; requires the mechanitor to be present on the same map.</DMS_PowerArmor_Expand_CommandRelayApparelDesc><!--CN: 中继上级机械师的指令信号，需要与机械师同一地图。-->
+  <DMS_PowerArmor_Expand_WearerIsMechanitor>Wearer is already a mechanitor</DMS_PowerArmor_Expand_WearerIsMechanitor><!--CN: 穿戴者已是机械师-->
   <DMS_ShieldThreshold>Shield Breach Threshold</DMS_ShieldThreshold> <!--CN: 护盾承伤阈值-->
   <DMS_ShieldThresholdDesc>When damage exceeding this value is received, the shield will be directly breached and forced into an overheated state.</DMS_ShieldThresholdDesc> <!--CN: 当受到高于此数值的攻击时，护盾将被直接击穿，并强制进入过热状态。-->
   <DMS_CamouflageDetectionRange>Camouflage Failure Range</DMS_CamouflageDetectionRange> <!--CN: 破隐距离-->
