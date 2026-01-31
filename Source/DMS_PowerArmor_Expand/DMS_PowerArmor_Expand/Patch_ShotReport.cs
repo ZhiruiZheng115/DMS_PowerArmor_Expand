@@ -40,8 +40,9 @@ namespace DMS_PowerArmor_Expand
             }
             return list;
         }
-        public static bool IgnoreAccuracyMaluses_Apparel(Pawn pawn)
+        public static bool IgnoreAccuracyMaluses_Apparel(Thing caster)
         {
+            Pawn? pawn = caster as Pawn;
             if (pawn?.apparel?.WornApparel.Any(a => a.def.HasModExtension<IgnoreAccuracyMaluses>()) ?? false)
             {
                 return true;
