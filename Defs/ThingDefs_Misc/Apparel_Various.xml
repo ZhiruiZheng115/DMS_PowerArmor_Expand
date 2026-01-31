@@ -55,6 +55,7 @@
 		<!--不继承品质&染色-->
 		<comps Inherit="false">
 			<li Class="CompProperties_Forbiddable"/>
+			<li Class="CompProperties_Styleable"/>
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelGiveHediff">
 				<label>Emergency Hemostasis</label> <!--CN: 应急止血-->
 				<description>Activate emergency medical protocols. Reduces pain and bleeding while temporarily boosting mobility, but accelerates physical exhaustion.</description><!--CN: 激活动力甲的紧急医疗措施。减轻疼痛和出血，并暂时提高移动能力，但会加速体力消耗。-->
@@ -360,6 +361,7 @@
 		<!--不继承品质&染色-->
 		<comps Inherit="false">
 			<li Class="CompProperties_Forbiddable"/>
+			<li Class="CompProperties_Styleable"/>
 		</comps>
 
 	</ThingDef>
