@@ -599,7 +599,7 @@
 	<!-- 幻化专用头盔 -->
 	<!-- ============================================ -->
 	<ThingDef ParentName="ApparelBase">
-		<defName>DMS_Apparel_HeavyProtectiveHelmet_Cosmetic_Armored</defName>
+		<defName>DMS_Apparel_HeavyProtectiveHelmet_Transmog</defName>
 		<label>XH-P6 helmet (transmog only)</label>
 		<techLevel>Spacer</techLevel>
 		<tradeability>None</tradeability>

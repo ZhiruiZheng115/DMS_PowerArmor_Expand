@@ -61,5 +61,5 @@
   <!-- EN: An advanced full-face helmet issued to Colonial Fleet snipers. Featuring a composite armor shell and an integrated detection and targeting system, it ensures a clear line of sight even in complex combat environments. -->
   <DMS_Apparel_ShooterHelmet.description>一种由殖民舰队狙击手所配备的先进全罩式头盔，采用复合装甲外壳且内置集成探测与射击指示系统，可在复杂作战环境下保障清晰射击视野。</DMS_Apparel_ShooterHelmet.description>
   
-  <DMS_Apparel_HeavyProtectiveHelmet_Cosmetic_Armored.label>XH-P6 防护型（仅幻化）</DMS_Apparel_HeavyProtectiveHelmet_Cosmetic_Armored.label>
+  <DMS_Apparel_HeavyProtectiveHelmet_Transmog.label>XH-P6 防护型（仅幻化）</DMS_Apparel_HeavyProtectiveHelmet_Transmog.label>
 </LanguageData>
