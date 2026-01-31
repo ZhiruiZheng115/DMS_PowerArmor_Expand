@@ -99,7 +99,7 @@
 			<Tungsteel>280</Tungsteel>
 			<!-- <Plasteel>250</Plasteel> -->
 			<Uranium>75</Uranium>
-			<DMS_ProstheticSpine>4</DMS_ProstheticSpine>
+			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
 			<!-- <ComponentSpacer>2</ComponentSpacer>
 			<ComponentStamped>4</ComponentStamped> -->
 
@@ -204,7 +204,7 @@
 			<Tungsteel>225</Tungsteel>
 			<!-- <Plasteel>200</Plasteel> -->
 			<Uranium>60</Uranium>
-			<DMS_ProstheticSpine>4</DMS_ProstheticSpine>
+			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
 			<!-- <ComponentSpacer>2</ComponentSpacer> -->
 			<!-- <ComponentStamped>4</ComponentStamped> -->
 
@@ -269,7 +269,7 @@
 			<Tungsteel>200</Tungsteel>
 			<!-- <Plasteel>200</Plasteel> -->
 			<Uranium>60</Uranium>
-			<DMS_ProstheticSpine>4</DMS_ProstheticSpine>
+			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
 			<!-- <ComponentStamped>4</ComponentStamped> -->
 			<!-- <ComponentSpacer>2</ComponentSpacer> -->
 
@@ -517,7 +517,7 @@
 		</modExtensions>
 	</ThingDef>
 
-	<!--重型防护头盔-->
+	<!--重型防护头盔——基础-->
 	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
 		<defName>DMS_Apparel_HeavyProtectiveHelmet</defName>
 		<label>XH-P6 helmet</label><!--CN: XH-P6 防护型-->
@@ -595,5 +595,61 @@
 		</comps>
 	</ThingDef>
 
+	<!-- ============================================ -->
+	<!-- 幻化专用头盔 -->
+	<!-- ============================================ -->
+	<ThingDef ParentName="ApparelBase">
+		<defName>DMS_Apparel_HeavyProtectiveHelmet_Cosmetic_Armored</defName>
+		<label>XH-P6 helmet (transmog only)</label>
+		<techLevel>Spacer</techLevel>
+		<tradeability>None</tradeability>
+		<generateCommonality>0</generateCommonality>
+		<smeltable>false</smeltable>
+		
+		<graphicData>
+			<texPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>1</MaxHitPoints>
+			<Mass>0.01</Mass>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>0</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0</ArmorRating_Blunt>
+			<ArmorRating_Heat>0</ArmorRating_Heat>
+			<EquipDelay>0.1</EquipDelay>
+		</statBases>
+		<equippedStatOffsets/>
+		
+		<comps Inherit="false">
+			<li Class="CompProperties_Forbiddable"/>
+		</comps>
+		
+		<apparel>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</wornGraphicPath>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<drawData>
+				<scale>0.725</scale>
+				<dataSouth>
+					<offset>(0, 0, -0.07)</offset>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.07)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0.05, 0, -0.07)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.05, 0, -0.07)</offset>
+				</dataWest>
+			</drawData>
+		</apparel>
+	</ThingDef>
 
 </Defs>
