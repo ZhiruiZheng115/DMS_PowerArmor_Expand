@@ -517,7 +517,7 @@
 		</modExtensions>
 	</ThingDef>
 
-	<!--重型防护头盔——基础-->
+	<!--重型防护头盔-->
 	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
 		<defName>DMS_Apparel_HeavyProtectiveHelmet</defName>
 		<label>XH-P6 helmet</label><!--CN: XH-P6 防护型-->
@@ -596,7 +596,7 @@
 	</ThingDef>
 
 	<!-- ============================================ -->
-	<!-- 幻化专用头盔 -->
+	<!-- 重型防护头盔——幻化专用 -->
 	<!-- ============================================ -->
 	<ThingDef ParentName="ApparelBase">
 		<defName>DMS_Apparel_HeavyProtectiveHelmet_Transmog</defName>
