@@ -420,10 +420,10 @@
 					<offset>(0, 0, -0.07)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0, 0, -0.08)</offset>
+					<offset>(0.04, 0, -0.08)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(0, 0, -0.08)</offset>
+					<offset>(-0.04, 0, -0.08)</offset>
 				</dataWest>
 			</drawData>
 		</apparel>
@@ -497,10 +497,10 @@
 					<offset>(0, 0, -0.07)</offset>
 				</dataNorth>
 				<dataEast>
-					<offset>(0, 0, -0.08)</offset>
+					<offset>(0.04, 0, -0.08)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(0, 0, -0.08)</offset>
+					<offset>(-0.04, 0, -0.08)</offset>
 				</dataWest>
 			</drawData>
 		</apparel>
