@@ -478,8 +478,8 @@
 		<equippedStatOffsets>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
 			<!-- <ShootingAccuracyPawn>2</ShootingAccuracyPawn> -->
-    		<RangedCooldownFactor>-0.33</RangedCooldownFactor>
-			<AimingDelayFactor>0.25</AimingDelayFactor>
+    		<RangedCooldownFactor>-0.15</RangedCooldownFactor>
+			<!-- <AimingDelayFactor>0.25</AimingDelayFactor> -->
 		</equippedStatOffsets>
 
 		<thingCategories Inherit='False'>
