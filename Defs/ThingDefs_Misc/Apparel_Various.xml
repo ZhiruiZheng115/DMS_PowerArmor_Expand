@@ -272,9 +272,8 @@
 			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
 			<!-- <ComponentStamped>4</ComponentStamped> -->
 			<!-- <ComponentSpacer>2</ComponentSpacer> -->
-
-			<Plasfiber>120</Plasfiber>
-			<Artifuscle>60</Artifuscle>
+			<Plasfiber>80</Plasfiber>
+			<Artifuscle>80</Artifuscle>
 			<DMS_ReinforcedFrame>1</DMS_ReinforcedFrame>
 			<BroadshieldCore MayRequire="Ludeon.RimWorld.Royalty">1</BroadshieldCore>
 		</costList>
