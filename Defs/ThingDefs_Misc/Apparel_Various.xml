@@ -395,7 +395,7 @@
 			<ArmorRating_Heat>0.55</ArmorRating_Heat>
 			<Insulation_Cold>6</Insulation_Cold>
 			<Insulation_Heat>3</Insulation_Heat>
-			<EquipDelay>12</EquipDelay>
+			<EquipDelay>6</EquipDelay>
 		</statBases>
 
 		<equippedStatOffsets>
@@ -458,7 +458,7 @@
 		<costList>
 			<ComponentSpacer>3</ComponentSpacer>
 			<ComponentStamped>4</ComponentStamped>
-			<Tungsteel>90</Tungsteel>
+			<Tungsteel>100</Tungsteel>
 			<Uranium>15</Uranium>
 		</costList>
 
@@ -472,12 +472,12 @@
 			<ArmorRating_Heat>0.55</ArmorRating_Heat>
 			<Insulation_Cold>6</Insulation_Cold>
 			<Insulation_Heat>3</Insulation_Heat>
-			<EquipDelay>12</EquipDelay>
+			<EquipDelay>6</EquipDelay>
 		</statBases>
 
 		<equippedStatOffsets>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
-			<!-- <ShootingAccuracyPawn>2</ShootingAccuracyPawn> -->
+			<ShootingAccuracyPawn>4</ShootingAccuracyPawn>
     		<RangedCooldownFactor>-0.15</RangedCooldownFactor>
 			<!-- <AimingDelayFactor>0.25</AimingDelayFactor> -->
 		</equippedStatOffsets>
@@ -543,11 +543,11 @@
 			<ArmorRating_Heat>0.6</ArmorRating_Heat>
 			<Insulation_Cold>6</Insulation_Cold>
 			<Insulation_Heat>3</Insulation_Heat>
-			<EquipDelay>12</EquipDelay>
+			<EquipDelay>6</EquipDelay>
 		</statBases>
 
 		<equippedStatOffsets>
-			<PainShockThreshold>0.2</PainShockThreshold>
+			<PainShockThreshold>0.35</PainShockThreshold>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
 		</equippedStatOffsets>
 
