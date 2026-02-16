@@ -71,7 +71,7 @@
 		</comps>
 		<statBases>
 			<WorkToMake>120000</WorkToMake>
-			<MaxHitPoints>580</MaxHitPoints>
+			<MaxHitPoints>640</MaxHitPoints>
 			<Mass>16</Mass>
 			<Flammability>0.4</Flammability>
 			<ArmorRating_Sharp>1.8</ArmorRating_Sharp>
