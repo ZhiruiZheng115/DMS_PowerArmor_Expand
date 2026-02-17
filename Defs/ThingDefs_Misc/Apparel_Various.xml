@@ -32,6 +32,7 @@
 			</skillRequirements>
 			<recipeUsers Inherit="False">
 				<li>FabricationBench</li>
+				<li>DMS_TableMachinePrinter</li>
 			</recipeUsers>
 		</recipeMaker>
 		<graphicData>
@@ -336,6 +337,7 @@
 			</skillRequirements>
 			<recipeUsers Inherit="False">
 				<li>FabricationBench</li>
+				<li>DMS_TableMachinePrinter</li>
 			</recipeUsers>
 		</recipeMaker>
 		<apparel>
