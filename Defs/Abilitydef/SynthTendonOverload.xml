@@ -24,7 +24,9 @@
     <stages>
       <li>
         <statOffsets>
-          <MoveSpeed>1.2</MoveSpeed>
+          <MoveSpeed>4.2</MoveSpeed>
+          <MeleeDodgeChance>20</MeleeDodgeChance>
+          <MeleeCooldownFactor>-0.33</MeleeCooldownFactor>
           <Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.75</Ancot_RangeDodgeChance>
         </statOffsets>
         <statFactors>
@@ -58,13 +60,13 @@
       </targetParams>
     </verbProperties>
     <statBases>
-      <Ability_Duration>18</Ability_Duration>
+      <Ability_Duration>30</Ability_Duration>
     </statBases>
     <comps>
       <li Class="CompProperties_AbilityGiveHediff">
         <compClass>DMS_PowerArmor_Expand.CompAbilityEffect_GiveHediffSpecial</compClass>
         <hediffDef>DMS_Hediff_SynthTendonOverload</hediffDef>
-        <onlyApplyToSelf>True</onlyApplyToSelf>
+        <onlyApplyToSelf>true</onlyApplyToSelf>
         <replaceExisting>true</replaceExisting>
       </li>
     </comps>
