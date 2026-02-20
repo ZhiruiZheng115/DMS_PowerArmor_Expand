@@ -40,7 +40,7 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<tradeability>Sellable</tradeability>
-		<thingCategories>
+		<thingCategories Inherit='False'>
 			<li>ApparelArmor</li>
 		</thingCategories>
 		<tradeTags>
@@ -359,7 +359,7 @@
 			<li Class="CompProperties_Forbiddable"/>
 			<li Class="CompProperties_Styleable"/>
 		</comps>
-		<thingCategories>
+		<thingCategories Inherit='False'> 
 			<li>ArmorHeadgear</li>
 		</thingCategories>
 		<tradeTags>

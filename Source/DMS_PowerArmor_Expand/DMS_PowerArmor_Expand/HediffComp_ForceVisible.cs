@@ -5,6 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Verse;
+using HarmonyLib;
 
 namespace DMS_PowerArmor_Expand
 {
@@ -64,7 +65,11 @@ namespace DMS_PowerArmor_Expand
         }
         public override void Notify_PawnUsedVerb(Verb verb, LocalTargetInfo target)
         {
-            if (GetCandidate.Any(p => p.Map == Pawn.Map && p.Position.DistanceToSquared(Pawn.Position) < Props.EnemyCheckRangeSqr))
+            // 检查危险范围内是否有能看到射击者的敌人（添加视线检查）
+            if (GetCandidate.Any(p => 
+                p.Map == Pawn.Map && 
+                p.Position.DistanceToSquared(Pawn.Position) < Props.EnemyCheckRangeSqr &&
+                GenSight.LineOfSight(Pawn.Position, p.Position, Pawn.Map)))//木墙不会阻挡视线，南泰的小巧思
             {
                 Invisibility.BecomeVisible();
                 Pawn.mindState.lastBecameVisibleTick = int.MaxValue;
@@ -72,6 +77,33 @@ namespace DMS_PowerArmor_Expand
                 {
                     Pawn.mindState.lastBecameVisibleTick = Find.TickManager.TicksGame;
                 };
+            }
+        }
+    }
+    
+    /// <summary>
+    /// Patch：在选中隐身 Pawn 时显示危险射击范围圈
+    /// </summary>
+    [HarmonyPatch(typeof(Pawn), nameof(Pawn.DrawExtraSelectionOverlays))]
+    public static class Patch_Pawn_DrawExtraSelectionOverlays
+    {
+        [HarmonyPostfix]
+        public static void Postfix(Pawn __instance)
+        {
+            if (__instance?.Spawned != true || __instance.health?.hediffSet == null)
+                return;
+            
+            // 检查是否有隐身 Hediff
+            Hediff hediff = __instance.health.hediffSet.GetFirstHediffOfDef(HediffDef.Named("DMS_Hediff_ActiveCamouflage"));
+            if (hediff == null)
+                return;
+            
+            // 获取 ForceVisible Comp
+            HediffComp_ForceVisible comp = hediff.TryGetComp<HediffComp_ForceVisible>();
+            if (comp != null)
+            {
+                // 绘制黄色危险范围圈（enemyCheckRange 内攻击会破隐）
+                GenDraw.DrawRadiusRing(__instance.Position, comp.Props.enemyCheckRange, UnityEngine.Color.yellow);
             }
         }
     }
