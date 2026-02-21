@@ -50,7 +50,7 @@
       </targetParams>
     </verbProperties>
     <statBases>
-      <Ability_Duration>43</Ability_Duration>
+      <Ability_Duration>50</Ability_Duration>
     </statBases>
     <comps>
       <li Class="CompProperties_AbilityGiveHediff">
