@@ -16,7 +16,7 @@
         <visibleToPlayer>true</visibleToPlayer>
       </li>
       <li Class="DMS_PowerArmor_Expand.HediffCompProperties_ForceVisible">
-        <enemyCheckRange>16</enemyCheckRange>
+        <enemyCheckRange>24</enemyCheckRange>
         <reinvisibleTicks>180</reinvisibleTicks>
       </li>
       <li Class="HediffCompProperties_Disappears">
