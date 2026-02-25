@@ -73,6 +73,8 @@
         <value>
             <CarryBulk>40</CarryBulk>
             <CarryWeight>450</CarryWeight>
+            <Suppressability>-0.8</Suppressability>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
         </value>
     </Operation>
 
@@ -164,6 +166,8 @@
         <value>
             <CarryBulk>40</CarryBulk>
             <CarryWeight>320</CarryWeight>
+            <Suppressability>-0.5</Suppressability>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
         </value>
     </Operation>
 
@@ -225,6 +229,8 @@
         <value>
             <CarryBulk>90</CarryBulk>
             <CarryWeight>600</CarryWeight>
+            <Suppressability>-1</Suppressability>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
         </value>
     </Operation>
 
@@ -282,6 +288,14 @@
         </value>
     </Operation>
 
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_AuxiliaryHelmet"]/equippedStatOffsets</xpath>
+        <value>
+            <SmokeSensitivity>-1</SmokeSensitivity>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+        </value>
+    </Operation>
+
     <!--XH-S2 射手型-->
     <Operation Class="PatchOperationReplace">
         <xpath>Defs/ThingDef[defName="DMS_Apparel_ShooterHelmet"]/statBases/Mass</xpath>
@@ -325,6 +339,8 @@
         <value>
             <ShootingAccuracyPawn>2</ShootingAccuracyPawn>
             <AimingAccuracy>1</AimingAccuracy>
+            <SmokeSensitivity>-1</SmokeSensitivity>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
         </value>
     </Operation>
 
@@ -366,4 +382,11 @@
         </value>
     </Operation>
 
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_HeavyProtectiveHelmet"]/equippedStatOffsets</xpath>
+        <value>
+            <SmokeSensitivity>-1</SmokeSensitivity>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+        </value>
+    </Operation>
 </Patch>
