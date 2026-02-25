@@ -32,6 +32,7 @@
 			</skillRequirements>
 			<recipeUsers Inherit="False">
 				<li>FabricationBench</li>
+				<li>DMS_TableMachinePrinter</li>
 			</recipeUsers>
 		</recipeMaker>
 		<graphicData>
@@ -39,7 +40,7 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<tradeability>Sellable</tradeability>
-		<thingCategories>
+		<thingCategories Inherit='False'>
 			<li>ApparelArmor</li>
 		</thingCategories>
 		<tradeTags>
@@ -71,14 +72,14 @@
 		</comps>
 		<statBases>
 			<WorkToMake>120000</WorkToMake>
-			<MaxHitPoints>580</MaxHitPoints>
+			<MaxHitPoints>640</MaxHitPoints>
 			<Mass>16</Mass>
 			<Flammability>0.4</Flammability>
-			<ArmorRating_Sharp>1.8</ArmorRating_Sharp>
+			<ArmorRating_Sharp>1.82</ArmorRating_Sharp>
 			<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
-			<ArmorRating_Heat>0.6</ArmorRating_Heat>
-			<Insulation_Cold>100</Insulation_Cold>
-			<Insulation_Heat>12</Insulation_Heat>
+			<ArmorRating_Heat>0.85</ArmorRating_Heat>
+			<Insulation_Cold>120</Insulation_Cold>
+			<Insulation_Heat>25</Insulation_Heat>
 			<EquipDelay>18</EquipDelay>
 		</statBases>
 		<costList>
@@ -95,14 +96,12 @@
 			<!-- <ComponentSpacer>4</ComponentSpacer> -->
 			<!-- <Plasteel>100</Plasteel> -->
 			<!-- <Uranium>20</Uranium> -->
-
 			<Tungsteel>280</Tungsteel>
 			<!-- <Plasteel>250</Plasteel> -->
 			<Uranium>75</Uranium>
 			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
 			<!-- <ComponentSpacer>2</ComponentSpacer>
 			<ComponentStamped>4</ComponentStamped> -->
-
 			<DMS_SyntheticTendon>2</DMS_SyntheticTendon>
 		</costList>
 		<equippedStatOffsets>
@@ -163,19 +162,17 @@
 			<texPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
-
 		<apparel>
 			<wornGraphicPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</wornGraphicPath>
 			<abilities>
 				<li>DMS_Ability_SynthTendonOverload</li>
 			</abilities>
 		</apparel>
-
 		<comps>
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelAbilityReloadable">
-				<maxCharges>5</maxCharges>
+				<maxCharges>4</maxCharges>
 				<ammoDef>Artifuscle</ammoDef>
-				<ammoCountPerCharge>8</ammoCountPerCharge>
+				<ammoCountPerCharge>10</ammoCountPerCharge>
 				<baseReloadTicks>720</baseReloadTicks>
 				<soundReload>Standard_Reload</soundReload>
 				<hotKey>Misc4</hotKey>
@@ -207,7 +204,6 @@
 			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
 			<!-- <ComponentSpacer>2</ComponentSpacer> -->
 			<!-- <ComponentStamped>4</ComponentStamped> -->
-
 			<Artifuscle>50</Artifuscle>
 			<Plasfiber>80</Plasfiber>
 			<Gold>20</Gold>
@@ -217,15 +213,15 @@
 			<Mass>14</Mass>
 			<ArmorRating_Sharp>1.66</ArmorRating_Sharp>
 			<ArmorRating_Blunt>0.375</ArmorRating_Blunt>
-			<ArmorRating_Heat>0.8</ArmorRating_Heat>
-			<Insulation_Cold>110</Insulation_Cold>
-			<Insulation_Heat>20</Insulation_Heat>
+			<ArmorRating_Heat>0.72</ArmorRating_Heat>
+			<Insulation_Cold>120</Insulation_Cold>
+			<Insulation_Heat>45</Insulation_Heat>
 			<EquipDelay>12</EquipDelay>
 		</statBases>
 		<equippedStatOffsets>
-			<Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.25</Ancot_RangeDodgeChance>
-			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
 			<MoveSpeed>-0.05</MoveSpeed>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+			<Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.25</Ancot_RangeDodgeChance>
 		</equippedStatOffsets>
 		<apparel>
 			<wornGraphicPath>Things/Apparel/MKJ_Power_Armor/MK_JPowerArmor</wornGraphicPath>
@@ -284,18 +280,18 @@
 			<Flammability>0.4</Flammability>
 			<ArmorRating_Sharp>1.5</ArmorRating_Sharp>
 			<ArmorRating_Blunt>0.4</ArmorRating_Blunt>
-			<ArmorRating_Heat>1</ArmorRating_Heat>
-			<Insulation_Cold>90</Insulation_Cold>
-			<Insulation_Heat>60</Insulation_Heat>
+			<ArmorRating_Heat>1.41</ArmorRating_Heat>
+			<Insulation_Cold>110</Insulation_Cold>
+			<Insulation_Heat>125</Insulation_Heat>
 			<EquipDelay>6</EquipDelay>
 			<EnergyShieldRechargeRate>20</EnergyShieldRechargeRate>
 			<EnergyShieldEnergyMax>200</EnergyShieldEnergyMax>
 		</statBases>
 
 		<equippedStatOffsets>
-			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.25</VacuumResistance>
 			<MoveSpeed>-0.8</MoveSpeed>
-			<Flammability>-0.5</Flammability>
+			<Flammability>-0.6</Flammability>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
 		</equippedStatOffsets>
 
 		<thingCategories Inherit='False'>
@@ -336,6 +332,7 @@
 			</skillRequirements>
 			<recipeUsers Inherit="False">
 				<li>FabricationBench</li>
+				<li>DMS_TableMachinePrinter</li>
 			</recipeUsers>
 		</recipeMaker>
 		<apparel>
@@ -362,7 +359,13 @@
 			<li Class="CompProperties_Forbiddable"/>
 			<li Class="CompProperties_Styleable"/>
 		</comps>
-
+		<thingCategories Inherit='False'> 
+			<li>ArmorHeadgear</li>
+		</thingCategories>
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+		</tradeTags>
 	</ThingDef>
 
 	<!--辅助头盔-->
@@ -388,11 +391,11 @@
 		<statBases>
 			<WorkToMake>42000</WorkToMake>
 			<MaxHitPoints>260</MaxHitPoints>
-			<Mass>4.5</Mass>
+			<Mass>5</Mass>
 			<Flammability>0.4</Flammability>
-			<ArmorRating_Sharp>1.79</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.74</ArmorRating_Blunt>
-			<ArmorRating_Heat>0.55</ArmorRating_Heat>
+			<ArmorRating_Sharp>1.82</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.85</ArmorRating_Heat>
 			<Insulation_Cold>6</Insulation_Cold>
 			<Insulation_Heat>3</Insulation_Heat>
 			<EquipDelay>6</EquipDelay>
@@ -402,12 +405,8 @@
 			<HackingSpeed>1</HackingSpeed>
 			<WorkSpeedGlobal>0.5</WorkSpeedGlobal>
 			<GlobalLearningFactor>0.5</GlobalLearningFactor>
-			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.75</VacuumResistance>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
 		</equippedStatOffsets>
-
-		<thingCategories Inherit='False'>
-			<li>ArmorHeadgear</li>
-		</thingCategories>
 
 		<apparel>
 			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_AuxiliaryHelmet</wornGraphicPath>
@@ -428,17 +427,12 @@
 			</drawData>
 		</apparel>
 
-		<tradeTags>
-			<li>HiTechArmor</li>
-			<li>Armor</li>
-		</tradeTags>
-
 		<comps>
 			<li Class="Fortified.CompProperties_CommandRelay">
 				<compClass>DMS_PowerArmor_Expand.CompCommandRelayApparel</compClass>
 				<maxWorldMapRadius>0</maxWorldMapRadius>
-				<maxRelayRadius>14</maxRelayRadius>
-				<minRelayRadius>14</minRelayRadius>
+				<maxRelayRadius>16</maxRelayRadius>
+				<minRelayRadius>16</minRelayRadius>
 			</li>
 		</comps>
 	</ThingDef>
@@ -447,7 +441,7 @@
 	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
 		<defName>DMS_Apparel_ShooterHelmet</defName>
 		<label>XH-S2 helmet</label><!--CN: XH-S2 射手型-->
-		<description>An advanced full-face helmet issued to Colonial Fleet snipers. Featuring a composite armor shell and an integrated detection and targeting system, it ensures a clear line of sight even in complex combat environments.</description><!--CN: 一种由殖民舰队狙击手所配备的先进全罩式头盔，采用复合装甲外壳且内置集成探测与射击指示系统，可在复杂作战环境下保障清晰射击视野。-->
+		<description>An advanced full-face helmet issued to Colonial Fleet snipers. Featuring a composite armor shell and an integrated detection and targeting system, it ensures a clear line of sight even in complex combat environments.</description><!--CN: 一种由殖民舰队狙击手所配备的先进全罩式头盔，采用复合装甲外壳且内置探测与射击指示系统，可在复杂作战环境下保障清晰射击视野。-->
 
 		<graphicData>
 			<texPath>Things/Apparel/Shooter_Helmet/DMS_ShooterHelmet</texPath>
@@ -467,9 +461,9 @@
 			<MaxHitPoints>245</MaxHitPoints>
 			<Mass>3.5</Mass>
 			<Flammability>0.4</Flammability>
-			<ArmorRating_Sharp>1.75</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.7</ArmorRating_Blunt>
-			<ArmorRating_Heat>0.55</ArmorRating_Heat>
+			<ArmorRating_Sharp>1.73</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.675</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.81</ArmorRating_Heat>
 			<Insulation_Cold>6</Insulation_Cold>
 			<Insulation_Heat>3</Insulation_Heat>
 			<EquipDelay>6</EquipDelay>
@@ -478,13 +472,9 @@
 		<equippedStatOffsets>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
 			<ShootingAccuracyPawn>4</ShootingAccuracyPawn>
-    		<RangedCooldownFactor>-0.15</RangedCooldownFactor>
-			<!-- <AimingDelayFactor>0.25</AimingDelayFactor> -->
+    		<RangedCooldownFactor>-0.1</RangedCooldownFactor>
+			<AimingDelayFactor>-0.1</AimingDelayFactor>
 		</equippedStatOffsets>
-
-		<thingCategories Inherit='False'>
-			<li>ArmorHeadgear</li>
-		</thingCategories>
 
 		<apparel>
 			<wornGraphicPath>Things/Apparel/Shooter_Helmet/DMS_ShooterHelmet</wornGraphicPath>
@@ -505,10 +495,6 @@
 			</drawData>
 		</apparel>
 
-		<tradeTags>
-			<li>HiTechArmor</li>
-			<li>Armor</li>
-		</tradeTags>
 		<modExtensions>
 			<li Class="DMS_PowerArmor_Expand.IgnoreAccuracyMaluses"/>
 		</modExtensions>
@@ -538,9 +524,9 @@
 			<MaxHitPoints>280</MaxHitPoints>
 			<Mass>3.5</Mass>
 			<Flammability>0.4</Flammability>
-			<ArmorRating_Sharp>1.8</ArmorRating_Sharp>
+			<ArmorRating_Sharp>1.82</ArmorRating_Sharp>
 			<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
-			<ArmorRating_Heat>0.6</ArmorRating_Heat>
+			<ArmorRating_Heat>0.85</ArmorRating_Heat>
 			<Insulation_Cold>6</Insulation_Cold>
 			<Insulation_Heat>3</Insulation_Heat>
 			<EquipDelay>6</EquipDelay>
@@ -550,10 +536,6 @@
 			<PainShockThreshold>0.35</PainShockThreshold>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
 		</equippedStatOffsets>
-
-		<thingCategories Inherit='False'>
-			<li>ArmorHeadgear</li>
-		</thingCategories>
 
 		<apparel>
 			<wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet_Base/DMS_HeavyProtectiveHelmetB</wornGraphicPath>
@@ -573,11 +555,6 @@
 				</dataWest>
 			</drawData>
 		</apparel>
-
-		<tradeTags>
-			<li>HiTechArmor</li>
-			<li>Armor</li>
-		</tradeTags>
 
 		<comps>
 			<li Class="CompProperties_Styleable"/>
