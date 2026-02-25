@@ -24,14 +24,18 @@
     <stages>
       <li>
         <statOffsets>
-          <MoveSpeed>4.2</MoveSpeed>
-          <MeleeDodgeChance>20</MeleeDodgeChance>
-          <MeleeCooldownFactor>-0.33</MeleeCooldownFactor>
+          <MeleeCooldownFactor>-0.5</MeleeCooldownFactor>
           <Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.75</Ancot_RangeDodgeChance>
         </statOffsets>
-        <statFactors>
+        <!-- <statFactors>
           <StaggerDurationFactor>0.25</StaggerDurationFactor>
-        </statFactors>
+        </statFactors> -->
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>1</offset>
+          </li>
+        </capMods>
       </li>
     </stages>
   </HediffDef>
