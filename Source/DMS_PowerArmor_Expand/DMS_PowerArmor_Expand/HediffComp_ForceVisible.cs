@@ -65,6 +65,7 @@ namespace DMS_PowerArmor_Expand
         }
         public override void Notify_PawnUsedVerb(Verb verb, LocalTargetInfo target)
         {
+
             // 检查危险范围内是否有能看到射击者的敌人（添加视线检查）
             if (GetCandidate.Any(p => 
                 p.Map == Pawn.Map && 
@@ -72,18 +73,25 @@ namespace DMS_PowerArmor_Expand
                 GenSight.LineOfSight(Pawn.Position, p.Position, Pawn.Map)))//木墙不会阻挡视线，南泰的小巧思
             {
                 Invisibility.BecomeVisible();
-                Pawn.mindState.lastBecameVisibleTick = int.MaxValue;
-                verb.castCompleteCallback = () =>
-                {
-                    Pawn.mindState.lastBecameVisibleTick = Find.TickManager.TicksGame;
-                };
+                RefreshVisibleTimer(verb);
             }
+            
+        }
+
+        private void RefreshVisibleTimer(Verb verb)
+        {
+            Pawn.mindState.lastBecameVisibleTick = Find.TickManager.TicksGame;
+            Action originalCastCompleteCallback = verb.castCompleteCallback;
+            verb.castCompleteCallback = () =>
+            {
+                originalCastCompleteCallback?.Invoke();
+                Pawn.mindState.lastBecameVisibleTick = Find.TickManager.TicksGame;
+            };
         }
     }
     
-    /// <summary>
-    /// Patch：在选中隐身 Pawn 时显示危险射击范围圈
-    /// </summary>
+
+    // Patch：在选中隐身 Pawn 时显示危险射击范围圈
     [HarmonyPatch(typeof(Pawn), nameof(Pawn.DrawExtraSelectionOverlays))]
     public static class Patch_Pawn_DrawExtraSelectionOverlays
     {
