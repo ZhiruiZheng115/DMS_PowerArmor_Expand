@@ -26,3 +26,7 @@ Patch：
 
 重复功能问题：
 [已完成] 闪避子弹伤害类型的爆炸功能重复，需要移除
+
+优化现有comp：
+C5头盔需直接用 `Fortified.CompProperties_SubRelay`
+
