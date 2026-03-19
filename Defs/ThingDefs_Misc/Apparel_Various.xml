@@ -87,7 +87,7 @@
 			<!-- <Artifuscle>1</Artifuscle> -->
 			<!-- <ComponentStamped>1</ComponentStamped> -->
 			<!-- <DMS_ReinforcedFrame>1</DMS_ReinforcedFrame> -->
-			<!-- <DMS_ProstheticSpine>3</DMS_ProstheticSpine> -->
+			<!-- <DMS_ProstheticSpine>2</DMS_ProstheticSpine> -->
 			<!-- <DMS_SyntheticTendon>1</DMS_SyntheticTendon> -->
 			<!-- <Plasfiber>1</Plasfiber> -->
 			<!-- <Gold>1</Gold> -->
@@ -99,7 +99,7 @@
 			<Tungsteel>280</Tungsteel>
 			<!-- <Plasteel>250</Plasteel> -->
 			<Uranium>75</Uranium>
-			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
+			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
 			<!-- <ComponentSpacer>2</ComponentSpacer>
 			<ComponentStamped>4</ComponentStamped> -->
 			<DMS_SyntheticTendon>2</DMS_SyntheticTendon>
@@ -201,7 +201,7 @@
 			<Tungsteel>225</Tungsteel>
 			<!-- <Plasteel>200</Plasteel> -->
 			<Uranium>60</Uranium>
-			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
+			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
 			<!-- <ComponentSpacer>2</ComponentSpacer> -->
 			<!-- <ComponentStamped>4</ComponentStamped> -->
 			<Artifuscle>50</Artifuscle>
@@ -265,11 +265,11 @@
 			<Tungsteel>200</Tungsteel>
 			<!-- <Plasteel>200</Plasteel> -->
 			<Uranium>60</Uranium>
-			<DMS_ProstheticSpine>3</DMS_ProstheticSpine>
+			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
 			<!-- <ComponentStamped>4</ComponentStamped> -->
 			<!-- <ComponentSpacer>2</ComponentSpacer> -->
 			<Plasfiber>80</Plasfiber>
-			<Artifuscle>80</Artifuscle>
+			<!-- <Artifuscle>80</Artifuscle> -->
 			<DMS_ReinforcedFrame>1</DMS_ReinforcedFrame>
 			<BroadshieldCore MayRequire="Ludeon.RimWorld.Royalty">1</BroadshieldCore>
 		</costList>
@@ -317,7 +317,7 @@
 				<blocksRangedWeapons>false</blocksRangedWeapons>
 				<energyOnReset>200</energyOnReset>
 				<maxDamageCanAbsorb>27</maxDamageCanAbsorb><!--护盾点数-->
-				<startingTicksToReset>2500</startingTicksToReset><!--护盾重置时间-->
+				<startingTicksToReset>750</startingTicksToReset><!--护盾重置时间-->
 			</li>
 		</comps>
 	</ThingDef>
