@@ -27,9 +27,9 @@
           <MeleeCooldownFactor>-0.5</MeleeCooldownFactor>
           <Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.75</Ancot_RangeDodgeChance>
         </statOffsets>
-        <!-- <statFactors>
+        <statFactors>
           <StaggerDurationFactor>0.25</StaggerDurationFactor>
-        </statFactors> -->
+        </statFactors>
         <capMods>
           <li>
             <capacity>Moving</capacity>
