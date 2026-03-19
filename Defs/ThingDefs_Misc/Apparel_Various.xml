@@ -87,7 +87,7 @@
 			<!-- <Artifuscle>1</Artifuscle> -->
 			<!-- <ComponentStamped>1</ComponentStamped> -->
 			<!-- <DMS_ReinforcedFrame>1</DMS_ReinforcedFrame> -->
-			<!-- <DMS_ProstheticSpine>2</DMS_ProstheticSpine> -->
+			<!-- <DMS_ProstheticSpine>3</DMS_ProstheticSpine> -->
 			<!-- <DMS_SyntheticTendon>1</DMS_SyntheticTendon> -->
 			<!-- <Plasfiber>1</Plasfiber> -->
 			<!-- <Gold>1</Gold> -->
@@ -96,12 +96,13 @@
 			<!-- <ComponentSpacer>4</ComponentSpacer> -->
 			<!-- <Plasteel>100</Plasteel> -->
 			<!-- <Uranium>20</Uranium> -->
-			<Tungsteel>280</Tungsteel>
-			<!-- <Plasteel>250</Plasteel> -->
-			<Uranium>75</Uranium>
-			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
+			 <!-- <Plasteel>250</Plasteel> -->
 			<!-- <ComponentSpacer>2</ComponentSpacer>
 			<ComponentStamped>4</ComponentStamped> -->
+
+			<Tungsteel>180</Tungsteel>
+			<Uranium>30</Uranium>
+			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
 			<DMS_SyntheticTendon>2</DMS_SyntheticTendon>
 		</costList>
 		<equippedStatOffsets>
@@ -198,15 +199,15 @@
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<costList Inherit="False">
-			<Tungsteel>225</Tungsteel>
-			<!-- <Plasteel>200</Plasteel> -->
-			<Uranium>60</Uranium>
-			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
 			<!-- <ComponentSpacer>2</ComponentSpacer> -->
 			<!-- <ComponentStamped>4</ComponentStamped> -->
+			<!-- <Plasteel>200</Plasteel> -->
+			<Tungsteel>150</Tungsteel>
+			<Uranium>30</Uranium>
+			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
 			<Artifuscle>50</Artifuscle>
 			<Plasfiber>80</Plasfiber>
-			<Gold>20</Gold>
+			<Gold>10</Gold>
 		</costList>
 		<statBases>
 			<MaxHitPoints>500</MaxHitPoints>
@@ -262,14 +263,14 @@
 		</recipeMaker>
 
 		<costList Inherit="False">
-			<Tungsteel>200</Tungsteel>
 			<!-- <Plasteel>200</Plasteel> -->
-			<Uranium>60</Uranium>
-			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
 			<!-- <ComponentStamped>4</ComponentStamped> -->
 			<!-- <ComponentSpacer>2</ComponentSpacer> -->
-			<Plasfiber>80</Plasfiber>
 			<!-- <Artifuscle>80</Artifuscle> -->
+			<Tungsteel>125</Tungsteel>
+			<Uranium>30</Uranium>
+			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
+			<Plasfiber>80</Plasfiber>
 			<DMS_ReinforcedFrame>1</DMS_ReinforcedFrame>
 			<BroadshieldCore MayRequire="Ludeon.RimWorld.Royalty">1</BroadshieldCore>
 		</costList>
@@ -381,17 +382,17 @@
 		</graphicData>
 
 		<costList>
-			<ComponentSpacer>2</ComponentSpacer>
-			<ComponentStamped>4</ComponentStamped>
-			<Tungsteel>110</Tungsteel>
-			<Uranium>20</Uranium>
+			<ComponentSpacer>1</ComponentSpacer>
+			<ComponentStamped>2</ComponentStamped>
+			<Tungsteel>58</Tungsteel>
+			<Uranium>14</Uranium>
 			<ComponentTransmitter>1</ComponentTransmitter>
 		</costList>
 
 		<statBases>
 			<WorkToMake>42000</WorkToMake>
 			<MaxHitPoints>260</MaxHitPoints>
-			<Mass>5</Mass>
+			<Mass>4.2</Mass>
 			<Flammability>0.4</Flammability>
 			<ArmorRating_Sharp>1.82</ArmorRating_Sharp>
 			<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
@@ -450,16 +451,16 @@
 		</graphicData>
 
 		<costList>
-			<ComponentSpacer>3</ComponentSpacer>
+			<ComponentSpacer>2</ComponentSpacer>
 			<ComponentStamped>4</ComponentStamped>
-			<Tungsteel>100</Tungsteel>
-			<Uranium>15</Uranium>
+			<Tungsteel>50</Tungsteel>
+			<Uranium>10</Uranium>
 		</costList>
 
 		<statBases>
 			<WorkToMake>42000</WorkToMake>
 			<MaxHitPoints>245</MaxHitPoints>
-			<Mass>3.5</Mass>
+			<Mass>3.2</Mass>
 			<Flammability>0.4</Flammability>
 			<ArmorRating_Sharp>1.73</ArmorRating_Sharp>
 			<ArmorRating_Blunt>0.675</ArmorRating_Blunt>
@@ -514,9 +515,9 @@
 			<ThingDef>DMS_CeramicsPlating</ThingDef>
     	</descriptionHyperlinks>
 		<costList>
-			<ComponentSpacer>2</ComponentSpacer>
-			<Tungsteel>110</Tungsteel>
-			<Uranium>20</Uranium>
+			<ComponentSpacer>1</ComponentSpacer>
+			<Tungsteel>60</Tungsteel>
+			<Uranium>15</Uranium>
 		</costList>
 
 		<statBases>
