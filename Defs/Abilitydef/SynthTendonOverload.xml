@@ -24,7 +24,7 @@
     <stages>
       <li>
         <statOffsets>
-          <MeleeCooldownFactor>-0.5</MeleeCooldownFactor>
+          <!-- <MeleeCooldownFactor>-0.5</MeleeCooldownFactor> -->
           <Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.75</Ancot_RangeDodgeChance>
         </statOffsets>
         <statFactors>
@@ -64,7 +64,7 @@
       </targetParams>
     </verbProperties>
     <statBases>
-      <Ability_Duration>30</Ability_Duration>
+      <Ability_Duration>24</Ability_Duration>
     </statBases>
     <comps>
       <li Class="CompProperties_AbilityGiveHediff">
