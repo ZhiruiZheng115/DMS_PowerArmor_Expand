@@ -307,17 +307,17 @@
 			<!--移动速度上限，目前算法可能有性能问题，待测试-->
 			<li Class="DMS_PowerArmor_Expand.StatLimit_Apparel">
 				<equippedStatModifier>
-					<MoveSpeed>4.25</MoveSpeed>
+					<MoveSpeed>4.55</MoveSpeed>
 				</equippedStatModifier>
 			</li>
 		</modExtensions>
 
 		<comps>
 			<li Class="DMS_PowerArmor_Expand.CompProperties_ShieldNumber"><!--继承自原版CompProperties_Shield，配置逻辑一致-->
-				<energyLossPerDamage>15</energyLossPerDamage><!--每次受击损失能量-->
+				<energyLossPerDamage>7</energyLossPerDamage><!--每次受击积攒热量-->
 				<blocksRangedWeapons>false</blocksRangedWeapons>
 				<energyOnReset>200</energyOnReset>
-				<maxDamageCanAbsorb>27</maxDamageCanAbsorb><!--护盾点数-->
+				<maxDamageCanAbsorb>27</maxDamageCanAbsorb><!--最大承伤-->
 				<startingTicksToReset>750</startingTicksToReset><!--护盾重置时间-->
 			</li>
 		</comps>
