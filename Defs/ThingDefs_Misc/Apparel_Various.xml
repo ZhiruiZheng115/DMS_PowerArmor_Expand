@@ -13,14 +13,15 @@
 		</prerequisites>
 		<researchViewX>5</researchViewX>
 		<researchViewY>0.5</researchViewY>
-		<techprintCount>1</techprintCount>
-		<techprintCommonality>0.2</techprintCommonality>
-		<techprintMarketValue>8000</techprintMarketValue>
+		<techprintCount>2</techprintCount>
+		<techprintCommonality>0.33</techprintCommonality>
+		<techprintMarketValue>4000</techprintMarketValue>
 		<heldByFactionCategoryTags>
 			<li>DMS</li>
 		</heldByFactionCategoryTags>
 	</ResearchProjectDef>
 
+	<!--动力甲父类-->
 	<ThingDef Name="DMS_ApparelArmorPowerBase" ParentName="ArmorMachineableBase" Abstract="True">
 		<techLevel>Spacer</techLevel>
 		<uiIconScale>1</uiIconScale>
@@ -48,9 +49,9 @@
 			<li>Armor</li>
 		</tradeTags>
 		<thingSetMakerTags>
-			<li>RewardSpecial</li>
+			<li>RewardStandardLowFreq</li>
 		</thingSetMakerTags>
-		<generateCommonality>1</generateCommonality>
+		<generateCommonality>0.67</generateCommonality>
 		<!-- 技能计时需要 -->
 		<tickerType>Normal</tickerType>
 		<!--不继承品质&染色-->
@@ -110,6 +111,9 @@
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
 		</equippedStatOffsets>
 		<apparel>
+			<tags>
+				<li>DMS_Tactical</li>
+			</tags>
 			<drawData>
 				<scale>1.125</scale>
 				<dataSouth>
@@ -323,6 +327,7 @@
 		</comps>
 	</ThingDef>
 
+	<!--头盔父类-->
 	<ThingDef Name="DMS_ApparelArmorHelmetBase" ParentName="ArmorHelmetMakeableBase" Abstract="True">
 		<techLevel>Spacer</techLevel>
 		<recipeMaker>
@@ -336,7 +341,11 @@
 				<li>DMS_TableMachinePrinter</li>
 			</recipeUsers>
 		</recipeMaker>
+		<tradeability>Sellable</tradeability>
 		<apparel>
+			<tags>
+				<li>DMS_Tactical</li>
+			</tags>
 			<bodyPartGroups>
 				<li>FullHead</li>
 			</bodyPartGroups>
@@ -352,9 +361,9 @@
 			<useDeflectMetalEffect>true</useDeflectMetalEffect>
 		</apparel>
 		<thingSetMakerTags>
-			<li>RewardSpecial</li>
+			<li>RewardStandardLowFreq</li>
 		</thingSetMakerTags>
-		<generateCommonality>0.5</generateCommonality>
+		<generateCommonality>0.67</generateCommonality>
 		<!--不继承品质&染色-->
 		<comps Inherit="false">
 			<li Class="CompProperties_Forbiddable"/>
