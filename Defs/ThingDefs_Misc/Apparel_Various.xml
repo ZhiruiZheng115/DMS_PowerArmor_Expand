@@ -112,7 +112,7 @@
 		</equippedStatOffsets>
 		<apparel>
 			<tags>
-				<li>DMS_Tactical</li>
+				<li>DMS_ExperimentalSuit</li>
 			</tags>
 			<drawData>
 				<scale>1.125</scale>
@@ -344,7 +344,7 @@
 		<tradeability>Sellable</tradeability>
 		<apparel>
 			<tags>
-				<li>DMS_Tactical</li>
+				<li>DMS_ExperimentalSuit</li>
 			</tags>
 			<bodyPartGroups>
 				<li>FullHead</li>

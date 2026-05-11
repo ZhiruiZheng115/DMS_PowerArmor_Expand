@@ -37,6 +37,12 @@
         </value>
     </Operation>
     
-    <!--DMS Faction Patch?-->
-    <!--DMS 据点 售卖 科技蓝图-->
+    <!--DMS 皇权服装偏好适配-->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef//allowedTags[li="DMS_Tactical"]</xpath>
+        <value>
+            <li>DMS_ExperimentalSuit</li>
+        </value>
+    </Operation>
+    
 </Patch>
