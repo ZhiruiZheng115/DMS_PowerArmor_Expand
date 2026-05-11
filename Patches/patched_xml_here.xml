@@ -44,5 +44,12 @@
             <li>DMS_ExperimentalSuit</li>
         </value>
     </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef//requiredTags[li="DMS_DragoonHelmet"]</xpath>
+        <value>
+            <li>DMS_ExperimentalSuit</li>
+        </value>
+    </Operation>
     
 </Patch>
