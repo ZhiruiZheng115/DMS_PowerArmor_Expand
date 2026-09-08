@@ -16,7 +16,7 @@
         <visibleToPlayer>true</visibleToPlayer>
       </li>
       <li Class="DMS_PowerArmor_Expand.HediffCompProperties_ForceVisible">
-        <enemyCheckRange>24</enemyCheckRange>
+        <enemyCheckRange>8</enemyCheckRange>
         <reinvisibleTicks>180</reinvisibleTicks>
       </li>
       <li Class="HediffCompProperties_Disappears">
@@ -50,7 +50,7 @@
       </targetParams>
     </verbProperties>
     <statBases>
-      <Ability_Duration>42</Ability_Duration>
+      <Ability_Duration>63</Ability_Duration>
     </statBases>
     <comps>
       <li Class="CompProperties_AbilityGiveHediff">
