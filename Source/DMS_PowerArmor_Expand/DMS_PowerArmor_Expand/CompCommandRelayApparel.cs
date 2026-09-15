@@ -21,9 +21,14 @@ namespace DMS_PowerArmor_Expand
         public Pawn Wearer => ((Apparel)parent).Wearer;
         public override void Notify_Equipped(Pawn pawn)
         {
+            // 如果穿戴者本身是机械师，直接返回（机械师不需要中继）
+            if (MechanitorUtility.IsMechanitor(pawn))
+            {
+                return;
+            }
             if (thingComp == null && !pawn.HasComp<CompCommandRelay>())
             {
-                ThingComp thingComp = (ThingComp)Activator.CreateInstance(typeof(CompCommandRelay));
+                thingComp = (ThingComp)Activator.CreateInstance(typeof(CompCommandRelay));
                 thingComp.parent = pawn;
                 pawn.AllComps.Add(thingComp);
                 thingComp.Initialize(props);
@@ -31,7 +36,12 @@ namespace DMS_PowerArmor_Expand
         }
         public override void Notify_Unequipped(Pawn pawn)
         {
-            pawn.GetOverseer()?.relations.RemoveDirectRelation(PawnRelationDefOf.Overseer, pawn);
+            Pawn overseer = pawn.GetOverseer();
+            if (overseer != null && overseer.RaceProps.Humanlike && MechanitorUtility.IsMechanitor(overseer))
+            {
+                overseer.relations.TryRemoveDirectRelation(PawnRelationDefOf.Overseer, pawn);
+            }
+            
             if (thingComp != null && thingComp.parent == pawn)
             {
                 pawn.AllComps.Remove(thingComp);
