@@ -312,7 +312,7 @@
 			<!--移动速度上限，目前算法可能有性能问题，待测试-->
 			<li Class="DMS_PowerArmor_Expand.StatLimit_Apparel">
 				<equippedStatModifier>
-					<MoveSpeed>4.55</MoveSpeed>
+					<MoveSpeed>4.75</MoveSpeed>
 				</equippedStatModifier>
 			</li>
 		</modExtensions>
