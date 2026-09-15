@@ -296,6 +296,7 @@
 		<equippedStatOffsets>
 			<MoveSpeed>-0.8</MoveSpeed>
 			<Flammability>-0.6</Flammability>
+			<MeleeHitChance>-3</MeleeHitChance>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
 		</equippedStatOffsets>
 
@@ -413,8 +414,8 @@
 
 		<equippedStatOffsets>
 			<HackingSpeed>1</HackingSpeed>
-			<WorkSpeedGlobal>0.5</WorkSpeedGlobal>
 			<GlobalLearningFactor>0.5</GlobalLearningFactor>
+			<MechBandwidth MayRequire="Ludeon.RimWorld.Biotech">14</MechBandwidth>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
 		</equippedStatOffsets>
 
