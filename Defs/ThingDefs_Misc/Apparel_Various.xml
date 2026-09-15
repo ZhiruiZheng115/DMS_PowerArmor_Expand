@@ -413,8 +413,8 @@
 		</statBases>
 
 		<equippedStatOffsets>
-			<HackingSpeed>1</HackingSpeed>
-			<GlobalLearningFactor>0.5</GlobalLearningFactor>
+			<HackingSpeed>0.75</HackingSpeed>
+			<WorkSpeedGlobal>0.3</WorkSpeedGlobal>
 			<MechBandwidth MayRequire="Ludeon.RimWorld.Biotech">14</MechBandwidth>
 			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
 		</equippedStatOffsets>
