@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- ==================== 动力甲 ==================== -->
+    <!--XPA-M6 机动型-->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]/statBases/Mass</xpath>
+        <value>
+            <Bulk>80</Bulk>
+            <WornBulk>20</WornBulk>
+            <Mass>300</Mass>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]/statBases/MaxHitPoints</xpath>
+        <value>
+            <MaxHitPoints>400</MaxHitPoints>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]/statBases/Flammability</xpath>
+        <value>
+            <Flammability>0</Flammability>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]/costList</xpath>
+        <value>
+            <costList>
+                <DMS_Ceramics>100</DMS_Ceramics>
+                <Tungsteel>200</Tungsteel>
+                <Uranium>75</Uranium>
+                <DMS_ProstheticSpine>3</DMS_ProstheticSpine>
+                <DMS_SyntheticTendon>2</DMS_SyntheticTendon>
+            </costList>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+            <ArmorRating_Sharp>66</ArmorRating_Sharp>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+            <ArmorRating_Blunt>320</ArmorRating_Blunt>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]/apparel/bodyPartGroups</xpath>
+        <value>
+            <li>Hands</li>
+            <li>Feet</li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]/equippedStatOffsets/MoveSpeed</xpath>
+        <value>
+            <MoveSpeed>0.7</MoveSpeed>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]/equippedStatOffsets</xpath>
+        <value>
+            <CarryBulk>40</CarryBulk>
+            <CarryWeight>450</CarryWeight>
+            <Suppressability>-0.8</Suppressability>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/ThingDef[@Name="DMS_ApparelArmorPowerBase"]</xpath>
+		<value>
+			<li Class="CombatExtended.PartialArmorExt">
+				<stats>
+					<li>
+						<ArmorRating_Sharp>0.80</ArmorRating_Sharp>
+						<parts>
+							<li>Hand</li>
+						</parts>
+					</li>
+					<li>
+						<ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+						<parts>
+							<li>Arm</li>
+                            <li>Leg</li>
+                            <li>Foot</li>
+						</parts>
+					</li>
+                    <li>
+						<ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+						<parts>
+							<li>Hand</li>
+						</parts>
+					</li>
+				</stats>
+			</li>
+		</value>
+	</Operation>
+
+    <!--XPA-I4 匿踪型-->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKJPowerArmor"]/statBases/Mass</xpath>
+        <value>
+            <Mass>200</Mass>
+            <Bulk>60</Bulk>
+            <WornBulk>15</WornBulk>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKJPowerArmor"]/statBases/MaxHitPoints</xpath>
+        <value>
+            <MaxHitPoints>300</MaxHitPoints>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKJPowerArmor"]/costList</xpath>
+        <value>
+            <costList Inherit="False">
+                <DMS_Ceramics>100</DMS_Ceramics>
+                <Tungsteel>150</Tungsteel>
+                <Uranium>60</Uranium>
+                <DMS_ProstheticSpine>3</DMS_ProstheticSpine>
+                <Artifuscle>50</Artifuscle>
+                <Plasfiber>80</Plasfiber>
+                <Gold>20</Gold>
+            </costList>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKJPowerArmor"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+            <ArmorRating_Sharp>40</ArmorRating_Sharp>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKJPowerArmor"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+            <ArmorRating_Blunt>120</ArmorRating_Blunt>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKJPowerArmor"]/equippedStatOffsets/MoveSpeed</xpath>
+        <value>
+            <MoveSpeed>1</MoveSpeed>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKJPowerArmor"]/equippedStatOffsets</xpath>
+        <value>
+            <CarryBulk>40</CarryBulk>
+            <CarryWeight>320</CarryWeight>
+            <Suppressability>-0.5</Suppressability>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+        </value>
+    </Operation>
+
+    <!--XPA-S11 护盾型-->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKTPowerArmor"]/statBases/Mass</xpath>
+        <value>
+            <Mass>450</Mass>
+            <Bulk>120</Bulk>
+            <WornBulk>30</WornBulk>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKTPowerArmor"]/statBases/MaxHitPoints</xpath>
+        <value>
+            <MaxHitPoints>500</MaxHitPoints>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKTPowerArmor"]/costList</xpath>
+        <value>
+            <costList Inherit="False">
+                <Tungsteel>200</Tungsteel>
+                <Uranium>60</Uranium>
+                <DMS_ProstheticSpine>3</DMS_ProstheticSpine>
+                <Plasfiber>120</Plasfiber>
+                <Artifuscle>60</Artifuscle>
+                <DMS_ReinforcedFrame>1</DMS_ReinforcedFrame>
+                <BroadshieldCore MayRequire="Ludeon.RimWorld.Royalty">1</BroadshieldCore>
+            </costList>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKTPowerArmor"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+            <ArmorRating_Sharp>36</ArmorRating_Sharp>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKTPowerArmor"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+            <ArmorRating_Blunt>720</ArmorRating_Blunt>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKTPowerArmor"]/equippedStatOffsets/MoveSpeed</xpath>
+        <value>
+            <MoveSpeed>-0.2</MoveSpeed>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKTPowerArmor"]/equippedStatOffsets</xpath>
+        <value>
+            <CarryBulk>90</CarryBulk>
+            <CarryWeight>600</CarryWeight>
+            <Suppressability>-1</Suppressability>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKTPowerArmor"]/comps/li/energyLossPerDamage</xpath>
+        <value>
+            <energyLossPerDamage>10</energyLossPerDamage>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_MKTPowerArmor"]/comps/li/maxDamageCanAbsorb</xpath>
+        <value>
+            <maxDamageCanAbsorb>50</maxDamageCanAbsorb>
+        </value>
+    </Operation>
+
+    <!-- ==================== 动力头 ==================== -->
+
+    <!--XH-C5 指挥型-->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_AuxiliaryHelmet"]/statBases/Mass</xpath>
+        <value>
+            <Mass>32</Mass>
+            <Bulk>6</Bulk>
+            <WornBulk>2</WornBulk>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_AuxiliaryHelmet"]/costList</xpath>
+        <value>
+            <DMS_Ceramics>50</DMS_Ceramics>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_AuxiliaryHelmet"]/costList/Tungsteel</xpath>
+        <value>
+            <Tungsteel>50</Tungsteel>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_AuxiliaryHelmet"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+            <ArmorRating_Sharp>60</ArmorRating_Sharp>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_AuxiliaryHelmet"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+            <ArmorRating_Blunt>120</ArmorRating_Blunt>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_AuxiliaryHelmet"]/equippedStatOffsets</xpath>
+        <value>
+            <SmokeSensitivity>-1</SmokeSensitivity>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+        </value>
+    </Operation>
+
+    <!--XH-S2 射手型-->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_ShooterHelmet"]/statBases/Mass</xpath>
+        <value>
+            <Mass>24</Mass>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_ShooterHelmet"]/costList</xpath>
+        <value>
+            <DMS_Ceramics>50</DMS_Ceramics>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_ShooterHelmet"]/costList/Tungsteel</xpath>
+        <value>
+            <Tungsteel>40</Tungsteel>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_ShooterHelmet"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+            <ArmorRating_Sharp>48</ArmorRating_Sharp>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_ShooterHelmet"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+            <ArmorRating_Blunt>100</ArmorRating_Blunt>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_ShooterHelmet"]/equippedStatOffsets</xpath>
+        <value>
+            <ShootingAccuracyPawn>2</ShootingAccuracyPawn>
+            <AimingAccuracy>1</AimingAccuracy>
+            <SmokeSensitivity>-1</SmokeSensitivity>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+        </value>
+    </Operation>
+
+    <!--XH-P6 防护型-->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_HeavyProtectiveHelmet"]/statBases/Mass</xpath>
+        <value>
+            <Mass>40</Mass>
+            <Bulk>8</Bulk>
+            <WornBulk>2</WornBulk>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_HeavyProtectiveHelmet"]/costList</xpath>
+        <value>
+            <DMS_Ceramics>50</DMS_Ceramics>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_HeavyProtectiveHelmet"]/costList/Tungsteel</xpath>
+        <value>
+            <Tungsteel>60</Tungsteel>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_HeavyProtectiveHelmet"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+            <ArmorRating_Sharp>66</ArmorRating_Sharp>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_HeavyProtectiveHelmet"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+            <ArmorRating_Blunt>140</ArmorRating_Blunt>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DMS_Apparel_HeavyProtectiveHelmet"]/equippedStatOffsets</xpath>
+        <value>
+            <SmokeSensitivity>-1</SmokeSensitivity>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+        </value>
+    </Operation>
+</Patch>

@@ -5,7 +5,7 @@
     <TargetFramework>net472</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <BaseOutputPath>..\..\..\Assemblies</BaseOutputPath>
+    <BaseOutputPath>..\..\..\1.6\Assemblies</BaseOutputPath>
   </PropertyGroup>
 
   <ItemGroup>

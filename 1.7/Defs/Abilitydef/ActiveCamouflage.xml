@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--主动伪装-->
+  <HediffDef>
+    <defName>DMS_Hediff_ActiveCamouflage</defName>
+    <label>active camouflage</label> <!--CN: 主动隐形-->
+    <description>The power armor's camouflage capability is activated. This unit will be effectively invisible. If attacking enemies within a certain range, the unit will enter a few seconds of broken invisibility state.</description> <!--CN: 动力甲的隐形能力被激活，这个单位将会在一定程度上完全不可见。如果隐身期间攻击距离过近的敌人，则会进入几秒的破隐状态。-->
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(1,1,1)</defaultLabelColor>
+    <initialSeverity>1</initialSeverity>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Invisibility">
+        <visibleToPlayer>true</visibleToPlayer>
+      </li>
+      <li Class="DMS_PowerArmor_Expand.HediffCompProperties_ForceVisible">
+        <enemyCheckRange>8</enemyCheckRange>
+        <reinvisibleTicks>180</reinvisibleTicks>
+      </li>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>True</showRemainingTime>
+      </li>
+      <li Class="HediffCompProperties_DisappearsOnDeath"/>
+    </comps>
+  </HediffDef>
+
+  <AbilityDef>
+    <defName>DMS_Ability_ActiveCamouflage</defName>
+    <label>active camouflage</label> <!--CN: 主动隐形-->
+    <description>Activate the power armor's camouflage capability. This unit will be effectively invisible. If attacking enemies within a certain range, the unit will enter a few seconds of broken invisibility state.</description> <!--CN: 激活动力甲的隐形能力，这个单位将会在一定程度上完全不可见。如果隐身期间攻击距离过近的敌人，则会进入几秒的破隐状态。-->
+    <iconPath>UI/Ability/Camouflage</iconPath>
+    <hostile>false</hostile>
+    <groupAbility>true</groupAbility>
+    <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <aiCanUse>true</aiCanUse>
+    <ai_IsOffensive>true</ai_IsOffensive>
+    <targetRequired>false</targetRequired>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <drawAimPie>false</drawAimPie>
+      <requireLineOfSight>false</requireLineOfSight>
+      <nonInterruptingSelfCast>true</nonInterruptingSelfCast>
+      <soundCast>Pawn_Ghoul_Frenzy</soundCast>
+      <targetable>false</targetable>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <statBases>
+      <Ability_Duration>63</Ability_Duration>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>DMS_PowerArmor_Expand.CompAbilityEffect_GiveHediffSpecial</compClass>
+        <hediffDef>DMS_Hediff_ActiveCamouflage</hediffDef>
+        <onlyApplyToSelf>true</onlyApplyToSelf>
+        <replaceExisting>true</replaceExisting>
+      </li>
+    </comps>
+  </AbilityDef>
+</Defs>

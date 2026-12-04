@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/Fortified.HeavyEquippableDef[defName="AverageHumanCanUse"]/EquippableWithApparel</xpath>
+        <value>
+            <li>DMS_Apparel_MKPPowerArmor</li>
+            <li>DMS_Apparel_MKTPowerArmor</li>
+            <li>DMS_Apparel_MKJPowerArmor</li>
+		</value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/Fortified.HeavyEquippableDef[defName="LightAutomatroid"]/EquippableWithApparel</xpath>
+        <value>
+            <li>DMS_Apparel_MKPPowerArmor</li>
+            <li>DMS_Apparel_MKTPowerArmor</li>
+            <li>DMS_Apparel_MKJPowerArmor</li>
+        </value>
+    </Operation>
+
+	<Operation Class="PatchOperationAdd">
+        <xpath>Defs/Fortified.HeavyEquippableDef[defName="StandardAutomatroid"]/EquippableWithApparel</xpath>
+        <value>
+            <li>DMS_Apparel_MKPPowerArmor</li>
+            <li>DMS_Apparel_MKTPowerArmor</li>
+            <li>DMS_Apparel_MKJPowerArmor</li>
+        </value>
+    </Operation>
+
+	<Operation Class="PatchOperationAdd">
+        <xpath>Defs/Fortified.HeavyEquippableDef[defName="BulkyAutomatroid"]/EquippableWithApparel</xpath>
+        <value>
+            <li>DMS_Apparel_MKPPowerArmor</li>
+            <li>DMS_Apparel_MKTPowerArmor</li>
+            <li>DMS_Apparel_MKJPowerArmor</li>
+        </value>
+    </Operation>
+    
+    <!--DMS 皇权服装偏好适配-->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef//allowedTags[li="DMS_Tactical"]</xpath>
+        <value>
+            <li>DMS_ExperimentalSuit</li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef//requiredTags[li="DMS_DragoonHelmet"]</xpath>
+        <value>
+            <li>DMS_ExperimentalSuit</li>
+        </value>
+    </Operation>
+    
+</Patch>

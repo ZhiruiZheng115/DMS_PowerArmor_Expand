@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!--移动速度上限实现-->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/StatDef[defName="MoveSpeed"]/parts</xpath>
+    <value>
+      <li Class="DMS_PowerArmor_Expand.StatPart_SetMaxByApparel" />
+    </value>
+  </Operation>
+</Patch>

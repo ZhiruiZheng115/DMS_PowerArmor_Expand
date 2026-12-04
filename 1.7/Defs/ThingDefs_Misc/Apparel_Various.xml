@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+	<!--科技：实验性兵装-->
+	<ResearchProjectDef ParentName="DMS_BaseTech">
+		<defName>DMS_ExperimentalGear</defName>
+		<label>experimental gear</label>
+		<description>Prototype wargear originating from ancient Earth; nowadays, only select branches of the Colonial Fleet possess the schematics.</description><!--CN: 起源于古代地球的原型兵装，如今只有部分殖民舰队分支拥有图纸。-->
+		<baseCost>8000</baseCost>
+		<prerequisites>
+			<li>DMS_Artifuscle</li>
+			<li>PoweredArmor</li>
+		</prerequisites>
+		<researchViewX>5</researchViewX>
+		<researchViewY>0.5</researchViewY>
+		<techprintCount>2</techprintCount>
+		<techprintCommonality>0.33</techprintCommonality>
+		<techprintMarketValue>4000</techprintMarketValue>
+		<heldByFactionCategoryTags>
+			<li>DMS</li>
+		</heldByFactionCategoryTags>
+	</ResearchProjectDef>
+
+	<!--动力甲父类-->
+	<ThingDef Name="DMS_ApparelArmorPowerBase" ParentName="ArmorMachineableBase" Abstract="True">
+		<techLevel>Spacer</techLevel>
+		<uiIconScale>1</uiIconScale>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<researchPrerequisite>DMS_ExperimentalGear</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>12</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>FabricationBench</li>
+				<li>DMS_TableMachinePrinter</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<thingCategories Inherit='False'>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+		</tradeTags>
+		<thingSetMakerTags>
+			<li>RewardStandardLowFreq</li>
+		</thingSetMakerTags>
+		<generateCommonality>0.67</generateCommonality>
+		<!-- 技能计时需要 -->
+		<tickerType>Normal</tickerType>
+		<!--不继承品质&染色-->
+		<comps Inherit="false">
+			<li Class="CompProperties_Forbiddable"/>
+			<li Class="CompProperties_Styleable"/>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelGiveHediff">
+				<label>Emergency Hemostasis</label> <!--CN: 应急止血-->
+				<description>Activate emergency medical protocols. Reduces pain and bleeding while temporarily boosting mobility, but accelerates physical exhaustion.</description><!--CN: 激活动力甲的紧急医疗措施。减轻疼痛和出血，并暂时提高移动能力，但会加速体力消耗。-->
+				<iconPath>UI/Abilities/Ability_Emergency_Hemostasis</iconPath>
+				<cooldownTicks>180000</cooldownTicks>
+				<hediffDef>DMS_Hediff_EmergencyHemostasis</hediffDef>
+				<cooldownGerund>Cooling down</cooldownGerund> <!--CN: 冷却中-->
+				<targetingParameters>
+					<canTargetSelf>true</canTargetSelf>
+					<canTargetMechs>false</canTargetMechs>
+				</targetingParameters>
+			</li>
+		</comps>
+		<statBases>
+			<WorkToMake>120000</WorkToMake>
+			<MaxHitPoints>640</MaxHitPoints>
+			<Mass>16</Mass>
+			<Flammability>0.4</Flammability>
+			<ArmorRating_Sharp>1.82</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.85</ArmorRating_Heat>
+			<Insulation_Cold>120</Insulation_Cold>
+			<Insulation_Heat>25</Insulation_Heat>
+			<EquipDelay>18</EquipDelay>
+		</statBases>
+		<costList>
+			<!-- <Tungsteel>1</Tungsteel> -->
+			<!-- <Artifuscle>1</Artifuscle> -->
+			<!-- <ComponentStamped>1</ComponentStamped> -->
+			<!-- <DMS_ReinforcedFrame>1</DMS_ReinforcedFrame> -->
+			<!-- <DMS_ProstheticSpine>3</DMS_ProstheticSpine> -->
+			<!-- <DMS_SyntheticTendon>1</DMS_SyntheticTendon> -->
+			<!-- <Plasfiber>1</Plasfiber> -->
+			<!-- <Gold>1</Gold> -->
+			<!-- <DMS_CeramicsPlating>1</DMS_CeramicsPlating> -->
+			<!-- <BroadshieldCore MayRequire="Ludeon.RimWorld.Royalty">1</BroadshieldCore> -->
+			<!-- <ComponentSpacer>4</ComponentSpacer> -->
+			<!-- <Plasteel>100</Plasteel> -->
+			<!-- <Uranium>20</Uranium> -->
+			 <!-- <Plasteel>250</Plasteel> -->
+			<!-- <ComponentSpacer>2</ComponentSpacer>
+			<ComponentStamped>4</ComponentStamped> -->
+
+			<Tungsteel>180</Tungsteel>
+			<Uranium>30</Uranium>
+			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
+			<DMS_SyntheticTendon>2</DMS_SyntheticTendon>
+		</costList>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.3</MoveSpeed>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+		</equippedStatOffsets>
+		<apparel>
+			<tags>
+				<li>DMS_ExperimentalSuit</li>
+			</tags>
+			<drawData>
+				<scale>1.125</scale>
+				<dataSouth>
+					<offset>(0, 0, -0.03)</offset> 
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.03)</offset>
+					<layer>80</layer>
+				</dataNorth>
+				<dataEast>
+					<offset>(0, 0, -0.03)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0, 0, -0.03)</offset>
+				</dataWest>
+			</drawData>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</wornGraphicPath>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+				<li>Spacefarer</li>
+			</defaultOutfitTags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<soundWear>Wear_PowerArmor</soundWear>
+			<soundRemove>Remove_PowerArmor</soundRemove>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+		</apparel>
+	</ThingDef>
+
+	<!--冲锋甲-->
+	<ThingDef ParentName="DMS_ApparelArmorPowerBase">
+		<defName>DMS_Apparel_MKPPowerArmor</defName>
+		<label>XPA-M6 power armor</label> <!--CN: XPA-M6 机动型-->
+		<description>A standard power armor featuring burst mobility. Activating this ability allows the user to move fast enough to evade incoming fire, though each use degrades the artificial tendons, requiring maintenance. This experimental equipment still bears the engraving of Nara Heavy Industries. A neuromemetic auxiliary unit in the torso, paired with shoulder-mounted projectile detection radar, stimulates the wearer to subconsciously dodge incoming fire. Gear like this was once used by Tech-Sergeants for rapid assault missions..</description> <!--CN: 一件带有爆发机动的标准动力装甲，激活能力后能够让使用者快到足以躲避袭来的子弹，并且每次使用技能都会损耗少量人工肌腱，需要及时维护。 这款实验性装备在制作工艺上，仍然保留了奈良重工的刻印标志。位于装甲中段的神经模因辅助装置配合肩部的投射物侦测雷达，可以刺激穿戴者下意识地闪避袭来的子弹。像这样的装备曾经由执行快速突击任务的技术军士使用。-->
+		<descriptionHyperlinks>
+			<HediffDef>DMS_Hediff_SynthTendonOverload</HediffDef>
+		</descriptionHyperlinks>
+		<recipeMaker>
+			<displayPriority>105</displayPriority>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/MKP_Power_Armor/MK_PPowerArmor</wornGraphicPath>
+			<abilities>
+				<li>DMS_Ability_SynthTendonOverload</li>
+			</abilities>
+		</apparel>
+		<comps>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelAbilityReloadable">
+				<maxCharges>4</maxCharges>
+				<ammoDef>Artifuscle</ammoDef>
+				<ammoCountPerCharge>10</ammoCountPerCharge>
+				<baseReloadTicks>720</baseReloadTicks>
+				<soundReload>Standard_Reload</soundReload>
+				<hotKey>Misc4</hotKey>
+				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+			</li>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_RemoveHediffUnequipped">
+				<hediffDef>DMS_Hediff_SynthTendonOverload</hediffDef>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--隐身甲-->
+	<ThingDef ParentName="DMS_ApparelArmorPowerBase">
+		<defName>DMS_Apparel_MKJPowerArmor</defName>
+		<label>XPA-I4 power armor</label> <!--CN: XPA-I4 匿踪型-->
+		<description>A power armor equipped with stealth capabilities. Its optical camouflage reduces the probability of being hit, and when active camouflage is engaged, only close-quarters attacks will draw enemy attention. Activating the camouflage consumes advanced components that must be replenished. This experimental equipment still bears the engraving of the 255 Design Bureau. Such gear was once issued in limited numbers to infiltration units; its lightweight, compact design is suitable for extended wear.</description><!--CN: 一件带有隐身能力的动力装甲，搭载的光学迷彩可以降低被命中的概率，激活主动伪装后只有抵近攻击才会引起敌人的注意。 并且每次开启主动伪装都会消耗高级零件，需要及时补充。 这款实验性装备在制作工艺上，仍然保留了255装备设计局的刻印标志。像这样的装备曾经仅少量分配给渗透部队使用，整体设计轻便紧凑，适于长期穿戴。-->
+		<descriptionHyperlinks>
+			<HediffDef>DMS_Hediff_ActiveCamouflage</HediffDef>
+		</descriptionHyperlinks>
+		
+		<graphicData>
+			<texPath>Things/Apparel/MKJ_Power_Armor/MK_JPowerArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<costList Inherit="False">
+			<!-- <ComponentSpacer>2</ComponentSpacer> -->
+			<!-- <ComponentStamped>4</ComponentStamped> -->
+			<!-- <Plasteel>200</Plasteel> -->
+			<Tungsteel>150</Tungsteel>
+			<Uranium>30</Uranium>
+			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
+			<Artifuscle>50</Artifuscle>
+			<Plasfiber>80</Plasfiber>
+			<Gold>10</Gold>
+		</costList>
+		<statBases>
+			<MaxHitPoints>500</MaxHitPoints>
+			<Mass>14</Mass>
+			<ArmorRating_Sharp>1.66</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.375</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.72</ArmorRating_Heat>
+			<Insulation_Cold>120</Insulation_Cold>
+			<Insulation_Heat>45</Insulation_Heat>
+			<EquipDelay>12</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.05</MoveSpeed>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+			<Ancot_RangeDodgeChance MayRequire="Ancot.AncotLibrary">0.25</Ancot_RangeDodgeChance>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/MKJ_Power_Armor/MK_JPowerArmor</wornGraphicPath>
+			<abilities>
+				<li>DMS_Ability_ActiveCamouflage</li>
+			</abilities>
+		</apparel>
+		<recipeMaker>
+			<displayPriority>106</displayPriority>
+		</recipeMaker>
+		<comps>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_ApparelAbilityReloadable">
+				<maxCharges>3</maxCharges>
+				<ammoDef>ComponentSpacer</ammoDef>
+				<ammoCountPerCharge>1</ammoCountPerCharge>
+				<baseReloadTicks>720</baseReloadTicks>
+				<soundReload>Standard_Reload</soundReload>
+				<hotKey>Misc4</hotKey>
+				<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+			</li>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_RemoveHediffUnequipped">
+				<hediffDef>DMS_Hediff_ActiveCamouflage</hediffDef>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--护盾甲-->
+	<ThingDef ParentName="DMS_ApparelArmorPowerBase">
+		<defName>DMS_Apparel_MKTPowerArmor</defName>
+		<label>XPA-S11 power armor</label> <!--CN: XPA-S11 护盾型-->
+		<description>A power armor equipped with a miniature pulse shield generator. Similar to a shield belt, it intercepts incoming projectiles and shrapnel but offers no protection against melee attacks, extreme heat, flame, or direct hits from high-caliber weaponry. This experimental equipment still bears the engraving of the Berlin Automaton Works. Due to the weight of the dual shield generators, armor plating was sacrificed to maintain mobility. This gear is issued exclusively to select frontline commanders.</description> <!--CN: 一件带有小型波动盾发生器的动力装甲，可以像护盾腰带一样拦截袭来的投射物或弹片，但无法阻挡近战攻击、高温以及火焰，以及大口径火力直射。这款实验性装备在制作工艺上，仍然保留了柏林机兵制造局的刻印标志。 由于挂载两块厚重的护盾发生器，不得不削减装甲厚度以保证基础的移动能力，这款装备仅会少量分配给前线指挥官穿戴。-->
+		<graphicData>
+			<texPath>Things/Apparel/MKT_Power_Armor/MK_TPowerArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<displayPriority>107</displayPriority>
+		</recipeMaker>
+
+		<costList Inherit="False">
+			<!-- <Plasteel>200</Plasteel> -->
+			<!-- <ComponentStamped>4</ComponentStamped> -->
+			<!-- <ComponentSpacer>2</ComponentSpacer> -->
+			<!-- <Artifuscle>80</Artifuscle> -->
+			<Tungsteel>125</Tungsteel>
+			<Uranium>30</Uranium>
+			<DMS_ProstheticSpine>2</DMS_ProstheticSpine>
+			<Plasfiber>80</Plasfiber>
+			<DMS_ReinforcedFrame>1</DMS_ReinforcedFrame>
+			<BroadshieldCore MayRequire="Ludeon.RimWorld.Royalty">1</BroadshieldCore>
+		</costList>
+
+		<statBases>
+			<MaxHitPoints>420</MaxHitPoints>
+			<Mass>18</Mass>
+			<Flammability>0.4</Flammability>
+			<ArmorRating_Sharp>1.5</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+			<ArmorRating_Heat>1.41</ArmorRating_Heat>
+			<Insulation_Cold>110</Insulation_Cold>
+			<Insulation_Heat>125</Insulation_Heat>
+			<EquipDelay>6</EquipDelay>
+			<EnergyShieldRechargeRate>20</EnergyShieldRechargeRate>
+			<EnergyShieldEnergyMax>200</EnergyShieldEnergyMax>
+		</statBases>
+
+		<equippedStatOffsets>
+			<MoveSpeed>-0.8</MoveSpeed>
+			<Flammability>-0.6</Flammability>
+			<MeleeHitChance>-3</MeleeHitChance>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+		</equippedStatOffsets>
+
+		<thingCategories Inherit='False'>
+			<li>ApparelArmor</li>
+		</thingCategories>
+
+		<apparel>
+			<wornGraphicPath>Things/Apparel/MKT_Power_Armor/MK_TPowerArmor</wornGraphicPath>
+		</apparel>
+
+		<modExtensions>
+			<!--移动速度上限，目前算法可能有性能问题，待测试-->
+			<li Class="DMS_PowerArmor_Expand.StatLimit_Apparel">
+				<equippedStatModifier>
+					<MoveSpeed>4.75</MoveSpeed>
+				</equippedStatModifier>
+			</li>
+		</modExtensions>
+
+		<comps>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_ShieldNumber"><!--继承自原版CompProperties_Shield，配置逻辑一致-->
+				<energyLossPerDamage>7</energyLossPerDamage><!--每次受击积攒热量-->
+				<blocksRangedWeapons>false</blocksRangedWeapons>
+				<energyOnReset>200</energyOnReset>
+				<maxDamageCanAbsorb>27</maxDamageCanAbsorb><!--最大承伤-->
+				<startingTicksToReset>750</startingTicksToReset><!--护盾重置时间-->
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--头盔父类-->
+	<ThingDef Name="DMS_ApparelArmorHelmetBase" ParentName="ArmorHelmetMakeableBase" Abstract="True">
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<researchPrerequisite>DMS_ExperimentalGear</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>12</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>FabricationBench</li>
+				<li>DMS_TableMachinePrinter</li>
+			</recipeUsers>
+		</recipeMaker>
+		<tradeability>Sellable</tradeability>
+		<apparel>
+			<tags>
+				<li>DMS_ExperimentalSuit</li>
+			</tags>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<drawData>
+				<scale>0.725</scale>
+			</drawData>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+		</apparel>
+		<thingSetMakerTags>
+			<li>RewardStandardLowFreq</li>
+		</thingSetMakerTags>
+		<generateCommonality>0.67</generateCommonality>
+		<!--不继承品质&染色-->
+		<comps Inherit="false">
+			<li Class="CompProperties_Forbiddable"/>
+			<li Class="CompProperties_Styleable"/>
+		</comps>
+		<thingCategories Inherit='False'> 
+			<li>ArmorHeadgear</li>
+		</thingCategories>
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+		</tradeTags>
+	</ThingDef>
+
+	<!--辅助头盔-->
+	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
+		<defName>DMS_Apparel_AuxiliaryHelmet</defName>
+		<label>XH-C5 helmet</label><!--CN: XH-C5 指挥型-->
+		<description>A functional protective helmet issued to Colonial Fleet Tech-Sergeants. It features a built-in AI agent that enhances general work efficiency and integrates a short-range RF module. This module relays commands for mechanoids belonging to battalion-level mechanitors, providing a stable, medium-range control zone.</description><!--CN: 一种由殖民舰队技术军士所配备的功能性防护头盔，内置AI智能体提高多项工作效率，同时集成短距射频模块，可中继营级机械师所属的机械体指令，提供稳定的中等范围控制区。-->
+
+		<graphicData>
+			<texPath>Things/Apparel/Auxiliary_Helmet/DMS_AuxiliaryHelmet</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1</drawSize>
+		</graphicData>
+
+		<costList>
+			<ComponentSpacer>1</ComponentSpacer>
+			<ComponentStamped>2</ComponentStamped>
+			<Tungsteel>58</Tungsteel>
+			<Uranium>14</Uranium>
+			<ComponentTransmitter>1</ComponentTransmitter>
+		</costList>
+
+		<statBases>
+			<WorkToMake>42000</WorkToMake>
+			<MaxHitPoints>260</MaxHitPoints>
+			<Mass>4.2</Mass>
+			<Flammability>0.4</Flammability>
+			<ArmorRating_Sharp>1.82</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.85</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>3</Insulation_Heat>
+			<EquipDelay>6</EquipDelay>
+		</statBases>
+
+		<equippedStatOffsets>
+			<HackingSpeed>0.75</HackingSpeed>
+			<WorkSpeedGlobal>0.3</WorkSpeedGlobal>
+			<MechBandwidth MayRequire="Ludeon.RimWorld.Biotech">14</MechBandwidth>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
+		</equippedStatOffsets>
+
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Auxiliary_Helmet/DMS_AuxiliaryHelmet</wornGraphicPath>
+			<drawData>
+				<!-- 调整头盔位置： 辅助头盔 -->
+				<dataSouth>
+					<offset>(0, 0, -0.07)</offset> 
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.07)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0.04, 0, -0.08)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.04, 0, -0.08)</offset>
+				</dataWest>
+			</drawData>
+		</apparel>
+
+		<comps>
+			<li Class="Fortified.CompProperties_CommandRelay">
+				<compClass>DMS_PowerArmor_Expand.CompCommandRelayApparel</compClass>
+				<maxWorldMapRadius>0</maxWorldMapRadius>
+				<maxRelayRadius>16</maxRelayRadius>
+				<minRelayRadius>16</minRelayRadius>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--射手头盔-->
+	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
+		<defName>DMS_Apparel_ShooterHelmet</defName>
+		<label>XH-S2 helmet</label><!--CN: XH-S2 射手型-->
+		<description>An advanced full-face helmet issued to Colonial Fleet snipers. Featuring a composite armor shell and an integrated detection and targeting system, it ensures a clear line of sight even in complex combat environments.</description><!--CN: 一种由殖民舰队狙击手所配备的先进全罩式头盔，采用复合装甲外壳且内置探测与射击指示系统，可在复杂作战环境下保障清晰射击视野。-->
+
+		<graphicData>
+			<texPath>Things/Apparel/Shooter_Helmet/DMS_ShooterHelmet</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1</drawSize>
+		</graphicData>
+
+		<costList>
+			<ComponentSpacer>2</ComponentSpacer>
+			<ComponentStamped>4</ComponentStamped>
+			<Tungsteel>50</Tungsteel>
+			<Uranium>10</Uranium>
+		</costList>
+
+		<statBases>
+			<WorkToMake>42000</WorkToMake>
+			<MaxHitPoints>245</MaxHitPoints>
+			<Mass>3.2</Mass>
+			<Flammability>0.4</Flammability>
+			<ArmorRating_Sharp>1.73</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.675</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.81</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>3</Insulation_Heat>
+			<EquipDelay>6</EquipDelay>
+		</statBases>
+
+		<equippedStatOffsets>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
+			<ShootingAccuracyPawn>4</ShootingAccuracyPawn>
+    		<RangedCooldownFactor>-0.1</RangedCooldownFactor>
+			<AimingDelayFactor>-0.1</AimingDelayFactor>
+		</equippedStatOffsets>
+
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Shooter_Helmet/DMS_ShooterHelmet</wornGraphicPath>
+			<drawData>
+				<!-- 调整头盔位置： 射手头盔 -->
+				<dataSouth>
+					<offset>(0, 0, -0.07)</offset> 
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.07)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0.04, 0, -0.08)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.04, 0, -0.08)</offset>
+				</dataWest>
+			</drawData>
+		</apparel>
+
+		<modExtensions>
+			<li Class="DMS_PowerArmor_Expand.IgnoreAccuracyMaluses"/>
+		</modExtensions>
+	</ThingDef>
+
+	<!--重型防护头盔-->
+	<ThingDef ParentName="DMS_ApparelArmorHelmetBase">
+		<defName>DMS_Apparel_HeavyProtectiveHelmet</defName>
+		<label>XH-P6 helmet</label><!--CN: XH-P6 防护型-->
+		<description>A versatile combat helmet issued to Colonial Fleet special forces. Equipped with a basic peripheral vision system and reinforced with additional armor plating, it offers superior protection.</description><!--CN: 一种由殖民舰队特种部队所配备的通用战斗头盔，内置基础侧向视觉系统且覆盖附加装甲板后，拥有卓绝的防护性能。-->
+		<graphicData>
+			<texPath>Things/Apparel/Heavy_Protective_Helmet_Base/DMS_HeavyProtectiveHelmetB</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<descriptionHyperlinks>
+			<ThingDef>DMS_CeramicsPlating</ThingDef>
+    	</descriptionHyperlinks>
+		<costList>
+			<ComponentSpacer>1</ComponentSpacer>
+			<Tungsteel>60</Tungsteel>
+			<Uranium>15</Uranium>
+		</costList>
+
+		<statBases>
+			<WorkToMake>42000</WorkToMake>
+			<MaxHitPoints>280</MaxHitPoints>
+			<Mass>3.5</Mass>
+			<Flammability>0.4</Flammability>
+			<ArmorRating_Sharp>1.82</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.85</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>3</Insulation_Heat>
+			<EquipDelay>6</EquipDelay>
+		</statBases>
+
+		<equippedStatOffsets>
+			<PainShockThreshold>0.35</PainShockThreshold>
+			<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.7</VacuumResistance>
+		</equippedStatOffsets>
+
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet_Base/DMS_HeavyProtectiveHelmetB</wornGraphicPath>
+			<drawData>
+				<!-- 调整头盔位置： 重型防护头盔 -->
+				<dataSouth>
+					<offset>(0, 0, -0.07)</offset> 
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.07)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0.05, 0, -0.07)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.05, 0, -0.07)</offset>
+				</dataWest>
+			</drawData>
+		</apparel>
+
+		<comps>
+			<li Class="CompProperties_Styleable"/>
+			<li Class="DMS_PowerArmor_Expand.CompProperties_AbsorbDamage">
+				<maxCharges>2</maxCharges>
+				<ammoDef>DMS_CeramicsPlating</ammoDef>
+				<ammoCountPerCharge>1</ammoCountPerCharge>
+				<baseReloadTicks>360</baseReloadTicks>
+				<soundReload>Standard_Reload</soundReload>
+				<styleDef>DMS_Style_HeavyProtectiveHelmet</styleDef>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- ============================================ -->
+	<!-- 重型防护头盔——幻化专用 -->
+	<!-- ============================================ -->
+	<ThingDef ParentName="ApparelBase">
+		<defName>DMS_Apparel_HeavyProtectiveHelmet_Transmog</defName>
+		<label>XH-P6 helmet (transmog only)</label>
+		<techLevel>Spacer</techLevel>
+		<tradeability>None</tradeability>
+		<generateCommonality>0</generateCommonality>
+		<smeltable>false</smeltable>
+		
+		<graphicData>
+			<texPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>1</MaxHitPoints>
+			<Mass>0.01</Mass>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>0</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0</ArmorRating_Blunt>
+			<ArmorRating_Heat>0</ArmorRating_Heat>
+			<EquipDelay>0.1</EquipDelay>
+		</statBases>
+		<equippedStatOffsets/>
+		
+		<comps Inherit="false">
+			<li Class="CompProperties_Forbiddable"/>
+		</comps>
+		
+		<apparel>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Heavy_Protective_Helmet/DMS_HeavyProtectiveHelmet</wornGraphicPath>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+			<drawData>
+				<scale>0.725</scale>
+				<dataSouth>
+					<offset>(0, 0, -0.07)</offset>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, -0.07)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0.05, 0, -0.07)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.05, 0, -0.07)</offset>
+				</dataWest>
+			</drawData>
+		</apparel>
+	</ThingDef>
+
+</Defs>
