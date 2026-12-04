@@ -3,8 +3,8 @@
   
   <!-- EN: XH-C5 helmet -->
   <DMS_Apparel_AuxiliaryHelmet.label>XH-C5 指挥型</DMS_Apparel_AuxiliaryHelmet.label>
-  <!-- EN: A functional protective helmet issued to Colonial Fleet Tech-Sergeants. It features a built-in AI agent that enhances general work efficiency and integrates a short-range RF module. This module relays commands for mechanoids belonging to battalion-level mechanitors, providing a stable, medium-range control zone. -->
-  <DMS_Apparel_AuxiliaryHelmet.description>一种由殖民舰队技术军士所配备的功能性防护头盔，内置AI智能体提高多项工作效率，同时集成短距射频模块，可中继营级机械师所属的机械体指令，提供稳定的中等范围控制区。</DMS_Apparel_AuxiliaryHelmet.description>
+  <!-- EN: A functional protective helmet issued to Colonial Fleet Tech-Sergeants. It features a built-in AI agent that improves overall work efficiency and an integrated short-range RF module, allowing ordinary soldiers without command capability to relay commands for mechanoids belonging to battalion-level mechanitors and coordinate small mechanoid forces over different maps. -->
+  <DMS_Apparel_AuxiliaryHelmet.description>一种由殖民舰队技术军士所配备的功能性防护头盔，内置AI智能体提高多项工作效率。头盔还集成短距射频模块，发出的信号可以中继营级机械师所属的机械体指令，足以让毫无指挥能力的普通士兵，在遥远的区域引导少量机械族协同作战。</DMS_Apparel_AuxiliaryHelmet.description>
   
   <!-- EN: XH-P6 helmet -->
   <DMS_Apparel_HeavyProtectiveHelmet.label>XH-P6 防护型</DMS_Apparel_HeavyProtectiveHelmet.label>
