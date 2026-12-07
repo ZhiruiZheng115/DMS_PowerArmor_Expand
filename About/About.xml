@@ -5,21 +5,31 @@
   <author>ZIRI</author>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <packageId>ZIRI.DeadManSwitch.PowerArmorExpanded</packageId> <!--系列-->
   <description>Adds 3 sets of power armor to The Dead Man's Switch series.</description> <!--CN： 在 The Dead Man's Switch 系列中 加入了3套动力甲。-->
-  <modDependencies>
-    <li>
-      <packageId>Aoba.DeadManSwitch.Core</packageId>
-      <displayName>The Dead Man's Switch</displayName>
-      <downloadUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3121742525</downloadUrl>
-    </li>
-    <!-- <li>
-      <packageId>Ancot.AncotLibrary</packageId>
-      <displayName>Ancot Library</displayName>
-      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
-    </li> -->
-  </modDependencies>
+  <!--
+    1.6 uses the original The Dead Man's Switch (workshop 3121742525).
+    1.7 uses The Dead Man's Switch II / DMS2 (workshop 3819799478), which keeps the same
+    packageId (Aoba.DeadManSwitch.Core) but requires AOBA.Framework, Biotech and Harmony.
+  -->
+  <modDependenciesByVersion>
+    <v1.6>
+      <li>
+        <packageId>Aoba.DeadManSwitch.Core</packageId>
+        <displayName>The Dead Man's Switch</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3121742525</steamWorkshopUrl>
+      </li>
+    </v1.6>
+    <v1.7>
+      <li>
+        <packageId>Aoba.DeadManSwitch.Core</packageId>
+        <displayName>The Dead Man's Switch 2</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3819799478</steamWorkshopUrl>
+      </li>
+    </v1.7>
+  </modDependenciesByVersion>
   <loadAfter>
     <li>Ludeon.RimWorld</li>
     <li>Ludeon.RimWorld.Royalty</li>
@@ -27,6 +37,7 @@
     <li>Ludeon.RimWorld.Biotech</li>
     <li>Ludeon.RimWorld.Anomaly</li>
     <li>Ancot.AncotLibrary</li>
+    <li>AOBA.Framework</li>
     <li>Aoba.DeadManSwitch.Core</li>
   </loadAfter>
 </ModMetaData>

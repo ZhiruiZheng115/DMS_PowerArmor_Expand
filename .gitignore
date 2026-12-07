@@ -1,6 +1,6 @@
-/Source/DMS_PowerArmor_Expand/.vs
-/Source/DMS_PowerArmor_Expand/DMS_PowerArmor_Expand/obj
-/Source/DMS_PowerArmor_Expand/DMS_PowerArmor_Expand/bin
+.vs/
+obj/
+bin/
 
 *.pdb
 *.suo
