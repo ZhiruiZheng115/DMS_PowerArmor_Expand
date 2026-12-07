@@ -37,19 +37,28 @@
         </value>
     </Operation>
     
-    <!--DMS 皇权服装偏好适配-->
-    <Operation Class="PatchOperationAdd">
-        <xpath>Defs/RoyalTitleDef//allowedTags[li="DMS_Tactical"]</xpath>
-        <value>
-            <li>DMS_ExperimentalSuit</li>
-        </value>
-    </Operation>
+    <!-- DMS 皇权服装偏好适配：仅在皇权启用时执行 -->
+    <Operation Class="PatchOperationFindMod">
+        <mods>
+            <li>Royalty</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/RoyalTitleDef//allowedTags[li="DMS_Tactical"]</xpath>
+                    <value>
+                        <li>DMS_ExperimentalSuit</li>
+                    </value>
+                </li>
 
-    <Operation Class="PatchOperationAdd">
-        <xpath>Defs/RoyalTitleDef//requiredTags[li="DMS_DragoonHelmet"]</xpath>
-        <value>
-            <li>DMS_ExperimentalSuit</li>
-        </value>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/RoyalTitleDef//requiredTags[li="DMS_DragoonHelmet"]</xpath>
+                    <value>
+                        <li>DMS_ExperimentalSuit</li>
+                    </value>
+                </li>
+            </operations>
+        </match>
     </Operation>
     
 </Patch>
